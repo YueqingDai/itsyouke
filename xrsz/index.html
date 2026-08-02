@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="个人店铺的产品成本、订单、收入和产能统计工具。">
+    <title>小店经营账本 - itsyouke.com</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <section id="login-view" class="login-view">
+      <div class="login-panel">
+        <a class="back-link" href="../">返回 itsyouke.com</a>
+        <p class="eyebrow">PRIVATE LEDGER</p>
+        <h1>小店经营账本</h1>
+        <p class="login-copy">登录后管理产品成本、订单和经营收益，数据会同步到你的其他设备。</p>
+        <form id="login-form" class="login-form">
+          <label>
+            <span>账号</span>
+            <input id="login-username" name="username" autocomplete="username" required>
+          </label>
+          <label>
+            <span>密码</span>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <p id="login-message" class="form-message" role="alert"></p>
+          <button class="button button--primary button--full" type="submit">登录</button>
+          <button id="demo-login" class="button button--quiet button--full local-only" type="button" hidden>进入本地演示</button>
+        </form>
+      </div>
+      <p class="site-contact">小红书 @游珂 · QQ 2129678371</p>
+    </section>
+
+    <div id="app-view" class="app-shell" hidden>
+      <aside class="sidebar">
+        <div class="brand-block">
+          <span class="brand-mark">Y</span>
+          <div>
+            <strong>小店经营账本</strong>
+            <span>itsyouke.com</span>
+          </div>
+        </div>
+        <nav class="main-nav" aria-label="主导航">
+          <button class="nav-item is-active" data-view="overview" type="button">经营概览</button>
+          <button class="nav-item" data-view="products" type="button">产品管理</button>
+          <button class="nav-item" data-view="orders" type="button">订单管理</button>
+          <button class="nav-item" data-view="capacity" type="button">产能测算</button>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="../">返回作品首页</a>
+          <span>小红书 @游珂 · QQ 2129678371</span>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p id="view-eyebrow" class="eyebrow">OVERVIEW</p>
+            <h1 id="view-title">经营概览</h1>
+          </div>
+          <div class="topbar-actions">
+            <span id="sync-status" class="sync-status" data-state="saved">已同步</span>
+            <button id="backup-button" class="button button--secondary" type="button">数据备份</button>
+            <button id="logout-button" class="icon-button" type="button" title="退出登录" aria-label="退出登录">↪</button>
+          </div>
+        </header>
+
+        <section id="local-data-banner" class="local-data-banner" aria-live="polite" hidden>
+          <div>
+            <strong id="local-warning-title">当前数据仅保存在这台设备的这个浏览器</strong>
+            <span id="local-warning-copy">清除浏览器数据、使用无痕窗口或更换设备时，记录不会自动保留。请定期导出 JSON 备份。</span>
+          </div>
+          <button id="local-backup-button" class="button button--secondary" type="button">立即导出备份</button>
+        </section>
+
+        <section id="overview-view" class="view is-active">
+          <div class="filter-bar">
+            <label>开始日期<input id="overview-from" type="date"></label>
+            <label>结束日期<input id="overview-to" type="date"></label>
+            <button id="overview-this-month" class="button button--secondary" type="button">本月</button>
+          </div>
+          <div id="summary-cards" class="summary-grid"></div>
+          <div class="content-grid content-grid--wide">
+            <section class="panel">
+              <div class="panel-heading">
+                <div><p class="eyebrow">PRODUCT PERFORMANCE</p><h2>产品收益</h2></div>
+              </div>
+              <div class="table-wrap"><table><thead><tr><th>产品</th><th>销量</th><th>到手收入</th><th>制作成本</th><th>经营利润</th></tr></thead><tbody id="product-performance"></tbody></table></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">RECENT</p><h2>最近订单</h2></div></div>
+              <div id="recent-orders" class="recent-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="products-view" class="view">
+          <div class="view-toolbar">
+            <p>研发投入和制作材料会自动汇总为单件成本。</p>
+            <button id="add-product-button" class="button button--primary" type="button">新建产品</button>
+          </div>
+          <div id="products-empty" class="empty-state" hidden><h2>还没有产品</h2><p>先建立第一个产品，再开始记录订单。</p></div>
+          <div id="products-list" class="product-list"></div>
+        </section>
+
+        <section id="orders-view" class="view">
+          <div class="view-toolbar">
+            <div class="order-filters">
+              <input id="order-search" type="search" placeholder="搜索订单号或收件人">
+              <select id="order-source-filter"><option value="">全部来源</option><option>淘宝</option><option>小红书</option><option>闲鱼</option><option>微店</option><option>其他</option></select>
+              <select id="order-status-filter"><option value="">全部状态</option><option value="placed">下单</option><option value="shipped">发货</option><option value="refunded">退款</option><option value="partial_refund">部分退款</option></select>
+            </div>
+            <button id="add-order-button" class="button button--primary" type="button">新增订单</button>
+          </div>
+          <div class="panel panel--flush">
+            <div class="table-wrap"><table><thead><tr><th>日期 / 订单号</th><th>来源</th><th>收件人</th><th>产品</th><th>到手金额</th><th>状态</th><th></th></tr></thead><tbody id="orders-table"></tbody></table></div>
+          </div>
+        </section>
+
+        <section id="capacity-view" class="view">
+          <div class="capacity-layout">
+            <form id="capacity-form" class="panel form-panel">
+              <div class="panel-heading"><div><p class="eyebrow">CAPACITY</p><h2>生产条件</h2></div></div>
+              <div class="form-grid">
+                <label class="field field--wide"><span>产品</span><select id="capacity-product" required></select></label>
+                <label class="field"><span>开始日期</span><input id="capacity-from" type="date" required></label>
+                <label class="field"><span>结束日期</span><input id="capacity-to" type="date" required></label>
+                <label class="field"><span>每天可生产时长</span><div class="input-unit"><input id="capacity-hours" type="number" min="0.5" step="0.5" value="8"><span>小时</span></div></label>
+                <label class="field"><span>每周生产天数</span><div class="input-unit"><input id="capacity-days" type="number" min="1" max="7" value="5"><span>天</span></div></label>
+                <label class="field"><span>并行设备数量</span><div class="input-unit"><input id="capacity-machines" type="number" min="1" step="1" value="1"><span>台</span></div></label>
+                <label class="field"><span>产能利用率</span><div class="input-unit"><input id="capacity-utilization" type="number" min="1" max="100" value="85"><span>%</span></div></label>
+              </div>
+            </form>
+            <section class="capacity-results">
+              <div class="capacity-hero"><p>预计最大产量</p><strong id="capacity-units">0</strong><span>件</span></div>
+              <div id="capacity-metrics" class="metric-stack"></div>
+              <p id="capacity-note" class="capacity-note">创建产品并填写制作耗时后即可测算。</p>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="product-dialog" class="dialog dialog--large">
+      <form id="product-form" method="dialog">
+        <div class="dialog-heading"><div><p class="eyebrow">PRODUCT</p><h2 id="product-dialog-title">新建产品</h2></div><button class="icon-button dialog-close" type="button" aria-label="关闭">×</button></div>
+        <input id="product-id" type="hidden">
+        <div class="form-grid">
+          <label class="field field--wide"><span>产品名称</span><input id="product-name" required></label>
+          <label class="field"><span>产品编号</span><input id="product-sku" placeholder="可选"></label>
+          <label class="field"><span>默认售价</span><div class="input-unit"><span>¥</span><input id="product-price" type="number" min="0" step="0.01" required></div></label>
+          <label class="field"><span>单件人工耗时</span><div class="input-unit"><input id="product-manual-time" type="number" min="0" step="1" value="0"><span>分钟</span></div></label>
+          <label class="field"><span>单件设备耗时</span><div class="input-unit"><input id="product-machine-time" type="number" min="0" step="1" value="0"><span>分钟</span></div></label>
+          <label class="field"><span>研发摊销数量</span><div class="input-unit"><input id="product-amortization" type="number" min="1" step="1" value="100"><span>件</span></div></label>
+        </div>
+        <section class="form-section">
+          <div class="section-heading"><div><h3>研发成本</h3><p>记录研发过程中的一次性消耗。</p></div><button id="add-rd-item" class="button button--secondary" type="button">添加一项</button></div>
+          <div id="rd-items" class="cost-items"></div>
+        </section>
+        <section class="form-section">
+          <div class="section-heading"><div><h3>制作成本</h3><p>可直接录入单件成本，也可按整包产量或材料用量换算。</p></div><button id="add-material-item" class="button button--secondary" type="button">添加材料</button></div>
+          <div id="material-items" class="cost-items"></div>
+        </section>
+        <div class="dialog-summary"><span>研发成本 <strong id="product-rd-total">¥0.00</strong></span><span>单件制作成本 <strong id="product-unit-cost">¥0.00</strong></span><span>预计单件利润 <strong id="product-unit-profit">¥0.00</strong></span></div>
+        <div class="dialog-actions"><button class="button button--secondary dialog-close" type="button">取消</button><button class="button button--primary" type="submit">保存产品</button></div>
+      </form>
+    </dialog>
+
+    <dialog id="order-dialog" class="dialog dialog--large">
+      <form id="order-form" method="dialog">
+        <div class="dialog-heading"><div><p class="eyebrow">ORDER</p><h2 id="order-dialog-title">新增订单</h2></div><button class="icon-button dialog-close" type="button" aria-label="关闭">×</button></div>
+        <input id="order-id" type="hidden">
+        <div class="form-grid">
+          <label class="field"><span>订单来源</span><select id="order-source" required><option>淘宝</option><option>小红书</option><option>闲鱼</option><option>微店</option><option>其他</option></select></label>
+          <label class="field"><span>订单号</span><input id="order-number" required></label>
+          <label class="field"><span>下单日期</span><input id="order-date" type="date" required></label>
+          <label class="field"><span>收件人</span><input id="order-recipient" required></label>
+          <label class="field"><span>订单状态</span><select id="order-status" required><option value="placed">下单</option><option value="shipped">发货</option><option value="refunded">退款</option><option value="partial_refund">部分退款</option></select></label>
+          <label class="field checkbox-field"><input id="order-cost-incurred" type="checkbox" checked><span>制作成本已经发生</span></label>
+        </div>
+        <section class="form-section">
+          <div class="section-heading"><div><h3>订单产品</h3><p>保存时会固定当时的产品成本。</p></div><button id="add-order-line" class="button button--secondary" type="button">添加产品</button></div>
+          <div id="order-items" class="order-items"></div>
+        </section>
+        <div class="form-grid">
+          <label class="field"><span>实际到手金额</span><div class="input-unit"><span>¥</span><input id="order-received" type="number" min="0" step="0.01" required></div></label>
+          <label class="field"><span>退款金额</span><div class="input-unit"><span>¥</span><input id="order-refund" type="number" min="0" step="0.01" value="0"></div></label>
+          <label class="field"><span>运费</span><div class="input-unit"><span>¥</span><input id="order-shipping" type="number" min="0" step="0.01" value="0"></div></label>
+          <label class="field"><span>其他成本</span><div class="input-unit"><span>¥</span><input id="order-other-cost" type="number" min="0" step="0.01" value="0"></div></label>
+          <label class="field field--wide"><span>备注</span><textarea id="order-note" rows="2"></textarea></label>
+        </div>
+        <div class="dialog-summary"><span>订单标价 <strong id="order-gross-total">¥0.00</strong></span><span>预计制作成本 <strong id="order-cost-total">¥0.00</strong></span><span>预计经营利润 <strong id="order-profit-total">¥0.00</strong></span></div>
+        <p id="order-form-message" class="form-message" role="alert"></p>
+        <div class="dialog-actions"><button class="button button--secondary dialog-close" type="button">取消</button><button class="button button--primary" type="submit">保存订单</button></div>
+      </form>
+    </dialog>
+
+    <dialog id="backup-dialog" class="dialog">
+      <div class="dialog-heading"><div><p class="eyebrow">BACKUP</p><h2>数据备份</h2></div><button class="icon-button dialog-close" type="button" aria-label="关闭">×</button></div>
+      <p id="backup-copy" class="dialog-copy">导出完整数据文件，或导入之前的备份。导入会覆盖当前账号数据。</p>
+      <div class="backup-actions"><button id="export-data" class="button button--primary" type="button">导出 JSON</button><label class="button button--secondary file-button">导入 JSON<input id="import-data" type="file" accept="application/json,.json"></label></div>
+    </dialog>
+
+    <template id="rd-item-template">
+      <div class="cost-row cost-row--rd">
+        <input data-field="name" placeholder="名称" required>
+        <input data-field="quantity" type="number" min="0" step="0.001" value="1" aria-label="用量" required>
+        <input data-field="unit" placeholder="单位" aria-label="单位" required>
+        <input data-field="unitPrice" type="number" min="0" step="0.01" placeholder="单价" aria-label="单价" required>
+        <input data-field="date" type="date" aria-label="发生日期" required>
+        <strong data-total>¥0.00</strong>
+        <button class="row-remove" type="button" aria-label="删除">×</button>
+      </div>
+    </template>
+
+    <template id="material-item-template">
+      <div class="cost-row cost-row--material">
+        <input data-field="name" placeholder="材料名称" required>
+        <select data-field="mode" aria-label="计算方式"><option value="direct">直接单件成本</option><option value="yield">整包可制作数量</option><option value="usage">按材料用量</option></select>
+        <input data-field="packPrice" type="number" min="0" step="0.01" placeholder="价格" aria-label="购买价格" required>
+        <input data-field="packAmount" type="number" min="0" step="0.001" value="1" placeholder="整包量/产量" aria-label="整包数量">
+        <input data-field="unit" placeholder="单位" aria-label="单位">
+        <input data-field="usage" type="number" min="0" step="0.001" value="1" placeholder="单件用量" aria-label="单件用量">
+        <strong data-total>¥0.00/件</strong>
+        <button class="row-remove" type="button" aria-label="删除">×</button>
+      </div>
+    </template>
+
+    <template id="order-item-template">
+      <div class="order-row">
+        <select data-field="productId" required aria-label="产品"></select>
+        <label><span>数量</span><input data-field="quantity" type="number" min="1" step="1" value="1" required></label>
+        <label><span>单价</span><input data-field="unitPrice" type="number" min="0" step="0.01" required></label>
+        <strong data-total>¥0.00</strong>
+        <button class="row-remove" type="button" aria-label="删除">×</button>
+      </div>
+    </template>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
