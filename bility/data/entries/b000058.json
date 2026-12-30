@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "b000058",
+  "revision": 1,
+  "title": "拖动的替代操作",
+  "originalTitle": "Dragging Movements",
+  "disciplines": [
+    "人机交互",
+    "无障碍设计"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论网页实现且拖动并非本质的操作。原生工具控制和必须保留轨迹的任务另论。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅在公交车上调歌单，想把最后一首挪到最前。车一颠，歌就掉在半路。朋友教了个办法，先点歌名，再点目的地。明明还是从最底下挪到最上面，为什么分两次点，事情就简单多了？"
+  },
+  "sections": [
+    {
+      "heading": "手指同时揽了几份活",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一次拖动，手指要对准起点，按下，保持接触并一路移动，最后在目标位置松开。这几个要求绑得很紧。中间一次失去接触，程序就可能把半路当成终点。能点准屏幕上的两个位置，并不保证能稳稳地连起它们。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅第一次把歌放到了第四首。第二次他用另一只手攥住扶杆，手指按稳了，歌单却开始自动往上滚。等他反应过来，该停的那一行又从指尖溜过去了。"
+        }
+      ]
+    },
+    {
+      "heading": "把起点交给软件记住",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "给拖动提供替代操作，指的是用单个指针、不必拖动也能办成同一件事。比如点一下选中项目，手离开后软件仍保留这个选择，再点目的地。对用轨迹球或头部指针的人，少掉的正是边移动边按住这一重负担。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果任务本身就是画出一笔曲线，轨迹里的弯折同样是作品的一部分，两个端点没法代替整条线。能否拆开，得看中间那段路携带了什么信息。"
+        },
+        {
+          "type": "example",
+          "text": "歌单只关心谁排在谁前面。下一站小帅先选了歌，腾出手刷卡，下车以后才点了第一行。软件把这两个相隔半分钟的动作接成了同一次移动。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000058-ink.png",
+          "alt": "左边手指按住末行一路拖到顶部，右边先点选末行，再点目标行。",
+          "caption": "一条连贯的轨迹和分开的两次点击可以得到相同的歌单顺序。数字代表点击次序。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 2.5.7: Dragging Movements",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000061",
+      "relation": "contrast",
+      "reason": "拖动要求按住的同时移动，取消操作则关心松手以前能否反悔。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

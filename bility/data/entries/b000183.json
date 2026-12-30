@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000183",
+  "revision": 1,
+  "title": "评分者间信度",
+  "originalTitle": "Interrater Reliability",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "测量方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "两人分数为自拟示例，平均分不能替代一致性评估。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美参加朗读比赛，三位评委的平均分都在八十分上下。主办方觉得尺度很统一，直到有人把每位选手的分数横着看了一遍。为什么三个平均分几乎一样的评委，选出来的第一名却能排在彼此的末尾？"
+  },
+  "sections": [
+    {
+      "heading": "得把同一位选手对起来",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "评分者间信度考察不同观察者对同一批对象作出判断时，结果有多一致。比较各人给出的总平均，保留了整体打分高低，却可能把谁得到高分、谁得到低分全部抹平。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "两位选手，一名声音很响，另一名停顿细腻。第一位评委分别打九十和七十，第二位正好打七十和九十。两张表平均都是八十，喜欢的却是相反的人。"
+        }
+      ]
+    },
+    {
+      "heading": "听到的可能是两个标准",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "评分依赖观察者判断时，需要让多位评分者接触同样的材料，再比较他们的记录。给类别和给连续分数，评价一致性可以采用不同办法，选哪一种还取决于想保留什么区别。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "评委可能很一致地偏爱一种口音，这也不能证明分数就代表了朗读水平。反过来，比赛若刻意让不同评委各评一个项目，就没理由强求分数相同。"
+        },
+        {
+          "type": "example",
+          "text": "复盘时三人都圈出“感染力”。一位听的是最后一排能不能听清，一位记的是人物转身时那半秒停顿。那张评分表上，这一栏足足占了四十分。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Reliability and Validity of Measurement",
+      "url": "https://opentextbc.ca/researchmethods/chapter/reliability-and-validity-of-measurement/",
+      "locator": "Interrater Reliability",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000182",
+      "relation": "contrast",
+      "reason": "复测比较两个时间的结果，评分者间信度比较换一个人来评会怎样。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

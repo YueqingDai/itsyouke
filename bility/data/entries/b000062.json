@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000062",
+  "revision": 1,
+  "title": "可访问名称与可见标签",
+  "originalTitle": "Label in Name",
+  "aliases": [
+    "名称中的标签"
+  ],
+  "disciplines": [
+    "人机交互",
+    "无障碍设计"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "只讨论名称与可见文字之间的关系，识别率和纯图标的命名需另查。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美双手沾着面粉，想用语音控制把食谱翻到下一步。屏幕上写着“继续”，她念了三遍，页面毫无反应。家人试着说了句“点下一步”，屏幕立刻翻过去了。按钮背后怎么还藏着另一个名字？"
+  },
+  "sections": [
+    {
+      "heading": "一个按钮，两份称呼",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "按钮上印出的文字是它的可见标签。辅助工具要定位这个按钮，还会用到程序能取得的可访问名称。在普通的文字按钮上，两份称呼往往来自同一行字。制作页面时另外指定了名字，就可能让它们分开。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "食谱以前的按钮叫“下一步”，后来编辑觉得“继续”更顺口。设计稿换了字，程序单独留给辅助工具的名称还沿用旧稿。小美念的是眼前唯一看得见的提示，系统查找的却是另一份名单。"
+        }
+      ]
+    },
+    {
+      "heading": "多几个字行不行",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "网页无障碍指南要求这类控件的名称包含标签里的文字。名字还可以提供必要的补充。几个按钮都写着“继续”，程序能取得的名称可以分别是“继续揉面”和“继续烘烤”，保留下眼前那两个字。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果控件只画了一支没有文字的箭头，页面仍有必要让辅助工具知道它的用途。只是这时没有一行现成的字可以照着念，已经是另一个问题。"
+        },
+        {
+          "type": "example",
+          "text": "做第二盘面包时，家人提议把按钮上的字也写成“继续烘烤”。小美这回隔着半个厨房就叫对了名字。至于能不能听清，还得看打蛋器开没开。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 2.5.3: Label in Name",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000059",
+      "relation": "contrast",
+      "reason": "链接目的关系到人能否理解入口，名称匹配则关系到软件能否听懂人点的是哪个入口。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000122",
+  "revision": 1,
+  "title": "程序化决策",
+  "originalTitle": "Programmed Decisions",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "分类取决于当事人已有的应对程序和具体情境。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "影院每晚都要捡到几把伞，贴日期、拍照、放进失物柜，一分钟就能办完。有天保洁员捡到的还是把伞，值班经理却连打了五通电话。为什么伞柄上多了一个签名，整套熟练动作就不够用了？"
+  },
+  "sections": [
+    {
+      "heading": "熟悉的麻烦已经有答案",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "程序化决策指某类问题反复出现，人或组织逐渐形成一套可以重复使用的应对办法。这里的程序可以是一张纸上的规定，也可以是熟练到不用细想的做法。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "散场后两位观众都来认领这把伞，说得出颜色，也都能背出签名。原来当晚有导演见面会，同一批纪念伞发了两百把。登记簿上用来核对身份的特征全撞在一起。"
+        }
+      ]
+    },
+    {
+      "heading": "第一次得重新想，第二次未必",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "少见、重要又缺乏现成答案的问题，常需要另找信息，权衡几种处理方案，属于非程序化决策。等同类事情一再出现，原先的例外也可以被吸收到日常规则里。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "事情看起来罕见，处理办法却可能早就有了。要是失物柜对多人认领已有流程，经理拿起电话逐项核实，依然可以是在照程序办事。"
+        },
+        {
+          "type": "example",
+          "text": "下一次见面会，工作人员给纪念伞系了能写座位号的纸条。保洁员照旧拍照，这次还把纸条翻了过来。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Understanding Decision Making",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s15-02-understanding-decision-making.html",
+      "locator": "Types of Decisions",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000121",
+      "relation": "contrast",
+      "reason": "满意化涉及搜到哪一步停止，程序化决策关心有没有现成的处理办法。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

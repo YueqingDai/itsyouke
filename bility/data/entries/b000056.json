@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000056",
+  "revision": 1,
+  "title": "状态消息",
+  "originalTitle": "Status Messages",
+  "disciplines": [
+    "无障碍设计",
+    "人机交互"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "关注无须移动焦点的结果与进度，不能保证所有辅助工具都采用同一种播报方式。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅帮店里试用新的进货网站。每按一次“加入”，角落里的数就加一。一起测试的盲人店员却把同一包纸杯加了三次。按钮每次都按对了，为什么耳机里一直听不出有没有成功？"
+  },
+  "sections": [
+    {
+      "heading": "购物车在另一个角落",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "读屏软件可以跟着当前操作位置朗读。加入商品以后，手还停在纸杯旁边，小计却在页面另一头变了。状态消息处理的正是这种情况，操作已有结果，使用者仍然留在原处，需要一种能把变化传过去的办法。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "店员听到的始终是“纸杯，加入”。第一次没反应，第二次还没反应，第三次干脆打开购物车核对。原来网页已经把三包都记上了。眼睛扫一下角落就能完成的确认，他得先放下手头的清单。"
+        }
+      ]
+    },
+    {
+      "heading": "让消息过来，还是让人过去",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "网页能把这类消息的角色或属性交代给辅助技术，让软件有机会主动读出结果，无须把键盘焦点移过去。这样一句“已加入一包纸杯”过后，店员可以接着挑杯盖。实际怎样播报还取决于软件和个人设置。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "需要当场选择替代品的缺货对话框又是另一回事。人已经被带进一项新任务，接下来要做决定。把每个小变化全念出来也会打断挑货。"
+        },
+        {
+          "type": "example",
+          "text": "第二轮测试，店员听见“购物车里共三件”，停了一下。先前还放着两盒茶包。报总数虽然及时，报清刚加的是哪一包，才省掉这一次心算。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 4.1.3: Status Messages",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000055",
+      "relation": "contrast",
+      "reason": "状态消息补充当前任务的进展，主动跳转会把操作位置一起带走。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

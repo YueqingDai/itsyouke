@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000176",
+  "revision": 1,
+  "title": "外部性",
+  "originalTitle": "Externalities",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "经济学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "以交易之外的影响解释概念，实际净影响需要独立测量。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "巷口面包店新装了排风扇。每天六点，隔壁花店老板闻着黄油味起床，楼上的夜班司机却被嗡嗡声吵得刚睡下就醒。为什么这两位从来没进店的邻居，也得算进一炉面包的账里？"
+  },
+  "sections": [
+    {
+      "heading": "收银台找不到的那一栏",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一项活动给没有参与这笔交易的人带来代价或好处，而这些影响没有通过相关交易得到补偿或付费，经济学称之为外部性。代价属于外部成本，好处则属于外部收益。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "买面包的客人付了钱，店主用来买面粉、付电费。司机为了白天补觉，后来花钱换了一套窗帘和隔音窗。他没买过那只面包，收银系统里自然也找不到这笔开支。"
+        }
+      ]
+    },
+    {
+      "heading": "店里合算跟整条巷子合算",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "如果经营者作决定时只看自己承担的成本和收到的回报，一些由他人承担的影响就可能被漏掉。把这些影响也考虑进来，对同一项活动做多做少的判断可能改变。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "有人喜欢香味，有人闻了发腻，不能替整条街算成同一笔好处。若店主已经跟邻居商量时段并承担了隔音支出，原先那笔账也要重新划分。"
+        },
+        {
+          "type": "example",
+          "text": "后来店里试着晚一小时开风扇。老板先看了当天卖出的数量，傍晚又多跑了一趟楼上，问司机那一觉睡到了几点。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Market Failure",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s09-03-market-failure.html",
+      "locator": "External Costs and External Benefits",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000163",
+      "relation": "contrast",
+      "reason": "营业额只记录交易双方的钱，旁人受到的影响可能没进账本。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

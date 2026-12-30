@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000142",
+  "revision": 1,
+  "title": "全球在地化",
+  "originalTitle": "Glocalization",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "文化人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "概念描述跨地域形式的本地调整，门店故事为情境示例。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美在旅行时爱上一家连锁早餐店，回家发现街角也开了。招牌一样，纸袋也一样，打开袋子，最熟悉的大面包却被切成六块，还多了一盒蘸料。为什么开到家门口的同一家店，反倒吃出了早茶的味道？"
+  },
+  "sections": [
+    {
+      "heading": "一份早餐怎么上桌",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "全球在地化指跨地区流动的观念或做法，在落地时经过调整，成了当地人熟悉、愿意接受的样子。调整可以落在口味上，也可以落在一份东西该怎样卖、怎样分享。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "旅行时小美排队买的是一个人边走边吃的早餐。家门口这家早上最忙的是几张圆桌，老人点两份面包，再添几样小食，坐下来一人夹一块。"
+        }
+      ]
+    },
+    {
+      "heading": "传来的东西也会被重新安排",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "把这种变化叫作在地化，关注的是外来形式跟当地实践怎样结合。品牌和产品的大框架可以继续保留，真正发生改变的却可能是人们拿它来做什么。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "碰上店员临时把面包切开方便打包，证据就很弱。要是所有地区都同时换成六块装，也可能是统一改版。得看看调整跟本地用餐方式究竟有什么联系。"
+        },
+        {
+          "type": "example",
+          "text": "后来小美看见柜台上压着两张点单纸。一张写着赶车带走，另一张写着加碟上桌。整只面包还在，只是得先说今天准备在哪儿吃。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Globalization",
+      "url": "https://pressbooks.pub/perspectives/chapter/globalization/",
+      "locator": "Glossary · Glocalization",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000136",
+      "relation": "contrast",
+      "reason": "一地的饮食习惯还会改变从外面传来的商品和做法。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

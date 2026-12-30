@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000114",
+  "revision": 1,
+  "title": "角色模糊",
+  "originalTitle": "Role Ambiguity",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "须区分职责不明、要求冲突和单纯忘记执行。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "六点散场，场地里还剩一只巨大的充气兔子。主办方、搭建师傅和场馆值班员都在等它放完气。过了十分钟兔子仍挺着耳朵。为什么三个人都知道阀门在哪儿，却谁也没去拧？"
+  },
+  "sections": [
+    {
+      "heading": "一句负责到底包了多少事",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "角色模糊指一个人对岗位的职责、权限或别人期望的表现缺少清楚的认识。即使所有人都认同最后要把场地清空，这种不确定也可能留在某一个具体动作上。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "搭建合同写着师傅负责拆除，活动群里却说主办方负责收尾。师傅不知道还有没有补拍，主办方以为场馆要先验收，值班员还在等人通知可以进场检查。"
+        }
+      ]
+    },
+    {
+      "heading": "等一等也成了一种选择",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "角色模糊是工作压力的一种来源。当责任范围说不清，行动的人很难预判自己的决定会被当成主动承担，还是擅自越过了本该由别人把守的一道关。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "假如摄影师明确要求保留布景，场馆又明确要求立即撤走，负责人面对的就是两项互不相容的要求。每一项都可以说得非常清楚。"
+        },
+        {
+          "type": "example",
+          "text": "最后摄影师发来一张带时间的收工照，说撤场一直由主办方签字。小美翻到表格背面，才看见自己名字旁边还空着一栏。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · What Is Stress?",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s11-02-what-is-stress.html",
+      "locator": "Workplace Stressors · Role Demands",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000094",
+      "relation": "contrast",
+      "reason": "两条明确的要求可以互相打架，这里连要求究竟是什么都没有说清。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

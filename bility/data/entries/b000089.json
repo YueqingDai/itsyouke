@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000089",
+  "revision": 1,
+  "title": "文化相对主义",
+  "originalTitle": "Cultural Relativism",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "这里采用跨文化理解的分析视角，示例没有指定真实地域习俗。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "第一次到同事家吃饭，小美把碗里的饭粒扒得干干净净，主人转身又给她添满。她只好再吃一碗。回家才知道，一方怕剩饭显得失礼，一方怕客人没吃饱。到底是谁不懂餐桌礼貌？"
+  },
+  "sections": [
+    {
+      "heading": "好客这件事怎么认",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "文化相对主义要求把习惯放回它所在的生活条件与意义系统中理解。与之相对，用自身熟悉的规矩当作衡量所有群体的尺子，很容易让陌生做法一开始就显得不够体面。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "在小美家，客人把饭吃完，端碗的人会很高兴，觉得饭菜合口。在同事家，盛饭的人习惯盯着哪只碗快空了，担心客人碍着面子不主动开口。两边都花了心思，传出去的信号恰好错开。"
+        }
+      ]
+    },
+    {
+      "heading": "先问这一家怎么做",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "比较不同实践时，要了解当地人如何解释、什么关系里适用、哪些人并不照做。这样才有可能看见一项习俗在具体场合承担的作用，而不只是记录它偏离熟悉做法有多远。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "两家的饭桌不能代表两个地区，更不能推出当地所有人只接受一种礼仪。理解一个习惯的来历，也不等于必须赞成它带来的全部后果。"
+        },
+        {
+          "type": "example",
+          "text": "下一次做客，主人刚拿起饭勺，小美就夸米饭香，顺便说已经吃饱。饭勺停了一下，落进了主人自己碗里。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Cultural Diversity",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s06-03-cultural-diversity.html",
+      "locator": "Cultural Relativism and Ethnocentrism",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000088",
+      "relation": "contrast",
+      "reason": "日常规范解释熟悉环境中的得体行为，相对视角提醒跨场合判断时要辨认标尺。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

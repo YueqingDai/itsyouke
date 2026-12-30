@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000070",
+  "revision": 1,
+  "title": "否定极性词",
+  "originalTitle": "Negative Polarity Items",
+  "aliases": [
+    "负极项"
+  ],
+  "disciplines": [
+    "语言学",
+    "语义学"
+  ],
+  "kind": "语言现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "英语极性用法有多种许可环境，向下蕴涵是分析线索，不能概括所有 any。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美帮朋友改英文邮件，把“没收到任何回复”改成“收到了回复”，顺手把 any 也删了。可下一句“如果收到任何回复”里并没有否定词，她却把 any 留了下来。这个词到底在等什么信号？"
+  },
+  "sections": [
+    {
+      "heading": "没有出现 not 的地方",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "英语里有些表达偏爱特定的语言环境，否定句是最容易想到的一种。语言学称这类表达为否定极性项。讨论的是某个具体用法，不能只凭字母相同就把一个词的全部意思塞在一起。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "邮件原先说的是一条回复也没收到。那当然也没收到编辑的回复。换成已经收到回复，情况就不一样了，来信的可能是系统，编辑那边未必有消息。"
+        }
+      ]
+    },
+    {
+      "heading": "从大范围推到小范围",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一种分析关注推理能否从宽的范围走向窄的范围。“如果收到回复，就存档”这条约定，在普通的理解下也涵盖收到编辑回复的情形。条件句的前半段能让一些极性表达出现，即便表面没有否定词。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "只找一个否定字很容易漏掉这类环境。反过来，表示任意挑选时，英语也能用 any，像是随便挑一天。那里的选择自由和这封邮件里哪怕一封的意思有别。"
+        },
+        {
+          "type": "example",
+          "text": "小美最后把邮件念了一遍。前半段在报告收件箱里已经有什么，后半段在约定哪怕进来一封该怎么办。同一个词在两处的去留，恰好把这层差别露了出来。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 7.13 Negative polarity items",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/7-13-negative-polarity/",
+      "locator": "7.13 Negative polarity items 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000064",
+      "relation": "contrast",
+      "reason": "蕴涵讨论真假之间的约束，极性词则让这种推理方向影响哪些表达自然。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

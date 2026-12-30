@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000081",
+  "revision": 1,
+  "title": "词义的过度扩展与不足扩展",
+  "originalTitle": "Overextension and Underextension",
+  "disciplines": [
+    "心理语言学"
+  ],
+  "kind": "研究方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "早期词义范围的描述不用于诊断。具体相似特征和找词原因只是可能解释。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "楼下的金毛叫狗狗，隔壁家的猫也被喊狗狗。可妈妈拿来另一双拖鞋，小孩偏偏不肯叫鞋，非得床底下那双才算。为什么有些词到了孩子嘴里管得特别宽，有些又只管家里那一件？"
+  },
+  "sections": [
+    {
+      "heading": "新词先落在哪儿",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "孩子早期使用一个名词时，覆盖的范围有时比成人惯用的范围大，叫过度扩展。有时范围更小，叫不足扩展。这里对照的是这个词通常指向哪些对象，跟一句话能说多长是两件事。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "猫和狗都有毛、会跑，孩子也许抓住了某些共同之处。床底那双鞋天天陪着出门，别的鞋颜色不同、摸起来也不一样。大人拿同一个词叫它们时，孩子还可能在试这个词能用到多远。"
+        }
+      ]
+    },
+    {
+      "heading": "说得出和认得出",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "随着接触的事物和说法增加，早期的词义范围可能逐渐接近周围人的用法。观察这一过程，既可以听孩子主动拿什么词叫东西，也可以看听到名称时他从哪些对象里选择。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一时叫不上猫的名字，也可能先借最熟的词招呼一下。只记下说错的那一次，还很难把找词困难和分类范围分开。"
+        },
+        {
+          "type": "example",
+          "text": "过了几天，外婆问猫去哪儿了。孩子直奔窗帘，拉出一条小尾巴，转头又兴高采烈地喊了一声狗狗。两本记录本上，这一回得写下不同的事。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 11.8. Developing word meanings",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/11-8-developing-meaning/",
+      "locator": "11.8. Developing word meanings 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000066",
+      "relation": "contrast",
+      "reason": "典型性比较类别里的成员，词义扩展考察孩子暂时把哪些对象算了进来。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

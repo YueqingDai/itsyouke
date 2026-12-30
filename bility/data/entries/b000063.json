@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000063",
+  "revision": 1,
+  "title": "结构歧义",
+  "originalTitle": "Structural Ambiguity",
+  "aliases": [
+    "句法歧义"
+  ],
+  "disciplines": [
+    "语言学",
+    "语义学"
+  ],
+  "kind": "语言现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "中文名单是自拟说明。句法有多种分析不代表每种读法在现场都同样自然。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "家族群里说周末一起去接“小美的姐姐和同事”。小帅开着五座车到了车站，发现来的是姐姐，还有发消息那位叔叔的同事。为什么名单里的每个词都认识，来接谁却能看出两个版本？"
+  },
+  "sections": [
+    {
+      "heading": "一串字能装下两张名单",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "词在纸上一字排开，理解时却要先抱成团。有的词修饰紧挨着的一小组，有的能管到更大的组合。相同的一串词如果能组成两套结构，意思也跟着变，语言学里称为结构歧义。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅听到的是“小美的〔姐姐和同事〕”。他原先还盘算，要不要顺便请小美公司的同事给她带个文件。叔叔心里的名单却是“〔小美的姐姐〕和〔同事〕”。同事前面省掉的是叔叔自己。"
+        }
+      ]
+    },
+    {
+      "heading": "谁戴着望远镜",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "教材用一个英语句子展示类似的现象。句尾表示望远镜的短语，既能放进描述人物的那一组，也能跟观察这个动作连起来。前一种读法交代那人随身带着什么，后一种交代观察者靠什么看见了人。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这跟一个词本来就有两个意思还有点距离。两张名单里，“姐姐”和“同事”都沿用平常的意思。变化落在“小美的”究竟到哪里收住。"
+        },
+        {
+          "type": "example",
+          "text": "车站那头又发来一条消息，“先接小美的姐姐，再去南出口接老张，叔叔单位的”。这回谁也没再追问那份文件要交给谁。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 6.17 Trees: Structural ambiguity in syntax",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/structural-ambiguity/",
+      "locator": "6.17 Trees: Structural ambiguity in syntax 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000006",
+      "relation": "contrast",
+      "reason": "会话含意依赖交谈背景，结构歧义可以在句子内部找到两种分组。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

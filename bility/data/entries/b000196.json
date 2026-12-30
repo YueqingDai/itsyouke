@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "b000196",
+  "revision": 1,
+  "title": "分层抽样与整群抽样",
+  "originalTitle": "Stratified and Cluster Sampling",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "研究设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "采用单阶段整群抽样示例，楼层和户数均为自拟。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "一栋小楼三层，每层三户。物业想随机找三户问问楼道灯够不够亮。小帅跑遍三层，小美一口气敲完二楼三扇门就回去了。为什么俩人都照着抽签结果办事，交上来的楼层名单却差这么多？"
+  },
+  "sections": [
+    {
+      "heading": "先分好组，再决定抽什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "分层抽样先把总体划成几层，再从每层里抽取一部分。单阶段整群抽样则先把总体分成若干群，随机抽中其中一些群，把入选群里的成员全部纳入。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅把各层门牌分装进三个袋子，每袋抽一张。小美的袋子里总共只有三张纸，写着一楼、二楼、三楼。她抽中二楼，整层的名字就一起进了名单。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000196-ink.png",
+          "alt": "左楼每层各亮一户，右楼只有中间一层亮起，共三户。",
+          "caption": "每扇窗代表一户，亮色表示抽中。左图从每层随机抽一户，右图随机抽一层，再访问全层。两种结果均为示例。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "少跑两层也有代价",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "分层可以确保关心的各层都有人入样。整群能把访问地点集中起来，节省路程。如果同群成员很相似，问一整群带来的信息可能比把访问分散到各处更重复。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "二楼窗外恰好有一盏路灯，三个邻居对夜间亮度的体验也许特别接近。随机抽中二楼依然是随机，只抽一群却很难看见楼层之间的差异。"
+        },
+        {
+          "type": "example",
+          "text": "物业把两张名单拼起来才发现，同样写着“抽三户”，一张签上印的是门牌号，另一张签上只有一个楼层号。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Statistics Canada · 3.2.2 Probability sampling",
+      "url": "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm",
+      "locator": "Stratified sampling, Cluster sampling and Multi-stage sampling",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000194",
+      "relation": "contrast",
+      "reason": "便利抽样跟着容易接触的人走，这两种办法先规定随机抽取的单位。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

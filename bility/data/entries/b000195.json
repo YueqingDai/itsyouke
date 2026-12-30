@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000195",
+  "revision": 1,
+  "title": "无应答偏差",
+  "originalTitle": "Nonresponse Bias",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "问卷与调查方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "偏差来自与研究变量有关的应答差异，低回收率本身不足以定性。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "物业从全楼随机抽了六十户，挨家打电话问白天在家办公吵不吵。接通的人大多说能忍。小美翻出自己的三通未接来电，全在她抱着电脑去咖啡馆的下午。为什么抽名单时没落下她，最后的结果却可能漏掉一类住户？"
+  },
+  "sections": [
+    {
+      "heading": "抽中以后还有一关",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "被选中参加调查的人未必都作答。若回答者和未回答者在研究所关心的方面系统地不同，仅凭收回的回答估计整体情况，就可能产生无应答偏差。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "楼上装修最响那几天，小美把工作搬到了街角。家里的固定电话没人接。隔壁戴着耳机继续在家办公的住户倒是每回都接到了，还夸物业问得仔细。"
+        }
+      ]
+    },
+    {
+      "heading": "少了多少跟少了谁",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "回收率能说明收到了多大一部分回答，却不能单独给出偏差的方向和大小。哪怕最初抽样安排得很仔细，后面谁更可能回应，仍会改变最后能看见的样本。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "没接电话的人也可能在出差，或者根本不在家办公。只有进一步接触其中一部分人，了解缺席缘由和实际感受，才好判断原先的估计偏向哪里。"
+        },
+        {
+          "type": "example",
+          "text": "晚上回访时小美接了电话。物业问家里现在安不安静，她说安静极了，电钻跟物业的白班是同一个点下班。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Conducting Surveys",
+      "url": "https://opentextbc.ca/researchmethods/chapter/conducting-surveys/",
+      "locator": "Nonresponse Bias",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000194",
+      "relation": "contrast",
+      "reason": "便利抽样可能从开始就够不到某些人，无应答偏差发生在名单已经选好之后。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

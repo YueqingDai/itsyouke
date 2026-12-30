@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
-  "count": 50,
+  "count": 200,
   "searchFiles": [
-    "search/b0000.json"
+    "search/b0000.json",
+    "search/b0001.json",
+    "search/b0002.json"
   ],
   "entries": [
     {
       "id": "b000001",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000001.json",
       "title": "变化盲视",
       "originalTitle": "Change Blindness",
@@ -40,12 +42,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "你正给陌生人指路，两个工人抬着一扇门从你们中间穿过。你侧身让路，抬起手继续指向图书馆。现在听你说话的，已经换了一个人。"
+        "text": "小美去参加表姐的婚宴，电梯到三楼，门一开，整层都在装修。翻出昨晚她重发的请柬，宴会厅明明在五楼。小美昨晚还帮表姐校对过，连新郎名字里多了一撇都挑出来了。可宴会厅从三楼挪到了五楼，为什么那么大的字她反而没看见？"
       }
     },
     {
       "id": "b000002",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000002.json",
       "title": "柠檬市场",
       "originalTitle": "The Market for Lemons",
@@ -65,12 +67,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "二手镜头挂了一个月，买家都在问有没有摔过。你拍了十张外观照，最高出价还是只有一千五。你决定留着自己用。隔天，另一支外观差不多、对焦偶尔失灵的镜头卖出去了。"
+        "text": "“跑焦吗？”买家看完卖家发来的对焦视频，回了句“一千五，能出的话今天取”。卖家打了一行“这支镜头天天拿来接活”，又删了。换他买二手，也不敢光信这句话。买家怕买到坏的，出价都留了余地。可这么一来，谁还舍得把好镜头拿出来卖？"
       }
     },
     {
       "id": "b000003",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000003.json",
       "title": "弱关系的力量",
       "originalTitle": "The Strength of Weak Ties",
@@ -80,9 +82,9 @@
       ],
       "minutes": 2,
       "preview": {
-        "src": "images/b000003-ties-ink-b.png",
-        "alt": "左右两组人各有多条内部连线，中央只靠你与摊主之间的一条虚线相连。",
-        "caption": "虚构的人际网络。金色虚线连接你和摊主，消息可以从另一个圈子沿这条联系传来。",
+        "src": "images/b000003-ties-xiaoshuai.png",
+        "alt": "左右两个圈子各有多条内部连线，只有小帅与摊主之间的金色虚线横跨两个圈子。",
+        "caption": "虚构的人际网络。金色虚线连接小帅和摊主，消息可以沿着这条联系从另一个圈子传来。",
         "credit": "Bility · AI 生成示意图",
         "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
         "sourceId": "s1"
@@ -103,12 +105,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "发了条找工作的朋友圈，三个最好的朋友转来同一张招聘海报。第四条消息来自半年前拼过一次展位的摊主。他问，你愿不愿意去一家正在筹备、还没取好名字的工作室聊聊。"
+        "text": "小帅找工作那阵，三个好友发来招聘截图，连右上角的电量都一样。倒是有个眼生的联系人问“上次搭的展台，还有照片吗？”小帅把聊天记录往上翻了半年才想起他是谁。为什么一条朋友们都没听过的工作消息，偏偏从他这儿传了过来？"
       }
     },
     {
       "id": "b000004",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000004.json",
       "title": "辛普森悖论",
       "originalTitle": "Simpson’s Paradox",
@@ -137,12 +139,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "两家修理店各接了一百单。单看换屏，甲店修得更好。单看救进水机，也是甲店更好。可把两种订单加起来，乙店修好的手机竟比甲店多了整整二十二台。"
+        "text": "小美的手机掉进洗菜盆，捞出来屏幕已经黑了。楼下师傅拆开看了一眼，让她去街对面。可街坊群里刚有人算过，对面那家修好的比例更低。师傅说，光看进过水的，对面修得好，换屏也是。那为什么两样生意加起来，反倒是对面输了？"
       }
     },
     {
       "id": "b000005",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000005.json",
       "title": "意符",
       "originalTitle": "Signifiers",
@@ -166,12 +168,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "旅馆的床头柜上有一块齐平的木板。你找了半天插座，最后发现木板右下角的漆比别处亮了一点。顺手往那儿一按，盖板弹起来，露出两个插孔。"
+        "text": "住客的手机只剩百分之一的电，他趴在床边找了半天插座。床头柜上有一小块漆，亮得像沾了油。拿纸巾一擦，盖板弹开了，插座就在里面。隔壁房刚把这块木板重新刷过。为什么刷得越干净，下一位住客反而越难找着开关？"
       }
     },
     {
       "id": "b000006",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000006.json",
       "title": "会话含意",
       "originalTitle": "Conversational Implicature",
@@ -191,12 +193,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "你在群里问，今晚十个人的票都买到了吗？负责抢票的朋友回了一句，“买到了几张。”你已经开始盘算，谁愿意改坐明早那班车。"
+        "text": "小帅刚进饭店，服务员就问起不起菜。他边找包间边给朋友打电话。“人都到了吗？”“到了几个。”他捂住话筒，示意服务员再等等。挂了电话他才想起来，朋友明明说的是“到了几个”。那个让他决定先不上菜的“只”字，是谁加上的？"
       }
     },
     {
       "id": "b000007",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000007.json",
       "title": "拍频",
       "originalTitle": "Beat Frequency",
@@ -220,12 +222,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "两台小风扇并排开着，桌边传来一阵一阵的嗡鸣，像有只手在慢慢拧动音量旋钮。单独关掉任何一台，余下的那阵声音又变得很平稳。"
+        "text": "小美午睡时总觉得电扇忽快忽慢。关了床头那台，嗡嗡声稳了。再打开，改关室友那台，也稳了。两台一起开，声音又一阵响、一阵轻。要是两台电扇转得都挺稳，为什么凑到一起，听着倒像有人在拧调速旋钮？"
       }
     },
     {
       "id": "b000008",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000008.json",
       "title": "外适应",
       "originalTitle": "Exaptation",
@@ -249,12 +251,12 @@
       "caution": false,
       "intro": {
         "type": "analogy",
-        "text": "旧厂房改成了画廊。屋顶朝北的一排高窗给画布铺上柔和的光，连最挑剔的策展人也很满意。翻到旧照片才知道，这片光最早照着的是一排需要辨认细线的织机。"
+        "text": "搬完家，小帅在书桌边夹了两只长尾夹，充电线穿过铁丝圈，拔了也不会滑到桌子背后。用久了，真要夹一摞纸时，反倒得满屋找夹子。看着这么合适，还以为它生来就是理线的。鸟的羽毛这么适合飞，最早的羽毛也一定是用来飞的吗？"
       }
     },
     {
       "id": "b000009",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000009.json",
       "title": "燃素说",
       "originalTitle": "Phlogiston Theory",
@@ -282,12 +284,12 @@
       "caution": true,
       "intro": {
         "type": "example",
-        "text": "炭盆里原先沉甸甸的一堆木炭，烧到早晨只剩下一小撮灰。把灰倒在秤盘里，很容易想到一个解释。炭里有什么东西，趁着火光跑掉了。"
+        "text": "烧烤摊收摊，最省力的活儿是倒炭灰。傍晚搬上车的那一大袋炭，最后用个小铁簸箕就能收走。以前有人据此猜，燃烧就是有东西从里面跑了出去。可把某些金属放在空气里烧，留下来的东西为什么反倒比原先更重？"
       }
     },
     {
       "id": "b000010",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000010.json",
       "title": "莫扎特效应",
       "originalTitle": "Mozart Effect",
@@ -315,12 +317,12 @@
       "caution": true,
       "intro": {
         "type": "example",
-        "text": "午后你坐在教室里，听了一段轻快的音乐，接着做一套在脑中翻转图形的题。隔壁教室的人安静地坐了同样久，平均少答对两题。黑板上有人写下了曲作者的名字，莫扎特。"
+        "text": "小美写报告卡了半下午，随手点开一个叫“莫扎特高效专注”的歌单，一口气写完两页。第二天又去找它，才发现昨天开着随机播放，头一首根本就不是莫扎特。要弄清莫扎特到底有没有特别之处，为什么光拿听音乐和安静坐着比还不够？"
       }
     },
     {
       "id": "b000011",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000011.json",
       "title": "间隔效应",
       "originalTitle": "Spacing Effect",
@@ -340,12 +342,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "博物馆闭馆前，讲解员把一批陌生的器物名念了两遍。第二天志愿者们还认得大半。离下一次带团还有三个月，如果只能再练一回，大家开始犹豫要不要现在就把卡片拿出来。"
+        "text": "周末第一次替人讲解，博物馆都闭馆了，小帅还背得出展柜里那串器物名。睡前他刚点开录音，排班表发来了。下回轮到他已经是三个月后。要是明早就得再讲一遍，他今晚肯定会听。可要管到三个月后，这一遍是趁热听，还是等忘掉一点再听？"
       }
     },
     {
       "id": "b000012",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000012.json",
       "title": "测试效应",
       "originalTitle": "Testing Effect",
@@ -378,12 +380,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "你把相机说明书里关于多重曝光的那页看了四遍。看最后一遍时，连下一句在哪儿换行都很熟悉。周末站到桥上，朋友把相机递过来，你却不知道该从哪个菜单开始讲。"
+        "text": "相机说明书里讲多重曝光的那一页，小美看得连哪儿换行都记住了。周末朋友举着相机等她教，她把十来个菜单一个个点开，又一个个退出来。要是昨晚再多花五分钟，为什么合上书试着回想一遍，可能比照着那页再读一遍更管用？"
       }
     },
     {
       "id": "b000013",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000013.json",
       "title": "情境依赖记忆",
       "originalTitle": "Context-Dependent Memory",
@@ -406,12 +408,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "回老家路过拆了一半的文具店，你突然想起小学时给老板起的绰号。就在前一天的同学聚会上，六个人凑在一桌，想了十分钟也没人说得出来。"
+        "text": "初中同学聚餐，聊到校门口文具店那个爱赊账给学生的老板。满桌人都记得他有个外号，愣是谁也想不起来。散场后，两位老同学结伴回家，刚走到那扇绿卷帘门前，就同时喊了出来。门上又没写字，怎么一走到这儿就想起来了？"
       }
     },
     {
       "id": "b000014",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000014.json",
       "title": "误导信息效应",
       "originalTitle": "Misinformation Effect",
@@ -435,12 +437,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "小区门口两辆车蹭了一下。你看完行车记录仪，群里有人追问，“撞得那么狠，当时车速有多快？”你把进度条往回拖，想找找自己刚才漏看的那一声巨响。"
+        "text": "小区群里有人发了段车库剐蹭的视频。小帅第一遍只顾着认车牌。往下翻，有人问“撞那么狠，车里有小孩吗？”他再想起那段画面，好像连撞击声都听见了。点开一看，视频是静音的。后来读到的那句话，能改变他对先前那几秒的记忆吗？"
       }
     },
     {
       "id": "b000015",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000015.json",
       "title": "注意瞬脱",
       "originalTitle": "Attentional Blink",
@@ -477,12 +479,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "相机在同一位置飞快地回放一串连拍。你盯着画面，想记住第一个冲线的人穿几号，又想看紧随其后的队伍里有没有红帽子。号码看清了，红帽子却得倒回去才找得到。"
+        "text": "半马结束，朋友把冲线视频发给小美，问那顶红帽子是不是也拍进去了。小美刚认出自己胸前的号码，画面就晃到地上去了。倒回去只盯红帽子，一遍就找到了。为什么忙着认清第一样东西时，紧跟着出现的第二样，反而更容易漏看？"
       }
     },
     {
       "id": "b000016",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000016.json",
       "title": "橡胶手错觉",
       "originalTitle": "Rubber Hand Illusion",
@@ -515,12 +517,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "桌上有只橡胶做的左手。刷子沿着它的食指慢慢扫过，你藏在挡板后的左手也在同一刻有了毛茸茸的触感。过了一阵，那阵痒仿佛出现在了你看得见的指尖上。"
+        "text": "桌上摆着一只橡胶手，手腕在哪儿断的都看得清。自己的左手藏在挡板后头。刷子一下一下扫过那根假食指，手上也跟着一阵阵发痒。明明知道它是假的，为什么过了一会儿，有人竟会觉得桌上那只手是自己的？"
       }
     },
     {
       "id": "b000017",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000017.json",
       "title": "禀赋效应",
       "originalTitle": "Endowment Effect",
@@ -548,12 +550,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "展览出口有一只白瓷杯，标价四十元。你掂了掂，觉得二十五元最多了。抽奖抽到同款以后，有人当场递来三十元想买走，你把杯子往袋子里又塞深了一点。"
+        "text": "展馆的杯子三十块一个。小帅说好看，小美嫌贵，劝他别买。出门抽奖，偏偏让小美抽到了一只。小帅懒得回去排队，说按原价转给她三十块。她抱着盒子走了一路，也没发收款码。刚才三十块还嫌贵，怎么轮到她卖，三十块又嫌少了？"
       }
     },
     {
       "id": "b000018",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000018.json",
       "title": "框架效应",
       "originalTitle": "Framing Effect",
@@ -586,12 +588,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "硬盘里有六百张旧照片。维修师傅说，稳妥的办法能救回两百张。旁边的同事换了一种说法，“那就是要丢掉四百张。”你刚打算点头，手又停在了确认键上。"
+        "text": "婚礼那天坏了张存储卡，里面有六百张照片。新郎的妈妈听完维修店的电话，说“还好，能找回两百张”。新郎给新娘发的消息却是“四百张没了”。她马上打来电话，问能不能再找一家试试。明明算的是同一笔账，为什么换个说法，就可能让人更想赌一把？"
       }
     },
     {
       "id": "b000019",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000019.json",
       "title": "沉没成本效应",
       "originalTitle": "Sunk Cost Effect",
@@ -615,12 +617,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "晚上九点，电影还剩一个小时。你已经第三次打开手机看时间了。朋友说楼下那家面店快打烊了，你指指票根，“花了八十块呢，怎么也得看完。”"
+        "text": "小帅办了年卡的那家健身房搬远了。来回一个多小时，进去踩二十分钟单车就得赶回家。倒是记账软件越看越顺眼了，每去一次，平均单价就往下掉一点。年卡又退不了，为什么今晚不去，他就觉得自己又亏了一笔？"
       }
     },
     {
       "id": "b000020",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000020.json",
       "title": "诱饵效应",
       "originalTitle": "Decoy Effect",
@@ -657,12 +659,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "冲印店里挂着两档相册报价。六十元做二十页，九十元做四十页。你还在翻手机数照片，店员递来另一张价目表，上面多了个九十五元做三十五页的选项。突然，九十元那档顺眼了很多。"
+        "text": "小美给爸妈做旅行相册，照片删到只剩十九张，二十页刚好。下单前多翻了一页报价，最后付了四十页的钱。回家又把刚删的照片从回收站捞回来。多出来那款又贵、页数又少，她压根没想买。为什么多了这么个选项，她反倒改了主意？"
       }
     },
     {
       "id": "b000021",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000021.json",
       "title": "最后通牒博弈",
       "originalTitle": "Ultimatum Game",
@@ -686,12 +688,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "有人把一百元放在桌上，让对面那位陌生人决定怎么分。他留九十五元，推给你五元。你只需摇一下头，他的九十五元就会被收走。当然，你那五元也会跟着消失。"
+        "text": "两个人合伙接了个小活，尾款一百块到账，搭档只给小帅转了五块。小帅点退还，这五块就回到搭档账上。可要是规矩换成只要小帅不收，搭档留的九十五块也一起作废，谁都没机会再谈，搭档还敢只给五块吗？"
       }
     },
     {
       "id": "b000022",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000022.json",
       "title": "孔多塞悖论",
       "originalTitle": "Condorcet Paradox",
@@ -720,12 +722,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "三个合租室友要给客厅添一件家具。沙发赢了书柜，书柜赢了长桌。房东以为可以直接去订沙发了，最后问了一句沙发和长桌更喜欢哪个，长桌居然赢了。"
+        "text": "合租群里终于敲定买沙发。购物车截图刚发出来，就有两个人说“跟沙发比，还是长桌好”。翻回去看，长桌早在第一轮就输给书柜了。三个人从头到尾都没改过主意，为什么先拿哪两件出来投票，竟能决定最后送到家的是哪件？"
       }
     },
     {
       "id": "b000023",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000023.json",
       "title": "三门问题",
       "originalTitle": "Monty Hall Problem",
@@ -753,12 +755,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "三扇门后有一辆车和两只羊。你挑了一号门。主持人打开三号门，一只羊探出头来。台上只剩两扇关着的门，观众开始喊，让你把手里的钥匙换成二号。"
+        "text": "抽奖节目里，选手挑了一号门，主持人打开三号门，里面是只羊。弹幕全在催他换门。小美却把进度条拉回开头，想听清楚主持人是必须挑一扇有羊的门打开，还是随便开一扇。明明都看见了羊，为什么这句规则会影响换门的胜算？"
       }
     },
     {
       "id": "b000024",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000024.json",
       "title": "欧拉迹",
       "originalTitle": "Eulerian Trail",
@@ -787,12 +789,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "你接手一辆给街道画线的小车。每条街都要走一遍，车可以反复经过同一路口，但新漆没干，一段街不能轧两次。邻居拿着地图试了一下午，你拿支笔开始数路口。"
+        "text": "两个朋友周末逛老街，第三次经过同一个小吃摊，老板乐了，“又绕回来了？”其中一个说，回来没关系，刚才那条窄巷可不想再挤一遍。要把这片街巷都逛到，还想每条路只走一次，为什么有时只看几个岔路口，就知道这趟非得走回头路？"
       }
     },
     {
       "id": "b000025",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000025.json",
       "title": "莫比乌斯带",
       "originalTitle": "Möbius Strip",
@@ -825,12 +827,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "裁一条长纸带，把一端翻半圈，再和另一端粘好。拿铅笔沿纸带正中央往前画，不抬笔也不跨过纸边。等笔尖撞上出发时留下的黑点，纸条原先的背面也有了一道线。"
+        "text": "爸爸给女儿粘纸手环，把接头拧了半圈。女儿嫌白边不好看，拿彩笔沿着一条边慢慢涂。等笔尖碰到起笔那一小块墨，连手环另一边也涂好了。她举着手环问爸爸，笔尖明明一下都没抬起来，什么时候跑到另一边去了？"
       }
     },
     {
       "id": "b000026",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000026.json",
       "title": "沃罗诺伊图",
       "originalTitle": "Voronoi Diagram",
@@ -859,12 +861,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "夜市里摆了三台饮水机。摊主们在平面图上给自己的摊位连线，约好以后谁离哪台最近就去哪台接水。没过多久，三片看起来像碎玻璃的区域出现在了纸上。"
+        "text": "小帅在夜市替朋友看摊。水壶空了，他拎着壶往身后走，隔壁大姐喊“别去那台，往前走！”身后那台饮水机近得连指示灯都能看清，前面那台还隔着好几个摊位。为什么地图上离摊位最近的那台，走过去反而更远？"
       }
     },
     {
       "id": "b000027",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000027.json",
       "title": "四色定理",
       "originalTitle": "Four-Color Theorem",
@@ -888,12 +890,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "绘本编辑寄来一张有八十多个街区的城市地图，印厂却只让用四种专色。要求很简单，隔着一条街相望的两块地不能同色。你看了看中央那块挨着十几个邻居的地，觉得四支笔肯定不够。"
+        "text": "爸爸陪女儿涂一张街区地图，最后只剩中间那块公园白着。女儿把桌上四支彩笔挨个递给爸爸，他每拿起一支，都跟旁边一块撞色。她有点急了。“爸爸，不是说四种颜色就够了吗？那为什么现在非得找第五支？”"
       }
     },
     {
       "id": "b000028",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000028.json",
       "title": "多普勒效应",
       "originalTitle": "Doppler Effect",
@@ -923,12 +925,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "火车还在站台远处时，汽笛又尖又亮。车头从你身旁驶过，原先吊在高处的声音忽然落了下来。坐在司机旁边的人，却没有听见那一下明显的变调。"
+        "text": "小美等车时给朋友发语音，一辆车按着喇叭从身边开过去。朋友回了句“后面那声喇叭怎么还拐了个弯？”拖回去听，前半声又高又尖，后半声一下子沉了。司机按的明明是同一个喇叭，为什么车一开过去，音调就低了下去？"
       }
     },
     {
       "id": "b000029",
-      "revision": 7,
+      "revision": 10,
       "file": "entries/b000029.json",
       "title": "雨影效应",
       "originalTitle": "Rain Shadow Effect",
@@ -952,12 +954,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "沿海公路上，车窗外的树干满是湿漉漉的苔藓。过了山口，路边很快露出大块浅褐色的土。导航显示车程还不到一小时，雨刷却像已经跨过了一个季节。"
+        "text": "小帅每回开车回老家，过山口前总得把雨刷开快一档。下了山他给爸爸打电话，问院子里的被子收了没。爸爸说“收什么？刚翻了个面。”偶尔碰上一回算巧，为什么这一带常常是山这边下着雨，翻过去却能晒被子？"
       }
     },
     {
       "id": "b000030",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000030.json",
       "title": "科里奥利效应",
       "originalTitle": "Coriolis Effect",
@@ -986,12 +988,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "游乐场的转盘缓缓转起来。你朝正对面的朋友滚出一颗球，球却绕到了他旁边。站在栏杆外的人笑起来，从他的角度看，球明明一直沿着直线走。"
+        "text": "酒店浴缸放水，孩子蹲在旁边拍了半天旋涡，说要跟家里的视频比比，看能不能猜出酒店在哪个半球。第二天再拍，同一个浴缸，旋涡居然倒着转了。地球自转能让风吹偏，为什么到了浴缸里，连水往哪边转都猜不准？"
       }
     },
     {
       "id": "b000031",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000031.json",
       "title": "上升流",
       "originalTitle": "Upwelling",
@@ -1015,12 +1017,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "海边连续刮了几天风。岸上的太阳依旧晒得人睁不开眼，码头旁的温度计却显示，海水一天比一天凉。渔民听完水温报告，想起去年附近海面上那大片盘旋的海鸟。"
+        "text": "沙子烫得小美直跳，她赶紧跑进海里。第二天气温更高，海水反倒凉得人往回缩。民宿老板正收被风吹歪的伞，说这几天岸边的水换了一拨。风明明贴着海面吹，怎么能把深处的冷水带到岸边来？"
       }
     },
     {
       "id": "b000032",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000032.json",
       "title": "冰雪反照率反馈",
       "originalTitle": "Ice–Albedo Feedback",
@@ -1034,13 +1036,13 @@
       "evidenceStatus": "supported",
       "caution": false,
       "intro": {
-        "type": "example",
-        "text": "极地的海冰裂开了一道深色的缝。正午，一束阳光落在裂缝左边的冰上，另一束落在水里。两束光走了差不多远的路，到达海面以后，留下来的能量却很不一样。"
+        "type": "analogy",
+        "text": "一大早，物业在停车场铲出一条窄道，露出底下黑色的柏油。到了中午，没人再动过铲子，路却宽了不少。旁边的雪还晃得人睁不开眼。同样晒了一上午太阳，为什么先露出一点深色地面的地方，旁边的雪也可能化得更快？"
       }
     },
     {
       "id": "b000033",
-      "revision": 1,
+      "revision": 5,
       "file": "entries/b000033.json",
       "title": "城市热岛",
       "originalTitle": "Urban Heat Island",
@@ -1055,12 +1057,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "夏夜十点，骑车从河边的苗圃回家。过了高架，进入两侧都是楼房的老商业街，迎面吹来的风像刚关火的烤箱。明明太阳已经落下去好几个钟头了。"
+        "text": "小帅晚上骑车回家，过桥前还觉得短袖有点凉，拐进老商业街，衣服又贴到了背上。等红灯时，外卖小哥往后退了两米，躲开空调的热风。可一路骑过几排早就关门的店，还是热。太阳都落山好几个钟头了，街上怎么还在往外冒热气？"
       }
     },
     {
       "id": "b000034",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000034.json",
       "title": "地下水降落漏斗",
       "originalTitle": "Cone of Depression",
@@ -1083,12 +1085,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "村口新井启用后，隔壁菜园的老井先是要把吊桶的绳子加长，到了夏末，桶底偶尔已经碰到井底。顺着田埂往外走一公里，另一口差不多深的井却还能打上水。"
+        "text": "小美回村帮舅舅浇菜，井绳放到底，提上来连桶底都没湿。舅舅又找出一截绳子。“自打隔壁那口新井开抽，这一截就不能扔。”两家井口隔着好几块菜地，为什么邻居家抽水，舅舅家井里的水面也跟着往下落？"
       }
     },
     {
       "id": "b000035",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000035.json",
       "title": "一点透视",
       "originalTitle": "One-Point Perspective",
@@ -1112,12 +1114,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "租房照片里的走廊长得像通道尽头还有另一栋楼。你拿尺子贴着屏幕，把地砖两侧的缝往远处延长，又沿天花板两边的线条描了一遍。四支笔迹都挤到了尽头那盏壁灯旁边。"
+        "text": "小帅去看房，还站在玄关等着中介往里带路。中介指了指卧室，“到了呀。”照片里那条长得能跑步的走廊，原来从门口到卧室就几步。放大照片，两条踢脚线越走越近。明明走廊两头一样宽，为什么拍下来却像要收成一个点？"
       }
     },
     {
       "id": "b000036",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000036.json",
       "title": "空气透视",
       "originalTitle": "Atmospheric Perspective",
@@ -1141,12 +1143,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "从山顶看出去，一重山压着一重山。最近的山脊上能分清松树和石缝，再远一层只剩成片的树影，最远那道山已经淡得像一道没擦干净的铅笔印。"
+        "text": "爬山拍了张合照，小美发到群里。朋友在合照上圈出一小块。“这儿还有一层山啊。”小美放大原图才看见。修图时嫌远处灰蒙蒙的，把山上的树都调清楚了，几道山梁倒像贴在了一起。为什么远处那点灰蒙蒙的雾气，反倒能让人看出两座山隔着一段距离？"
       }
     },
     {
       "id": "b000037",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000037.json",
       "title": "图形与背景",
       "originalTitle": "Figure–Ground Organization",
@@ -1175,12 +1177,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "一张黑白海报中间摆着一只白色花瓶。朋友问你，“这两个人怎么鼻尖都快碰上了？”你再看一眼，花瓶往后退，两张黑色侧脸突然从纸边凑了过来。"
+        "text": "朋友换了头像，小帅问她怎么挑了个花瓶，她回了两个问号，把原图发过来，在左右两边各圈了一个鼻尖。再点开聊天框，两张侧脸正对着，花瓶却不见了。同一条线，怎么刚才还是瓶口，一转眼就成了人的额头？"
       }
     },
     {
       "id": "b000038",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000038.json",
       "title": "现成品艺术",
       "originalTitle": "Readymade",
@@ -1209,12 +1211,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "修车铺里，一只前轮倒立在凳子上，来人会问师傅什么时候能装好。把这件东西端到空白展厅里，给它挂上作者、年份和作品名，大家开始沿着凳子慢慢绕圈。"
+        "text": "小美逛展逛到腿酸，总算在墙边找到把空椅子。人都快坐下去了，又起身看看旁边有没有作品标签。毕竟几步之外，一只装在凳子上的自行车轮就有自己的作品名。都是工厂里做出来的东西，一把椅子要怎样才会从展厅里的家具变成展品？"
       }
     },
     {
       "id": "b000039",
-      "revision": 3,
+      "revision": 5,
       "file": "entries/b000039.json",
       "title": "库拉交换圈",
       "originalTitle": "Kula Ring",
@@ -1243,12 +1245,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "想象乘独木舟到另一座岛赴约。伙伴郑重拿出一串红色贝壳项链，你带着它渡海回家。邻居们关心它上一次从谁手里传来，也好奇下一次你会把它交给谁。"
+        "text": "一串红贝壳项链从海那边送来，过些时候又要交到另一个人手里。顺着它往下找，能一路追到好些岛上。换成白贝壳臂环，方向恰好倒过来。要弄明白这些岛上的人怎么往来，为什么光看一次交接，连谁跟谁是长期伙伴都看不出来？"
       }
     },
     {
       "id": "b000040",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000040.json",
       "title": "地层叠覆律",
       "originalTitle": "Principle of Superposition",
@@ -1276,13 +1278,13 @@
       "evidenceStatus": "supported",
       "caution": false,
       "intro": {
-        "type": "example",
-        "text": "修公路切开一道山坡，露出几层颜色不同的岩石。下面是灰白色，中间夹着一条很薄的黑线，上面是厚厚的黄褐色。即使还没有取走一块样品，地质学家也有机会先把几件事排出顺序。"
+        "type": "analogy",
+        "text": "老房子翻修，师傅从墙角铲下一片白漆，翻过来，背面居然是粉色的。妈妈说那是小帅上小学时非要刷的颜色。再往里刮，还有一层绿，连她也不记得了。墙上的漆能一层层往回数，山路边那些歪歪斜斜的岩层，最底下那层也一定最老吗？"
       }
     },
     {
       "id": "b000041",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000041.json",
       "title": "忒修斯之船",
       "originalTitle": "Ship of Theseus",
@@ -1306,12 +1308,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "家里有把用了三十年的木椅，椅背裂了换椅背，腿断了换腿。到今天，连最后一颗旧螺钉也换掉了。外公来做客，一进门还是把外套搭在他当年的那把椅子上。"
+        "text": "小帅在二手平台卖车，有人问自行车还剩几件原装的。他翻了半天维修记录，从车架到铃铛，居然一件都没剩。那句已经打好的“从大一骑到现在”，突然有点发不出去了。要是有人把换下来的零件又装成一辆，小帅大一骑的到底是哪辆车？"
       }
     },
     {
       "id": "b000042",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000042.json",
       "title": "堆垛悖论",
       "originalTitle": "Sorites Paradox",
@@ -1340,12 +1342,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "你往桌面中央放了一粒米。没人愿意把它叫作一堆。再添一粒，还是没人点头。等一整袋米倒完，大家都说这是一堆，却谁也想不起是哪一粒让称呼变了。"
+        "text": "理发师问刘海留多长，小美说别太短。他剪完问还行吗，她说再来一点。又来了一点。等他松开梳子，两条眉毛都露了出来。短了。每回理发师比给她看的那一丁点，她都觉得剪不剪没差。那到底是哪一剪，让“刚刚好”变成了“太短”？"
       }
     },
     {
       "id": "b000043",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000043.json",
       "title": "盖梯尔问题",
       "originalTitle": "Gettier Problem",
@@ -1364,12 +1366,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "演出开始前，导演发来一条消息，“小周已经在后台了。”你放心地对售票员说，两位替补演员里至少有一个到了。这句话千真万确，出问题的地方在于，赶到的是另一个人。"
+        "text": "“替补到了没？到了就能下楼接观众了。”门口的同事催了第二遍。小美刚收到导演的微信，说看见小周进了后台，就回了个“到了”。散场才听说，导演认错了人。小周没来，另一位替补倒是早就到了。小美有理由这么说，话也没说错。她当时算知道替补到了吗？"
       }
     },
     {
       "id": "b000044",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000044.json",
       "title": "体验机器",
       "originalTitle": "Experience Machine",
@@ -1389,12 +1391,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "有台机器能让你度过写完第一部长篇小说的十年。你会记得每一次退稿、深夜改掉的结尾，还有第一位读者把书递过来请你签名时，手心突然冒出来的汗。现实中，那十年没有一个字被写下。"
+        "text": "爸爸头一次用智能手机，给小美发来一段视频。画面里只有半张脸，剩下全是天花板。他问了两遍“听得见吗”。假如有台机器能让小美随时跟爸爸通话，连他听见她笑时跟着笑的样子都分毫不差，唯独爸爸那边的电话从来没响过。这样的通话，还一样好吗？"
       }
     },
     {
       "id": "b000045",
-      "revision": 1,
+      "revision": 4,
       "file": "entries/b000045.json",
       "title": "莫利纽克斯问题",
       "originalTitle": "Molyneux’s Problem",
@@ -1422,12 +1424,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "布袋里放着同样材质做的球和立方体。手指一碰，你就能说出哪个有棱角。现在设想一个从出生起就只能靠触摸认识这两件东西的人，第一次能看见它们，双手却必须留在桌下。"
+        "text": "小帅在包里摸到个硬硬的小盒子，拇指蹭过一圈圆角，知道是耳机，再往里摸才是车钥匙。拿出来一看，跟刚才摸到的完全对得上。可一个从小靠手就能分清球和方块的人，第一次看见它们，不伸手摸，能认出哪个是球吗？"
       }
     },
     {
       "id": "b000046",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000046.json",
       "title": "恒星周年视差",
       "originalTitle": "Annual Stellar Parallax",
@@ -1451,12 +1453,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "伸直手臂，竖起拇指，让指尖刚好挡住远处楼顶的一根天线。头别动，先闭左眼，再闭右眼。拇指一下跳到天线另一边。把手收回到鼻尖前，它跳得更远了。"
+        "text": "等红灯时，小美坐在后排拍落日，路灯杆正好把太阳串成一颗咸蛋黄。她把手机递给旁边的人，想让他也拍一张。从他那边看，灯杆已经跑到太阳外面去了。只隔一个座位，近处的东西就能挪这么远。要看出一颗星挪了多少，得把相机搬到哪儿去？"
       }
     },
     {
       "id": "b000047",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000047.json",
       "title": "引力透镜",
       "originalTitle": "Gravitational Lensing",
@@ -1485,12 +1487,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "在哈勃望远镜的一张照片里，大大小小的椭圆星系之间散着几段细长的弧，像有人趁照片没干，围着中心把墨迹轻轻抹了一圈。最奇怪的是，有些亮点还在别处出现了好几遍。"
+        "text": "哈勃拍下的这片星空里，有几道细细的橙色划痕。乍看像拍照时手抖了一下。可紧挨着它们的几团椭圆形亮斑又好端端的，一点儿也没拖长。为什么隔着同一片天空看过去，偏偏是更远的星系被拉成了弧线？"
       }
     },
     {
       "id": "b000048",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000048.json",
       "title": "凌日法",
       "originalTitle": "Transit Method",
@@ -1513,13 +1515,13 @@
       "evidenceStatus": "supported",
       "caution": false,
       "intro": {
-        "type": "example",
-        "text": "屏幕上只有一串缓慢延伸的亮度读数。每隔十二天，曲线就向下凹一小格，几个小时后又恢复。天文学家想从这几道几乎看不出来的缺口里，量出一颗望远镜无法单独分辨的行星有多大。"
+        "type": "analogy",
+        "text": "露天电影放到一半，前排有人站起来接电话，后排观众眼前的字幕缺了几个字。站得再远，哪怕看不清人影，幕布送来的光还是少了一点。望远镜也看不清远处那颗行星，为什么量一量恒星暗了多少，就能估出行星跟恒星相比有多大？"
       }
     },
     {
       "id": "b000049",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000049.json",
       "title": "潮汐锁定",
       "originalTitle": "Tidal Locking",
@@ -1543,12 +1545,12 @@
       "caution": false,
       "intro": {
         "type": "example",
-        "text": "把月亮一个月里的照片摊开，有时它细得像指甲，有时圆得发亮。仔细找那几块熟悉的深色斑纹，它们总在差不多的位置。很容易由此猜想，月球大概根本没有转身。"
+        "text": "小美翻出两张中秋拍的月亮，一张在老家阳台，一张在新租的房子楼顶。拍糊的地方各不相同，月面上那几块暗斑倒是年年都认得出来。月亮也在绕着自己的轴转，为什么这么多年，没哪一年轮到背面朝着地球过中秋？"
       }
     },
     {
       "id": "b000050",
-      "revision": 3,
+      "revision": 6,
       "file": "entries/b000050.json",
       "title": "行星视逆行",
       "originalTitle": "Apparent Retrograde Motion",
@@ -1571,164 +1573,3196 @@
       "evidenceStatus": "supported",
       "caution": false,
       "intro": {
+        "type": "analogy",
+        "text": "高铁快进站了。小帅收起小桌板，隔壁列车上有个人也在做同一个动作。刚才还在眼前，一转眼就倒着退过去了。等站台上的柱子露出来，才看清两列车都还在往前开。火星也会在星空里倒着走一段。地球和火星都没掉头，为什么照片里的火星却拐了两次弯？"
+      }
+    },
+    {
+      "id": "b000051",
+      "revision": 1,
+      "file": "entries/b000051.json",
+      "title": "无障碍字幕",
+      "originalTitle": "Captions",
+      "disciplines": [
+        "无障碍设计",
+        "影视传播"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
         "type": "example",
-        "text": "每隔几晚拍一张火星，把周围的恒星对齐，再按日期连起那颗橙红色亮点。它原本一路向东，走着走着慢下来，掉头向西挪了一段，随后又恢复了原来的方向。"
+        "text": "小美在地铁上静音追剧。屏幕里的母亲正在切菜，忽然关掉水龙头，把女儿推进卧室。台词一个字也没漏，弹幕却都在说“他又回来了”。为什么只关了声音，整场戏就少了一个人？"
+      }
+    },
+    {
+      "id": "b000052",
+      "revision": 1,
+      "file": "entries/b000052.json",
+      "title": "口述影像",
+      "originalTitle": "Audio Description",
+      "disciplines": [
+        "无障碍设计",
+        "影视传播"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "爸爸边包饺子边听电视剧。电话里儿子刚说“车票买好了”，下一场全家就忙着退席。小帅倒回去看，发现中间有七秒钟谁也没说话。那七秒该补上一句什么，才能让只听声音的人也跟得上？"
+      }
+    },
+    {
+      "id": "b000053",
+      "revision": 1,
+      "file": "entries/b000053.json",
+      "title": "跳过重复区块",
+      "originalTitle": "Bypass Blocks",
+      "disciplines": [
+        "无障碍设计",
+        "影视传播"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "鼠标没电那天，小帅靠键盘查校车。每打开一个新站点，都得把校长信箱、招生简章、校园新闻挨个走一遍。首页最上面忽然冒出一行“跳到正文”。这行平时看不见的字，怎么一下省了二十多次按键？"
+      }
+    },
+    {
+      "id": "b000054",
+      "revision": 1,
+      "file": "entries/b000054.json",
+      "title": "可调时限",
+      "originalTitle": "Timing Adjustable",
+      "disciplines": [
+        "无障碍设计",
+        "人机交互"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "给一家人报社区手工课，奶奶刚从相册里翻出孙女的证件号码，网页就退回第一步。志愿者替她填，两分钟就搞定了。明明最后一个名额昨天就给家里留好了，这五分钟到底在催谁？"
+      }
+    },
+    {
+      "id": "b000055",
+      "revision": 1,
+      "file": "entries/b000055.json",
+      "title": "输入引发的上下文变化",
+      "originalTitle": "On Input",
+      "disciplines": [
+        "无障碍设计",
+        "人机交互"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "订周末民宿，小美用方向键在下拉框里挑城市。刚从南京移到南通，页面刷地一下跳到了南通的房源，她本来还想往下翻到宁波。为什么手指只是路过一座城，网站就替她定了目的地？"
+      }
+    },
+    {
+      "id": "b000056",
+      "revision": 1,
+      "file": "entries/b000056.json",
+      "title": "状态消息",
+      "originalTitle": "Status Messages",
+      "disciplines": [
+        "无障碍设计",
+        "人机交互"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅帮店里试用新的进货网站。每按一次“加入”，角落里的数就加一。一起测试的盲人店员却把同一包纸杯加了三次。按钮每次都按对了，为什么耳机里一直听不出有没有成功？"
+      }
+    },
+    {
+      "id": "b000057",
+      "revision": 1,
+      "file": "entries/b000057.json",
+      "title": "重复录入",
+      "originalTitle": "Redundant Entry",
+      "disciplines": [
+        "无障碍设计",
+        "人机交互"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "搬家公司让小美先填旧地址、再填新地址。到了预约电梯那一步，又冒出两个空白地址框。她来回切了几次，差点把旧楼的门牌安到新小区。为什么有的表单宁可多问一句“用刚填过的哪个地址”，也不直接留下两个空格？"
+      }
+    },
+    {
+      "id": "b000058",
+      "revision": 1,
+      "file": "entries/b000058.json",
+      "title": "拖动的替代操作",
+      "originalTitle": "Dragging Movements",
+      "disciplines": [
+        "人机交互",
+        "无障碍设计"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000058-ink.png",
+        "alt": "左边手指按住末行一路拖到顶部，右边先点选末行，再点目标行。",
+        "caption": "一条连贯的轨迹和分开的两次点击可以得到相同的歌单顺序。数字代表点击次序。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅在公交车上调歌单，想把最后一首挪到最前。车一颠，歌就掉在半路。朋友教了个办法，先点歌名，再点目的地。明明还是从最底下挪到最上面，为什么分两次点，事情就简单多了？"
+      }
+    },
+    {
+      "id": "b000059",
+      "revision": 1,
+      "file": "entries/b000059.json",
+      "title": "链接目的",
+      "originalTitle": "Link Purpose in Context",
+      "disciplines": [
+        "人机交互",
+        "无障碍设计"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "校庆通知下有三个附件，分别是停车证、座位表和节目单。小美打开读屏软件的链接列表，耳机里却是“下载，下载，下载”。每个按钮旁边明明都写了文件名，为什么一换种读法，三个文件就分不清了？"
+      }
+    },
+    {
+      "id": "b000060",
+      "revision": 1,
+      "file": "entries/b000060.json",
+      "title": "帮助入口的一致性",
+      "originalTitle": "Consistent Help",
+      "disciplines": [
+        "人机交互",
+        "无障碍设计"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "父亲在手机上申请补办公交卡，头一页找客服很顺，填到邮寄地址却找不到了。女儿在电话里说“还在最下面”，父亲翻到页底，只剩一排友情链接。为什么每一步都配了客服，偏偏到卡住那步最难求助？"
+      }
+    },
+    {
+      "id": "b000061",
+      "revision": 1,
+      "file": "entries/b000061.json",
+      "title": "指针取消",
+      "originalTitle": "Pointer Cancellation",
+      "disciplines": [
+        "人机交互",
+        "无障碍设计"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000061-ink.png",
+        "alt": "左图手指在发送键内抬起，右图指尖沿虚线移到键外再抬起。",
+        "caption": "在这个示例中，两次都按中了发送键，抬手的位置决定了是否发出消息。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "手机快从手里滑下去，小美一把攥住，大拇指正好摁在“发送”上。她没敢松手，慢慢把指头挪到旁边的空白处才抬起来。消息还在输入框里。为什么有的按钮碰到就算数，有的却还能这样反悔？"
+      }
+    },
+    {
+      "id": "b000062",
+      "revision": 1,
+      "file": "entries/b000062.json",
+      "title": "可访问名称与可见标签",
+      "originalTitle": "Label in Name",
+      "disciplines": [
+        "人机交互",
+        "无障碍设计"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "设计原则",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美双手沾着面粉，想用语音控制把食谱翻到下一步。屏幕上写着“继续”，她念了三遍，页面毫无反应。家人试着说了句“点下一步”，屏幕立刻翻过去了。按钮背后怎么还藏着另一个名字？"
+      }
+    },
+    {
+      "id": "b000063",
+      "revision": 1,
+      "file": "entries/b000063.json",
+      "title": "结构歧义",
+      "originalTitle": "Structural Ambiguity",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "家族群里说周末一起去接“小美的姐姐和同事”。小帅开着五座车到了车站，发现来的是姐姐，还有发消息那位叔叔的同事。为什么名单里的每个词都认识，来接谁却能看出两个版本？"
+      }
+    },
+    {
+      "id": "b000064",
+      "revision": 1,
+      "file": "entries/b000064.json",
+      "title": "语义蕴涵",
+      "originalTitle": "Entailment",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美说周末在家招待了六位同事。妈妈顺口问做了几桌菜，她说一桌都没做。弟弟问是不是有人来家里，她却奇怪地看了他一眼。这两件听起来都挺顺的事，为什么只有一件能从原话里板上钉钉地听出来？"
+      }
+    },
+    {
+      "id": "b000065",
+      "revision": 1,
+      "file": "entries/b000065.json",
+      "title": "心理词库",
+      "originalTitle": "Mental Lexicon",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "学中文的同事发消息问“小帅昨晚放了一只什么颜色的鸽子”。办公室先是一静，接着笑成一片。小帅昨晚只是没去打球。为什么单个字全查对了，合起来的意思却离球场十万八千里？"
+      }
+    },
+    {
+      "id": "b000066",
+      "revision": 1,
+      "file": "entries/b000066.json",
+      "title": "原型效应",
+      "originalTitle": "Prototype Effects",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "幼儿园让家长报个鸟名，群里很快冒出麻雀、喜鹊和燕子。最后一个家长写了企鹅，还有人回了个笑脸。大家都知道企鹅是鸟，为什么说起鸟，有些成员听着就像标准答案，有些却像在抖机灵？"
+      }
+    },
+    {
+      "id": "b000067",
+      "revision": 1,
+      "file": "entries/b000067.json",
+      "title": "语义角色",
+      "originalTitle": "Thematic Roles",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "家里那只玻璃杯碎了。女儿说“风把杯子吹下来了”，爸爸回“刚才是谁把窗户打开的？”奶奶收拾完只说“杯子碎了”。为什么同一场小事故，三句话听下来，像是换了三回主角？"
+      }
+    },
+    {
+      "id": "b000068",
+      "revision": 1,
+      "file": "entries/b000068.json",
+      "title": "名词的可数性",
+      "originalTitle": "Countability",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "英语课上刚讲过水一般不可数，第二天小美在国外餐厅就听见隔壁桌要了“two waters”。店员连问都没问，拿来两杯水。水什么时候突然变得能数了？"
+      }
+    },
+    {
+      "id": "b000069",
+      "revision": 1,
+      "file": "entries/b000069.json",
+      "title": "程度形容词与比较标准",
+      "originalTitle": "Gradable Adjectives",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "儿子量完身高没两天，外婆夸他个子高，球队教练却说他还偏矮。小帅翻了翻报名表，两个大人看到的是同一个数字。既然谁都没量错，为什么连“高不高”都说不到一起？"
+      }
+    },
+    {
+      "id": "b000070",
+      "revision": 1,
+      "file": "entries/b000070.json",
+      "title": "否定极性词",
+      "originalTitle": "Negative Polarity Items",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美帮朋友改英文邮件，把“没收到任何回复”改成“收到了回复”，顺手把 any 也删了。可下一句“如果收到任何回复”里并没有否定词，她却把 any 留了下来。这个词到底在等什么信号？"
+      }
+    },
+    {
+      "id": "b000071",
+      "revision": 1,
+      "file": "entries/b000071.json",
+      "title": "预设",
+      "originalTitle": "Presupposition",
+      "disciplines": [
+        "语言学",
+        "语义学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "“小帅又把门卡落在办公室了？”前台说没有，卡就在他口袋里。刚入职的同事松了口气，转头却问上次是谁帮忙开的门。明明听到的回答是“没有”，他怎么还听出了一桩旧事？"
+      }
+    },
+    {
+      "id": "b000072",
+      "revision": 1,
+      "file": "entries/b000072.json",
+      "title": "言语行为",
+      "originalTitle": "Illocutionary Force",
+      "disciplines": [
+        "语言学",
+        "语用学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "理论框架",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "桌上的蛋糕还没切，哥哥说“最后一块留给小美”。妹妹打开手机，把这句话又读了一遍，原来她在念昨天的聊天记录。为什么一模一样的几个字，从哥哥嘴里说出来像个保证，换妹妹念就成了提醒？"
+      }
+    },
+    {
+      "id": "b000073",
+      "revision": 1,
+      "file": "entries/b000073.json",
+      "title": "交谈中的共同基础",
+      "originalTitle": "Common Ground",
+      "disciplines": [
+        "语言学",
+        "语用学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "理论框架",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "两位合租室友都知道周五上午停水。小美以为小帅还没看通知，小帅也以为小美不知道。到了晚上，两人一人拎回两大桶水。为什么明明知道同一件事，还是跟只有一个人知道时一样难配合？"
+      }
+    },
+    {
+      "id": "b000074",
+      "revision": 1,
+      "file": "entries/b000074.json",
+      "title": "断言与话语承诺",
+      "originalTitle": "Assertion and Discourse Commitment",
+      "disciplines": [
+        "语言学",
+        "语用学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "理论框架",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "房东在群里打包票，说电梯今晚准能修好。不到半分钟，又补了一句“这话说出来连自己都不信”。小美看完更糊涂了。电梯完全可能今晚就修好，房东也完全可能不信。为什么这两句话从同一个人口中说出来，就这么别扭？"
+      }
+    },
+    {
+      "id": "b000075",
+      "revision": 1,
+      "file": "entries/b000075.json",
+      "title": "表观时间法",
+      "originalTitle": "Apparent Time Analysis",
+      "disciplines": [
+        "社会语言学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究方法与概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "社区做口述史，退休老师把超市叫作“自选商场”，年轻店员听完直笑。小美想知道这叫法是不是快没人用了。可录音机是今年才买的，为什么今天录下的几代人，说不定也能留住几十年前的声音？"
+      }
+    },
+    {
+      "id": "b000076",
+      "revision": 1,
+      "file": "entries/b000076.json",
+      "title": "语体转换",
+      "originalTitle": "Style Shifting",
+      "disciplines": [
+        "社会语言学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究方法与概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅在工位上给哥哥打电话，开口就是“烦请确认一下到场时间”。哥哥乐了，说他接错人了。小帅看看旁边等着登记的同事，挂了电话才发来一句“哥，几点到？”怎么同一件事、同一个哥哥，半分钟里换了两套说法？"
+      }
+    },
+    {
+      "id": "b000077",
+      "revision": 1,
+      "file": "entries/b000077.json",
+      "title": "方言调查的取样偏差",
+      "originalTitle": "Dialect Survey Sampling Bias",
+      "disciplines": [
+        "社会语言学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究方法与概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "家乡话征集活动先请村里几位老人录了音。年轻人一听都说地道，可轮到他们录日常聊天，又被嫌“掺了外面的词”。如果从小住在这里的人说的话也被删掉了，最后保存下来的究竟是谁的家乡话？"
+      }
+    },
+    {
+      "id": "b000078",
+      "revision": 1,
+      "file": "entries/b000078.json",
+      "title": "语言变体的社会分层",
+      "originalTitle": "Social Stratification of Linguistic Variables",
+      "disciplines": [
+        "社会语言学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究方法与概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "播客剪辑师想给受访者做一份口音档案。剪第一段时，他把一个词尾记成甲种读法。再听十分钟，同一个人又用了乙种。既然每个人都可能换来换去，研究者为什么还能从发音里看出群体差别？"
+      }
+    },
+    {
+      "id": "b000079",
+      "revision": 1,
+      "file": "entries/b000079.json",
+      "title": "习惯化与去习惯化",
+      "originalTitle": "Habituation and Dishabituation",
+      "disciplines": [
+        "心理语言学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "邻居家的挂钟每到整点就响，刚搬来的小帅头晚醒了好几次。住久了反倒有一天听出钟声走了调。研究婴儿听觉的人也会等一个声音变得没那么新鲜。为什么等到孩子不太搭理它，实验才到了关键处？"
+      }
+    },
+    {
+      "id": "b000080",
+      "revision": 1,
+      "file": "entries/b000080.json",
+      "title": "偏好注视法",
+      "originalTitle": "Preferential Looking",
+      "disciplines": [
+        "心理语言学"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000080-ink.png",
+        "alt": "孩子面对左右分列的小熊和公交车，听见小熊后看向左图。",
+        "caption": "偏好注视任务示意。虚线标出一种可能的注视方向，画面不是实验记录。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "研究方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "外婆翻到绘本上画着熊的那页，问“小熊在哪儿？”孩子没伸手，也没说话，眼睛倒往左边瞟了一下。爸爸觉得他听懂了，外婆说那只熊本来就好看。怎样让这一眼透露更多消息？"
+      }
+    },
+    {
+      "id": "b000081",
+      "revision": 1,
+      "file": "entries/b000081.json",
+      "title": "词义的过度扩展与不足扩展",
+      "originalTitle": "Overextension and Underextension",
+      "disciplines": [
+        "心理语言学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "楼下的金毛叫狗狗，隔壁家的猫也被喊狗狗。可妈妈拿来另一双拖鞋，小孩偏偏不肯叫鞋，非得床底下那双才算。为什么有些词到了孩子嘴里管得特别宽，有些又只管家里那一件？"
+      }
+    },
+    {
+      "id": "b000082",
+      "revision": 1,
+      "file": "entries/b000082.json",
+      "title": "双语词汇的计量",
+      "originalTitle": "Bilingual Vocabulary Measurement",
+      "disciplines": [
+        "心理语言学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "幼儿园发来一张词汇调查表。外婆说小美家的孩子会说好多菜名，老师却很少听到。原来厨房里讲的是家乡的另一种语言，表格只问入园以后用的那一种。到底是孩子少会了几个词，还是表上少了一列？"
+      }
+    },
+    {
+      "id": "b000083",
+      "revision": 1,
+      "file": "entries/b000083.json",
+      "title": "陈述性知识与程序性知识",
+      "originalTitle": "Declarative and Procedural Knowledge",
+      "disciplines": [
+        "语言学",
+        "认知科学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅骑车从没摔过跟头，可侄女问车往左歪时车把要往哪边拧，他跨上车试了三次才敢回答。英语课上刚好相反，他能把时态规则讲得头头是道，开口聊天却又忘了。会讲和会做之间隔着什么？"
+      }
+    },
+    {
+      "id": "b000084",
+      "revision": 1,
+      "file": "entries/b000084.json",
+      "title": "加农效应",
+      "originalTitle": "Ganong Effect",
+      "disciplines": [
+        "语言学",
+        "认知科学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "旧耳机里传来一句英语，开头那一下介于 d 和 t 之间。小美听到后半截，忽然觉得开头清楚了。要是把同一个模棱两可的音接到两个不同的词尾上，人会不会连刚才听到的是哪个音都改口？"
+      }
+    },
+    {
+      "id": "b000085",
+      "revision": 1,
+      "file": "entries/b000085.json",
+      "title": "拟声造词",
+      "originalTitle": "Onomatopoeia",
+      "disciplines": [
+        "语言学",
+        "认知科学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "漫画里没有扬声器，一杯饮料刚被吸到底，旁边写了个“咕嘟”。小帅念出声，同桌居然跟着咽了一下。既然谁都能模仿吸管的动静，为什么漫画家还得挑一个大家认得出来的写法？"
+      }
+    },
+    {
+      "id": "b000086",
+      "revision": 1,
+      "file": "entries/b000086.json",
+      "title": "词义扩大与缩小",
+      "originalTitle": "Semantic Broadening and Narrowing",
+      "disciplines": [
+        "语言学",
+        "认知科学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "语言现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美把“火车到站了”译成英文，老师提了一句，如今能说火车 arrive，这个词早年却跟坐船上岸有关。火车当然没长出船桨。一个旧词是怎么把后来才有的交通工具也装进去的？"
+      }
+    },
+    {
+      "id": "b000087",
+      "revision": 1,
+      "file": "entries/b000087.json",
+      "title": "符号互动论",
+      "originalTitle": "Symbolic Interactionism",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "早餐铺里，一只空杯子放到柜台上，老板就往里添豆浆。店里换了个伙计，同一个杯子刚放下就被拿去洗了。小帅这才想起，他跟老板从来没说过续杯两个字。这个暗号是哪天约好的？"
+      }
+    },
+    {
+      "id": "b000088",
+      "revision": 1,
+      "file": "entries/b000088.json",
+      "title": "非正式规范",
+      "originalTitle": "Folkways",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "公司冰箱里还剩半盒蛋糕。中午人人切一块，到下午最后一块却被人切成两半，再过一阵连半块又被切走一半。明明盒盖上写着“随便吃”，大家到底在给谁留那最后一口？"
+      }
+    },
+    {
+      "id": "b000089",
+      "revision": 1,
+      "file": "entries/b000089.json",
+      "title": "文化相对主义",
+      "originalTitle": "Cultural Relativism",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "第一次到同事家吃饭，小美把碗里的饭粒扒得干干净净，主人转身又给她添满。她只好再吃一碗。回家才知道，一方怕剩饭显得失礼，一方怕客人没吃饱。到底是谁不懂餐桌礼貌？"
+      }
+    },
+    {
+      "id": "b000090",
+      "revision": 1,
+      "file": "entries/b000090.json",
+      "title": "镜中自我",
+      "originalTitle": "Looking-Glass Self",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅第一次主持读书会，低头看见前排两个人在手机上飞快打字。他越讲越短，散场后跟朋友说，果然不适合主持。晚上群里传来两份逐字笔记。那句“不适合”，究竟是谁先说的？"
+      }
+    },
+    {
+      "id": "b000091",
+      "revision": 1,
+      "file": "entries/b000091.json",
+      "title": "隐性课程",
+      "originalTitle": "Hidden Curriculum",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "班级每周都有小组合作课。老师最爱说的词是分工，期末展示却总是拿话筒的孩子上台领奖。第二学期一分组，大家先抢着当汇报员。孩子们到底从上学期学到了什么？"
+      }
+    },
+    {
+      "id": "b000092",
+      "revision": 1,
+      "file": "entries/b000092.json",
+      "title": "再社会化",
+      "originalTitle": "Resocialization",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "退役后头一回跟家人出去玩，小帅天刚亮就把床铺收好，在酒店大堂等集合。妹妹睡到九点，慢悠悠发来一句“今天各玩各的”。为什么已经没人发号施令了，他安排一天的方式还像在队里？"
+      }
+    },
+    {
+      "id": "b000093",
+      "revision": 1,
+      "file": "entries/b000093.json",
+      "title": "主导地位",
+      "originalTitle": "Master Status",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美第一次参加小区合唱团，刚说完在学校教数学，群里立刻有人问孩子补课的事。排练了两个月，群里还叫她老师。明明没人知道她唱哪个声部，为什么这份工作先成了全团认识她的方式？"
+      }
+    },
+    {
+      "id": "b000094",
+      "revision": 1,
+      "file": "entries/b000094.json",
+      "title": "角色冲突与角色紧张",
+      "originalTitle": "Role Conflict and Role Strain",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "班主任的女儿第一次登台演出，偏偏赶上毕业班开家长会。好不容易调开时间，班里家长又分成了两派，一边希望多留作业，一边要求少留。明明都是左右为难，为什么调班只能解决头一件？"
+      }
+    },
+    {
+      "id": "b000095",
+      "revision": 1,
+      "file": "entries/b000095.json",
+      "title": "拟剧论",
+      "originalTitle": "Dramaturgical Approach",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "视频面试前，小帅把桌上的衣服全挪到了电脑背后，只剩一本书和一杯水。面试官临时想看看他做的模型，他抱起电脑转身，后面一整床衣服跟着入了镜。那一刻，房间里到底哪条界线被搬走了？"
+      }
+    },
+    {
+      "id": "b000096",
+      "revision": 1,
+      "file": "entries/b000096.json",
+      "title": "非正式社会控制",
+      "originalTitle": "Informal Social Control",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "夜班车上有人开着外放看短视频。没人起身劝阻，前排有个乘客回头看了一眼，紧接着又有两个人回头。视频还没播完，声音就小了。没人开口，更没开罚单，这节车厢怎么就安静下来了？"
+      }
+    },
+    {
+      "id": "b000097",
+      "revision": 1,
+      "file": "entries/b000097.json",
+      "title": "初级群体与次级群体",
+      "originalTitle": "Primary and Secondary Groups",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "拼车群终于要解散了。公司搬家，五个人以后再也不顺路。群主刚发完最后一笔油费，大家却开始商量周末去哪儿吃饭。每天挤在同一辆车里大半年，究竟什么时候开始，没车可拼也还是想见面？"
+      }
+    },
+    {
+      "id": "b000098",
+      "revision": 1,
+      "file": "entries/b000098.json",
+      "title": "参照群体",
+      "originalTitle": "Reference Groups",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美第一次跑完五公里，办公室的人都夸她厉害。进了同城跑团的公开频道，翻了几条训练记录，她忽然觉得成绩拿不出手。她连入团申请都没交，怎么已经开始拿这里的规矩给自己打分了？"
+      }
+    },
+    {
+      "id": "b000099",
+      "revision": 1,
+      "file": "entries/b000099.json",
+      "title": "二人组与三人组",
+      "originalTitle": "Dyads and Triads",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000099-ink.png",
+        "alt": "左侧二人共享一条关系，右侧三人之间可形成三组两两关系。",
+        "caption": "线条只表示可能的配对，三个人中的任何一位都可能居中调解，也可能跟另一位结成同盟。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美和室友各养一只猫，客厅窗边留给猫爬架还是晾衣架，争了两星期。空房又租出去一间。新室友也养猫，进门就说想添个吊床。为什么小美忽然觉得，连原先没争议的事也悬了？"
+      }
+    },
+    {
+      "id": "b000100",
+      "revision": 1,
+      "file": "entries/b000100.json",
+      "title": "任务型领导与情感型领导",
+      "originalTitle": "Instrumental and Expressive Leadership",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "露营回来，群里要给带队的人送礼物。有人提议送给小帅，车和营位都是他订的。还有一半人坚持送给小美，理由是没有她，车开出城前群就散了。同一趟旅行，为什么大家认的领队是两个人？"
+      }
+    },
+    {
+      "id": "b000101",
+      "revision": 1,
+      "file": "entries/b000101.json",
+      "title": "目标置换",
+      "originalTitle": "Goal Displacement",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小区的路灯坏了。物业半小时内来了三次电话，头两次问能不能先点办结，第三次教小帅明天怎么重新报修。灯还黑着，为什么把同一件事拆成两个工单，大家就能准时下班？"
+      }
+    },
+    {
+      "id": "b000102",
+      "revision": 1,
+      "file": "entries/b000102.json",
+      "title": "寡头统治铁律",
+      "originalTitle": "Iron Law of Oligarchy",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "读书会每年改选，今年连主持人都换了三轮。书店老板接到场地预约，照旧先给那两个创办人打电话。为什么选票年年投，换一家书店这种小事还是得等老成员点头？"
+      }
+    },
+    {
+      "id": "b000103",
+      "revision": 1,
+      "file": "entries/b000103.json",
+      "title": "权威的正当性",
+      "originalTitle": "Types of Legitimate Authority",
+      "disciplines": [
+        "社会学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "社会学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "老街办灯会，仓库钥匙交给了新当选的主任。搬灯那天，大伙照例等老铺传人先开箱。半路下起雨，人群又齐刷刷跟着一个没挂工牌的姑娘往回跑。为什么拿到钥匙，没能一并接过号召力？"
+      }
+    },
+    {
+      "id": "b000104",
+      "revision": 1,
+      "file": "entries/b000104.json",
+      "title": "人岗匹配与人组织匹配",
+      "originalTitle": "Person–Job and Person–Organization Fit",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美去两家花店试工，做的都是婚礼手捧花。第一家一天接八场，店长连夸三遍手快，晚上就发了录用消息。第二家嫌她打包慢，她反倒想留下。为什么越是拿手的活儿，越不想接着干？"
+      }
+    },
+    {
+      "id": "b000105",
+      "revision": 1,
+      "file": "entries/b000105.json",
+      "title": "心理契约",
+      "originalTitle": "Psychological Contract",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅替同事顶了四个周日。轮到乐队演出，店长说月底盘点，谁也不能调休。工资一分没少，加班费也结清了。为什么小帅越翻入职时的聊天记录，越觉得店里欠了东西？"
+      }
+    },
+    {
+      "id": "b000106",
+      "revision": 1,
+      "file": "entries/b000106.json",
+      "title": "组织公民行为",
+      "originalTitle": "Organizational Citizenship Behavior",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美调去隔壁分店，原来的店照样准点开门，交接表每一栏都打了勾。可接下来一周，新人打错了三次价签，快递也退回两箱。为什么少了一个人，掉在地上的全是清单以外的事？"
+      }
+    },
+    {
+      "id": "b000107",
+      "revision": 1,
+      "file": "entries/b000107.json",
+      "title": "程序公平与互动公平",
+      "originalTitle": "Procedural and Interactional Justice",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "培训名额只有一个，小帅落选了。名单贴出来那天他没意见，午饭后经理在群里补发了一段说明，他反倒去申请复核。为什么结果没动，补的一句解释却让人越看越窝火？"
+      }
+    },
+    {
+      "id": "b000108",
+      "revision": 1,
+      "file": "entries/b000108.json",
+      "title": "期望理论",
+      "originalTitle": "Expectancy Theory",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "咖啡店办拉花比赛，冠军能去外地参加三天培训。店长把奖品从普通车票换成了商务座，报名表还是空着。为什么三位最有希望拿奖的店员，看完海报都把笔放了回去？"
+      }
+    },
+    {
+      "id": "b000109",
+      "revision": 1,
+      "file": "entries/b000109.json",
+      "title": "工作扩大化与丰富化",
+      "originalTitle": "Job Enlargement and Job Enrichment",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "工作设计与评价",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "面包店给两名学徒升了级。小帅除了装袋，还得切片、贴签、盘点。小美仍只管装袋，遇上刚出炉的面包却可以自己决定晚点封口。为什么小帅看完两份新分工，觉得升上去的只有小美？"
+      }
+    },
+    {
+      "id": "b000110",
+      "revision": 1,
+      "file": "entries/b000110.json",
+      "title": "任务完整性",
+      "originalTitle": "Task Identity",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "工作设计与评价",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "修鞋摊搬进连锁店后，小美一天能给几十双鞋换跟，手艺用得比以前还勤。有人问最近最得意的是哪一双，她翻了半天手机，只找到一排鞋底。为什么干完的活儿越来越多，能讲完的故事反倒少了？"
+      }
+    },
+    {
+      "id": "b000111",
+      "revision": 1,
+      "file": "entries/b000111.json",
+      "title": "多源反馈",
+      "originalTitle": "360-Degree Feedback",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "工作设计与评价",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "同一个领班，老板评价他遇事冷静，带的新人却写“出事时总找不到人”。两份评语指的甚至是同一场婚宴。为什么把当天的通话记录翻出来，双方反而更确信各自写得没错？"
+      }
+    },
+    {
+      "id": "b000112",
+      "revision": 1,
+      "file": "entries/b000112.json",
+      "title": "宽大误差",
+      "originalTitle": "Leniency Error",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "工作设计与评价",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "实习结束，带教师傅给六个人全打了优秀。转头人事说正好空出六个正式名额，师傅赶紧追到电梯口，说其中两位还不能单独上手。为什么同一位师傅签过的成绩单，连他自己都不敢照着用？"
+      }
+    },
+    {
+      "id": "b000113",
+      "revision": 1,
+      "file": "entries/b000113.json",
+      "title": "表层扮演与深层扮演",
+      "originalTitle": "Surface Acting and Deep Acting",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "工作设计与评价",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "游乐园闭园前，有个孩子排到合影区又哭着跑开，来回三次。两位穿玩偶服的演员轮流蹲下来招手。下班一聊，一位说脸都笑僵了，另一位说后来还真舍不得走。为什么同一个动作能有两种演法？"
+      }
+    },
+    {
+      "id": "b000114",
+      "revision": 1,
+      "file": "entries/b000114.json",
+      "title": "角色模糊",
+      "originalTitle": "Role Ambiguity",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "六点散场，场地里还剩一只巨大的充气兔子。主办方、搭建师傅和场馆值班员都在等它放完气。过了十分钟兔子仍挺着耳朵。为什么三个人都知道阀门在哪儿，却谁也没去拧？"
+      }
+    },
+    {
+      "id": "b000115",
+      "revision": 1,
+      "file": "entries/b000115.json",
+      "title": "信息过滤",
+      "originalTitle": "Filtering in Communication",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "演出还有两天，灯光师说“能亮，不能调色，配件还在路上”。传到制片人那里，成了“灯已经能亮”。为什么每个人都能指着原话说没撒谎，舞台上却少了一整场蓝色的夜戏？"
+      }
+    },
+    {
+      "id": "b000116",
+      "revision": 1,
+      "file": "entries/b000116.json",
+      "title": "媒介丰富度",
+      "originalTitle": "Media Richness",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "合租群里有人提议把沙发卖掉，小美回了“行啊”。晚上沙发真被人搬下了楼，她追到楼梯口，才知道群里三个人都以为她同意了。为什么当面说一遍同样的两个字，搬家师傅立刻就停了手？"
+      }
+    },
+    {
+      "id": "b000117",
+      "revision": 1,
+      "file": "entries/b000117.json",
+      "title": "团队发展的间断平衡模型",
+      "originalTitle": "Punctuated Equilibrium in Group Development",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "校友会筹备了一个月，前二十天每晚开会，活动表始终是那十六个节目换位置。一次散会前，有人问礼堂坐得下多少轮椅。为什么第二天只聊了半小时，整张表就被扔掉了？"
+      }
+    },
+    {
+      "id": "b000118",
+      "revision": 1,
+      "file": "entries/b000118.json",
+      "title": "任务相互依赖",
+      "originalTitle": "Task Interdependence",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000118-ink.png",
+        "alt": "同样三份稿件，上排箭头只朝后，下排箭头可以来回。",
+        "caption": "按顺序交稿时，上一步完成后轮到下一位。需要往返协作时，排好的版面还会送回去改稿。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "三个人做一本毕业纪念册。小帅写好文字，交给小美排版，最后请班长校对。班长只改了一个地名，文件却在群里来回传了十几趟。为什么一条排得好好的流水线忽然跑起了回头路？"
+      }
+    },
+    {
+      "id": "b000119",
+      "revision": 1,
+      "file": "entries/b000119.json",
+      "title": "结果相互依赖",
+      "originalTitle": "Outcome Interdependence",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "三名送花员各跑一片街区，平常早上见一面，晚上才碰头。这个月一到四点，跑完的人就开始往别人负责的街区绕。为什么地址没变，花也没变，大家突然关心起另外两辆车开到哪儿了？"
+      }
+    },
+    {
+      "id": "b000120",
+      "revision": 1,
+      "file": "entries/b000120.json",
+      "title": "群体凝聚力",
+      "originalTitle": "Group Cohesion",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美的合唱团很少有人缺席。谁感冒了，第二天门口准有一锅汤。可她提议把周日排练挪到周六，群里忽然连个表情都没有。为什么一个这么舍不得落下任何人的团，偏偏听不进一句改时间的建议？"
+      }
+    },
+    {
+      "id": "b000121",
+      "revision": 1,
+      "file": "entries/b000121.json",
+      "title": "满意化决策",
+      "originalTitle": "Satisficing",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "中介约了八套房。小帅看完第二套就交了定金，电梯里才点开第三套的照片，发现阳台大了一倍。他看了半天也没打算上楼。为什么有更漂亮的房子就在头顶，找房这件事却已经结束了？"
+      }
+    },
+    {
+      "id": "b000122",
+      "revision": 1,
+      "file": "entries/b000122.json",
+      "title": "程序化决策",
+      "originalTitle": "Programmed Decisions",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "影院每晚都要捡到几把伞，贴日期、拍照、放进失物柜，一分钟就能办完。有天保洁员捡到的还是把伞，值班经理却连打了五通电话。为什么伞柄上多了一个签名，整套熟练动作就不够用了？"
+      }
+    },
+    {
+      "id": "b000123",
+      "revision": 1,
+      "file": "entries/b000123.json",
+      "title": "行话的沟通壁垒",
+      "originalTitle": "Jargon as a Communication Barrier",
+      "disciplines": [
+        "组织行为学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "组织行为概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "印刷店发消息说“文件记得留出血”。小美把海报从头检查到尾，确认连一张人物照片都没有，回了句“这版很干净”。为什么对方看完回复，马上打电话问是不是第一次做海报？"
+      }
+    },
+    {
+      "id": "b000124",
+      "revision": 1,
+      "file": "entries/b000124.json",
+      "title": "主位与客位",
+      "originalTitle": "Emic and Etic Perspectives",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "田野研究方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "婚宴散席，门口还坐着一桌没怎么动筷子的人。小帅觉得奇怪，明明都是最亲的家人，怎么反倒被安排在离新郎新娘最远的地方？姑姑听完却说，那桌才是家里最放心交给他们的位子。为什么同一个座次有两套讲法？"
+      }
+    },
+    {
+      "id": "b000125",
+      "revision": 1,
+      "file": "entries/b000125.json",
+      "title": "深描",
+      "originalTitle": "Thick Description",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "田野研究方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美拍了段十秒钟的视频。外婆把红包塞过去，姨妈推回来。又塞，又推，最后红包落在孩子的帽兜里。放慢四倍，动作看得清清楚楚。为什么一问姨妈到底想不想收，全家还是吵成两派？"
+      }
+    },
+    {
+      "id": "b000126",
+      "revision": 1,
+      "file": "entries/b000126.json",
+      "title": "参与观察",
+      "originalTitle": "Participant Observation",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "田野研究方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "社区厨房每周送一顿饭，登记表上按楼号排队。小帅来旁听了三回，笔记都写着从一号楼开始。第四回他系上围裙帮忙装饭，第一只递到手里的袋子却写着九号楼。为什么站进厨房，顺序就变了？"
+      }
+    },
+    {
+      "id": "b000127",
+      "revision": 1,
+      "file": "entries/b000127.json",
+      "title": "关键知情人",
+      "originalTitle": "Key Informants",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "田野研究方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "老菜场搬迁前，小美想记录摊主的生活。管理处给了她一本通讯录，十位摊主却有八位让她去找修秤的阿姨。为什么一个连固定摊位都没有的人，能把这本通讯录从头到尾改一遍？"
+      }
+    },
+    {
+      "id": "b000128",
+      "revision": 1,
+      "file": "entries/b000128.json",
+      "title": "亲属称谓系统",
+      "originalTitle": "Kinship Terminology",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "亲属制度",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美给外地朋友介绍婚礼照片，一连指了三个人，说这是大舅、二舅和小叔。英文字幕三次都只打了 uncle。朋友倒是听懂了，小美妈妈却说漏掉了最要紧的事。为什么人数没少，关系反倒说不清了？"
+      }
+    },
+    {
+      "id": "b000129",
+      "revision": 1,
+      "file": "entries/b000129.json",
+      "title": "婚后居住模式",
+      "originalTitle": "Postmarital Residence Patterns",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000129-ink.png",
+        "alt": "左边两代人同住一屋，右边分住在相邻的两处。",
+        "caption": "同住和近居都可能符合跟随一方家庭居住的习惯。图中只画距离，无法据此判断跟的是哪一方。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "亲属制度",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "婚后小美跟丈夫搬进新家，锅碗瓢盆全是新买的。外婆坚持说小两口还住在娘家，丈夫却说房门钥匙都没给长辈。为什么连厨房都分开了，两种说法还能各有道理？"
+      }
+    },
+    {
+      "id": "b000130",
+      "revision": 1,
+      "file": "entries/b000130.json",
+      "title": "共居群体",
+      "originalTitle": "Domestic Group",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "亲属制度",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "社区给住户送年菜，登记员问家里几口人。小帅先报了四个，听说还得写跟户主的关系，提笔又改成一个。为什么一张每天都挤得坐不下的饭桌，填到纸上只剩一副碗筷？"
+      }
+    },
+    {
+      "id": "b000131",
+      "revision": 1,
+      "file": "entries/b000131.json",
+      "title": "母系继嗣",
+      "originalTitle": "Matrilineal Descent",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "亲属制度",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美读一本家族故事，书里孩子都随母亲归入同一支。读到一半，她猜家族开会总该由外婆拍板。翻到下一页，坐在主位的却是外婆的哥哥。为什么按母亲这一边认亲，做决定的还可能是舅舅？"
+      }
+    },
+    {
+      "id": "b000132",
+      "revision": 1,
+      "file": "entries/b000132.json",
+      "title": "内婚与外婚",
+      "originalTitle": "Endogamy and Exogamy",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "亲属制度",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "整理地方故事时，小帅听到两句老话。一句说婚事得在山谷里找，另一句说成家一定要找外人。他以为抄反了一个字。为什么老人听完录音，连连点头说两个规矩从来没打过架？"
+      }
+    },
+    {
+      "id": "b000133",
+      "revision": 1,
+      "file": "entries/b000133.json",
+      "title": "广义互惠与平衡互惠",
+      "originalTitle": "Generalized and Balanced Reciprocity",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "出院那天，邻居拎来一锅鸡汤。小美洗净砂锅，往里面放了张等价的超市卡。妈妈看见赶紧把卡抽了出来。为什么借来的锅一定得还，认真把鸡汤也折成钱还回去，反而让人觉得生分？"
+      }
+    },
+    {
+      "id": "b000134",
+      "revision": 1,
+      "file": "entries/b000134.json",
+      "title": "再分配",
+      "originalTitle": "Redistribution",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "社区年夜饭，楼上送来一袋米，楼下拿来两桶油。饭做好以后，送米的人分到一盒鱼，独居的老伯什么都没送，却收到三份热菜。为什么账本上每一样都记得清清楚楚，最后却没按出力多少分饭？"
+      }
+    },
+    {
+      "id": "b000135",
+      "revision": 1,
+      "file": "entries/b000135.json",
+      "title": "商品链",
+      "originalTitle": "Commodity Chain",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅拆开一包茶，看见袋子正面印着山名，背面写着沿海城市，快递又从家附近的仓库发出。朋友问茶是从哪儿来的，他一口气报了三个地方。为什么每个地址都能查到，拼起来还是少了一截？"
+      }
+    },
+    {
+      "id": "b000136",
+      "revision": 1,
+      "file": "entries/b000136.json",
+      "title": "饮食习俗",
+      "originalTitle": "Foodways",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美把刚出锅的饺子装了一大盘，室友吃得一个不剩。过了十分钟，室友探头进厨房问晚饭几点好。为什么两个人吃的是同一盘东西，一个开始洗碗，另一个还在等开饭？"
+      }
+    },
+    {
+      "id": "b000137",
+      "revision": 1,
+      "file": "entries/b000137.json",
+      "title": "延迟回报型生计",
+      "originalTitle": "Delayed Return System",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "阳台上的第一把豆角刚够炒半盘。小帅端着盘子给室友看，室友还惦记着三个月前搬上六楼的那袋土。为什么菜一顿就能吃完，一家人的周末却早在开花前就被它排好了？"
+      }
+    },
+    {
+      "id": "b000138",
+      "revision": 1,
+      "file": "entries/b000138.json",
+      "title": "通过仪式与强化仪式",
+      "originalTitle": "Rites of Passage and Rites of Intensification",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "文化人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "毕业班上台领证，台下坐着六十年前毕业的老校友。轮到唱校歌，那几排老人比台上的学生还激动。为什么一场专门给毕业生办的典礼，每年都有一群早已毕业的人赶回来参加？"
+      }
+    },
+    {
+      "id": "b000139",
+      "revision": 1,
+      "file": "entries/b000139.json",
+      "title": "神圣与世俗",
+      "originalTitle": "The Sacred and the Profane",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "文化人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "搬家时，外公把一只磕了边的白瓷碗裹了四层报纸。橱柜里还有七只一模一样的，随手摞进了纸箱。小帅拿错一只去盛汤，全桌人立刻站了起来。为什么偏偏那只有缺口的碗碰不得？"
+      }
+    },
+    {
+      "id": "b000140",
+      "revision": 1,
+      "file": "entries/b000140.json",
+      "title": "集体欢腾",
+      "originalTitle": "Collective Effervescence",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "文化人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "散场的灯已经亮了，音响也关了。看台上有人起了个头，几千人接着喊出一位老球员的名字。小美平常连球队名单都认不齐，那一刻却跟着掉了眼泪。为什么第二天重看录像，只觉得手机收音有点破？"
+      }
+    },
+    {
+      "id": "b000141",
+      "revision": 1,
+      "file": "entries/b000141.json",
+      "title": "惯习",
+      "originalTitle": "Habitus",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "文化人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "朋友请小帅去一家没菜单的小馆。老板问今天想怎么吃，朋友顺口报了做法和分量，小帅却一直在等对方拿出价目表。为什么朋友说“随便点最自在”，偏偏是最随便的那一刻让人坐立不安？"
+      }
+    },
+    {
+      "id": "b000142",
+      "revision": 1,
+      "file": "entries/b000142.json",
+      "title": "全球在地化",
+      "originalTitle": "Glocalization",
+      "disciplines": [
+        "文化人类学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "文化人类学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美在旅行时爱上一家连锁早餐店，回家发现街角也开了。招牌一样，纸袋也一样，打开袋子，最熟悉的大面包却被切成六块，还多了一盒蘸料。为什么开到家门口的同一家店，反倒吃出了早茶的味道？"
+      }
+    },
+    {
+      "id": "b000143",
+      "revision": 1,
+      "file": "entries/b000143.json",
+      "title": "媒介融合",
+      "originalTitle": "Media Convergence",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅说外婆最近迷上了一部电视剧。问到昨晚演了什么，外婆却把结局都讲完了。电视台明明还没播到一半，外婆连视频会员都没开。为什么全家追的是同一个故事，进度却连集数都对不上？"
+      }
+    },
+    {
+      "id": "b000144",
+      "revision": 1,
+      "file": "entries/b000144.json",
+      "title": "议程设置",
+      "originalTitle": "Agenda Setting",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "业主会上，楼里两派人难得有了共识。第一件要谈的必须是停车。可刚说要不要拆花坛，两边就吵得拍桌子。为什么一连看了半个月同一份社区报，大家只在会议议程的第一行达成了一致？"
+      }
+    },
+    {
+      "id": "b000145",
+      "revision": 1,
+      "file": "entries/b000145.json",
+      "title": "使用与满足理论",
+      "originalTitle": "Uses and Gratifications Theory",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "一档两小时的闲聊节目，小美每期从头听到尾。朋友约她去参加节目问答，她连两位主持人的姓都说反了。为什么一个从不跳过片头、连广告都听完的老听众，答题还比不过刚听了十分钟的人？"
+      }
+    },
+    {
+      "id": "b000146",
+      "revision": 1,
+      "file": "entries/b000146.json",
+      "title": "涵化分析",
+      "originalTitle": "Cultivation Analysis",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅追了几年职场剧，第一次去姐姐公司参观，回来最惊讶的是整层楼连一间能看江景的独立办公室都没有。为什么明知道故事是编的，他还是觉得刚入职的人也该有一张靠窗的大桌子？"
+      }
+    },
+    {
+      "id": "b000147",
+      "revision": 1,
+      "file": "entries/b000147.json",
+      "title": "内容分析法",
+      "originalTitle": "Content Analysis",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "两个人一起看完十二集家庭剧，约好数一数爸爸做了几顿饭。小美数出两顿，小帅数出九顿。两人从头对了一遍进度条，发现谁都没看漏。为什么相差七顿饭，症结全在那盘凉拌黄瓜上？"
+      }
+    },
+    {
+      "id": "b000148",
+      "revision": 1,
+      "file": "entries/b000148.json",
+      "title": "媒介档案研究",
+      "originalTitle": "Archival Research in Media Studies",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅想给爷爷常去的老电影院做一份片单。翻遍图书馆去年的旧报合订本，唯独三月一场电影都找不到。爷爷却说三月每周都去。为什么两个人核到最后，先找出来的是一张报纸征订广告？"
+      }
+    },
+    {
+      "id": "b000149",
+      "revision": 1,
+      "file": "entries/b000149.json",
+      "title": "倒金字塔写作",
+      "originalTitle": "Inverted Pyramid Style",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000149-ink.png",
+        "alt": "三层倒三角从上往下分别标出核心事实、细节和背景。",
+        "caption": "示例按重要程度从上到下排。宽度表示优先次序，跟各部分字数无关。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美替社区报写停水通知，从十年前埋下的旧水管讲起。编辑看完，把最后一段整块搬到了开头。临印刷时又说版面只够一半，直接从底下删。为什么一篇稿子挨了两刀，反倒少了好几个问时间的电话？"
+      }
+    },
+    {
+      "id": "b000150",
+      "revision": 1,
+      "file": "entries/b000150.json",
+      "title": "解释性新闻",
+      "originalTitle": "Interpretive Journalism",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "夜班公交加开一趟，报纸标题写着末班车推迟半小时。小帅下班专程去试，还是得走回家。第二天另一篇报道用了三段讲隔壁工厂何时交班。为什么想弄清一班车有没有用，记者先跑去问了厂门口的保安？"
+      }
+    },
+    {
+      "id": "b000151",
+      "revision": 1,
+      "file": "entries/b000151.json",
+      "title": "畅销书导向",
+      "originalTitle": "Blockbuster Syndrome in Publishing",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "追了五年的推理小说，前四本都加印过，第五本却迟迟没消息。小美在签售会上听作者说，出版社每一本都赚到了钱。为什么一个从没亏过的系列，还是没能等到下一份合同？"
+      }
+    },
+    {
+      "id": "b000152",
+      "revision": 1,
+      "file": "entries/b000152.json",
+      "title": "焦点小组访谈",
+      "originalTitle": "Focus Groups",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介研究概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "试映会后，六位观众在问卷上都勾了“结尾太长”。导演准备剪掉最后三分钟。制片人请他们坐下来一起聊，十分钟后导演却把剪辑师叫了回来。为什么六张一模一样的选票，连一秒钟都没法照着剪？"
+      }
+    },
+    {
+      "id": "b000153",
+      "revision": 1,
+      "file": "entries/b000153.json",
+      "title": "便士报",
+      "originalTitle": "Penny Press",
+      "disciplines": [
+        "媒介史"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介史实",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美整理搬家用的旧报纸，随手扫了一眼，半版商店广告，旁边是邻里趣闻。爸爸说买报纸是为了看新闻，她却想起十九世纪美国有份报纸，创刊时就把登广告也写进了办报目标。为什么卖得这么便宜，还肯把纸留给商家？"
+      }
+    },
+    {
+      "id": "b000154",
+      "revision": 1,
+      "file": "entries/b000154.json",
+      "title": "五分钱影院",
+      "originalTitle": "Nickelodeons",
+      "disciplines": [
+        "媒介史"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介史实",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "商场新开了一家小放映厅，进去要穿过一排奶茶店。小帅嫌它没有电影院的气派，朋友却说早年美国不少影院干脆就是拿街边店铺改的。为什么一枚小硬币能给一整类电影院起名字？"
+      }
+    },
+    {
+      "id": "b000155",
+      "revision": 1,
+      "file": "entries/b000155.json",
+      "title": "平装书革命",
+      "originalTitle": "The Paperback Revolution",
+      "disciplines": [
+        "媒介史"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介史实",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美要把喜欢的小说送给同事，书店里同一部作品有两个版本。她买了硬壳的送人，自己留下能卷起来塞进包里的那本。为什么书里的字可以完全相同，拿去送人时却会犹豫便宜的那本够不够体面？"
+      }
+    },
+    {
+      "id": "b000156",
+      "revision": 1,
+      "file": "entries/b000156.json",
+      "title": "文学经纪人的兴起",
+      "originalTitle": "The Rise of Literary Agents",
+      "disciplines": [
+        "媒介史"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介史实",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "作者见面会上，小帅请作家在扉页上签名。排在前面的读者递上一份出版邀请，作家看了两行，就把纸交给身旁一位从没在封面上出现过的人。为什么最了解这本书的人，谈到下一版时反倒往后让了一步？"
+      }
+    },
+    {
+      "id": "b000157",
+      "revision": 1,
+      "file": "entries/b000157.json",
+      "title": "行业刊物",
+      "originalTitle": "Trade Publications",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介产业概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "家里订了两本讲花的杂志。小美翻开一本，读到怎么让一枝玫瑰多开几天。另一本用了足足六页，讨论纸箱里该塞多少枝。为什么都把玫瑰放上封面，两本杂志却几乎找不到一篇能互换的文章？"
+      }
+    },
+    {
+      "id": "b000158",
+      "revision": 1,
+      "file": "entries/b000158.json",
+      "title": "电台格式",
+      "originalTitle": "Radio Station Formats",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介产业概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "长途车刚开出服务区，爸爸拧着收音机找台。每个频道只听几秒，听到一首从来没听过的歌，他反倒松开了手，说这个台准行。为什么连歌名都叫不上来，他却像是已经听过下一首？"
+      }
+    },
+    {
+      "id": "b000159",
+      "revision": 1,
+      "file": "entries/b000159.json",
+      "title": "独家赞助与多家赞助",
+      "originalTitle": "Single and Multiple Sponsorship",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介产业概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "老电视剧片头，一家肥皂公司的名字比剧名还早出现。小美快进到片尾，又看见同一个名字。换到另一档节目，一场球还没打完，广告里的牌子已经换了好几轮。为什么有的商家能跟节目绑得那么紧？"
+      }
+    },
+    {
+      "id": "b000160",
+      "revision": 1,
+      "file": "entries/b000160.json",
+      "title": "时移收视",
+      "originalTitle": "Time-Shifted Viewing",
+      "disciplines": [
+        "传播学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "媒介产业概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "周六深夜，爸爸坐在电视机前，盯着一场已经结束五个小时的球赛。家人谁也不能把比分说出口。为什么电视台早就播完了，他进球时跳起来的那一下，跟看直播几乎没区别？"
+      }
+    },
+    {
+      "id": "b000161",
+      "revision": 1,
+      "file": "entries/b000161.json",
+      "title": "低档品",
+      "originalTitle": "Inferior Goods",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场机制",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅涨工资后，第一个停掉的订购项目是楼下那家特别好吃的盒饭。老板问是不是口味变了，他一口气推荐了三个同事过去。为什么这么喜欢的一份午饭，放进经济学的分类里还可能叫低档品？"
+      }
+    },
+    {
+      "id": "b000162",
+      "revision": 1,
+      "file": "entries/b000162.json",
+      "title": "替代品与互补品",
+      "originalTitle": "Substitutes and Complements",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场机制",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小区门口的现磨咖啡涨价，隔壁超市的挂耳咖啡卖得快了，面包柜里的小可颂却总要留到晚上打折。两样东西都没改价，为什么一杯咖啡贵了两块，能把隔壁两个货架推向相反的方向？"
+      }
+    },
+    {
+      "id": "b000163",
+      "revision": 1,
+      "file": "entries/b000163.json",
+      "title": "需求价格弹性与总收益",
+      "originalTitle": "Price Elasticity of Demand and Total Revenue",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场机制",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "洗衣店把单件衬衫的清洗价从十元提到十二元，一周少收了十件。店员数着空衣架叹气，老板对完收银记录却说这项生意进账更多了。为什么客人送来的衣服少了，抽屉里还能多出八十元？"
+      }
+    },
+    {
+      "id": "b000164",
+      "revision": 1,
+      "file": "entries/b000164.json",
+      "title": "供给弹性与调整时间",
+      "originalTitle": "Time and Price Elasticity of Supply",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场机制",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "音乐节附近的民宿一夜之间涨了价。房东把家里的折叠床都翻出来，还是只多接了两位客人。第二年同一条街挂出十来块新招牌。为什么涨价的消息一天就传遍了，能订到的房间却要隔那么久才多起来？"
+      }
+    },
+    {
+      "id": "b000165",
+      "revision": 1,
+      "file": "entries/b000165.json",
+      "title": "有约束力的价格上限",
+      "originalTitle": "Binding Price Ceiling",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场机制",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "学校给来参加毕业典礼的家长留了十间客房，规定每间不能超过一百元。小美提前一周守在网页前，按钮一亮就点，还是没订到。为什么把房费压到人人都能接受，接下来的竞争却精确到了秒？"
+      }
+    },
+    {
+      "id": "b000166",
+      "revision": 1,
+      "file": "entries/b000166.json",
+      "title": "边际报酬递减",
+      "originalTitle": "Diminishing Marginal Returns",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "生产与成本概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "馄饨摊请了第二个帮手，午市比昨天多出二十碗。请来第三个，只多出五碗。小帅觉得新来的手慢，换班时特地盯了一会儿，才发现三个人包得一样快。为什么同样一双手，换个进场顺序，功劳就差了这么多？"
+      }
+    },
+    {
+      "id": "b000167",
+      "revision": 1,
+      "file": "entries/b000167.json",
+      "title": "固定成本与可变成本",
+      "originalTitle": "Fixed and Variable Costs",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "生产与成本概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美租了台照片打印机摆摊。下雨那天一张都没卖，月底租金照扣。隔壁摊主也租了同款机器，那天却一分钱都没花。为什么连机器型号都一样，两本账上“租金”放的位置却不同？"
+      }
+    },
+    {
+      "id": "b000168",
+      "revision": 1,
+      "file": "entries/b000168.json",
+      "title": "规模不经济",
+      "originalTitle": "Diseconomies of Scale",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "生产与成本概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "一家改衣店从两个裁缝扩到二十个，机器按工位配足，店面也搬大了。月底一算，改一条裤脚的平均花费比以前高。为什么连熨斗都配到了人手一把，摊到每条裤子上的成本还会往上走？"
+      }
+    },
+    {
+      "id": "b000169",
+      "revision": 1,
+      "file": "entries/b000169.json",
+      "title": "进入壁垒",
+      "originalTitle": "Barriers to Entry",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "生产与成本概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "园区里唯一一家果汁店中午总要排半小时。小帅找来会榨汁的朋友，连二手冰柜都看好了。跑了几天才发现，最难弄到的东西是墙上那个插座。为什么有顾客、有设备，第二家店还是开不出来？"
+      }
+    },
+    {
+      "id": "b000170",
+      "revision": 1,
+      "file": "entries/b000170.json",
+      "title": "自然垄断",
+      "originalTitle": "Natural Monopoly",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "生产与成本概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小区开会谈供水，有人提议再请一家公司来竞争。邻居问得很具体，楼下那条刚铺好的路，难道要挖开再埋一套管子？为什么多来一家卖水的，有时反而会把每户分摊的工程费用抬高？"
+      }
+    },
+    {
+      "id": "b000171",
+      "revision": 1,
+      "file": "entries/b000171.json",
+      "title": "垄断竞争",
+      "originalTitle": "Monopolistic Competition",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场结构与行为",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "车站附近有七家理发店，团购价从二十多元排到六十多元。小帅偏要过两个红绿灯去最贵的那家，原因只有一句，坐下以后不用说话。为什么明明隔几步就有竞争对手，理发店还能各收各的价？"
+      }
+    },
+    {
+      "id": "b000172",
+      "revision": 1,
+      "file": "entries/b000172.json",
+      "title": "寡头市场的相互依赖",
+      "originalTitle": "Strategic Interdependence in Oligopoly",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场结构与行为",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小镇两家影院隔街相望。周三下午，一家贴出夜场半价，另一家的值班经理刚打开票务后台，又让同事去看看海报最下面那行小字。为什么决定自家今晚收多少钱，还得先看对面活动到星期几？"
+      }
+    },
+    {
+      "id": "b000173",
+      "revision": 1,
+      "file": "entries/b000173.json",
+      "title": "广告的信号作用",
+      "originalTitle": "Advertising as a Signal",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场结构与行为",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "车站里新换了一排酸奶广告，三块大屏连着播，除了瓶子和名字，几乎没讲口味。小美嫌它浪费钱，同行的表姐却说，舍得连投几个月，倒想买一瓶试试。为什么广告越没说什么，那笔花出去的钱反而像条消息？"
+      }
+    },
+    {
+      "id": "b000174",
+      "revision": 1,
+      "file": "entries/b000174.json",
+      "title": "价格歧视",
+      "originalTitle": "Price Discrimination",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "市场结构与行为",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "同一场话剧，同一排挨着的两个座位，小帅拿全价票，表弟凭学生证少付了四十元。进场时检票员没急着看座号，先对了半天照片。为什么剧院肯把票卖便宜，却特别在意最后坐进去的是谁？"
+      }
+    },
+    {
+      "id": "b000175",
+      "revision": 1,
+      "file": "entries/b000175.json",
+      "title": "买方垄断",
+      "originalTitle": "Monopsony",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000175-ink.png",
+        "alt": "上排一家店向多人供货，下排多名供货者将商品送往同一家店。",
+        "caption": "箭头表示货物的去向。上排只有一个卖家，下排只有一个买家，人数仅作举例。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "市场结构与行为",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "镇上每天都有十几辆车拉着鲜奶出门，路口热闹得像赶集。小美以为奶农能挨家问价，跟车走了一趟才发现，所有车最后排在同一座厂房门口。为什么卖东西的人这么多，谈价时还得看一家公司的脸色？"
+      }
+    },
+    {
+      "id": "b000176",
+      "revision": 1,
+      "file": "entries/b000176.json",
+      "title": "外部性",
+      "originalTitle": "Externalities",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "巷口面包店新装了排风扇。每天六点，隔壁花店老板闻着黄油味起床，楼上的夜班司机却被嗡嗡声吵得刚睡下就醒。为什么这两位从来没进店的邻居，也得算进一炉面包的账里？"
+      }
+    },
+    {
+      "id": "b000177",
+      "revision": 1,
+      "file": "entries/b000177.json",
+      "title": "公共品与搭便车",
+      "originalTitle": "Public Goods and Free Riding",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "巷子里想给拐角装盏灯，挨户问起来，人人都说夜里太黑。等到凑钱，十几个人只转来三笔。为什么一盏每天都有人盼着亮起来的灯，放到一家一户单独买，反倒差点买不成？"
+      }
+    },
+    {
+      "id": "b000178",
+      "revision": 1,
+      "file": "entries/b000178.json",
+      "title": "开放使用的共有资源",
+      "originalTitle": "Open-Access Resources",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "周六上山摘野果，小美特意留下几串还没熟透的，打算下周再来。走到山脚碰见一队人提着篮子往上走，她突然有点想折回去。为什么果子还没变甜，早点摘下来的念头却一下子变强了？"
+      }
+    },
+    {
+      "id": "b000179",
+      "revision": 1,
+      "file": "entries/b000179.json",
+      "title": "劳动的派生需求",
+      "originalTitle": "Derived Demand for Labor",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "毕业季一过，照相馆不再找小帅周末帮忙。老板发来消息，夸他修图速度比春天快了一倍，接着又说暑假实在排不出班。为什么一个人越来越能干，店里愿意买下的那几小时却变少了？"
+      }
+    },
+    {
+      "id": "b000180",
+      "revision": 1,
+      "file": "entries/b000180.json",
+      "title": "税负归宿",
+      "originalTitle": "Tax Incidence",
+      "disciplines": [
+        "经济学"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "经济学概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "桌游里每卖出一张船票，船主要交两枚硬币给银行。小美当船主，交完钱说两个人各出了一枚。乘客摊开双手，明明连银行都没去过。为什么规则写着船主付钱，乘客的口袋也会跟着变轻？"
+      }
+    },
+    {
+      "id": "b000181",
+      "revision": 1,
+      "file": "entries/b000181.json",
+      "title": "操作性定义",
+      "originalTitle": "Operational Definition",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "测量方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅跟同事争论楼下哪家店出餐快。两个人各去蹲了一中午，结果一个说米粉店赢，一个说盖饭店赢。翻出手机里的秒表截图，双方连结束时间都一样。为什么偏偏从什么时候开始按表，能把冠军换掉？"
+      }
+    },
+    {
+      "id": "b000182",
+      "revision": 1,
+      "file": "entries/b000182.json",
+      "title": "信度与效度",
+      "originalTitle": "Reliability and Validity",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "测量方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "培训班想找出最擅长跟客人解释问题的店员，考核办法是五分钟内打完一段说明书。连考三周，前三名纹丝不动。为什么榜单稳得让人放心，真要派人去接投诉时，店长还是把它扣在了桌上？"
+      }
+    },
+    {
+      "id": "b000183",
+      "revision": 1,
+      "file": "entries/b000183.json",
+      "title": "评分者间信度",
+      "originalTitle": "Interrater Reliability",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "测量方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小美参加朗读比赛，三位评委的平均分都在八十分上下。主办方觉得尺度很统一，直到有人把每位选手的分数横着看了一遍。为什么三个平均分几乎一样的评委，选出来的第一名却能排在彼此的末尾？"
+      }
+    },
+    {
+      "id": "b000184",
+      "revision": 1,
+      "file": "entries/b000184.json",
+      "title": "聚合效度与区分效度",
+      "originalTitle": "Convergent and Discriminant Validity",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "测量方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "社团做了一份“独处偏好”小测，发现得分高的同学往往也喜欢一个人旅行。出题的人挺高兴，直到有人把题目里的“独处”全换成“省钱”，念起来居然也很顺。为什么验证一份测验，有时还得找另一件事来划清界线？"
+      }
+    },
+    {
+      "id": "b000185",
+      "revision": 1,
+      "file": "entries/b000185.json",
+      "title": "混淆变量",
+      "originalTitle": "Confounding Variable",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "测量方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "水果店把草莓从门口搬到收银台，销量一下多了三盒。小帅认定顾客结账时更容易顺手拿一盒，小美却问搬到收银台以后是不是每天都开着空调。为什么一台离草莓好几米远的空调，能让这场试卖很难下结论？"
+      }
+    },
+    {
+      "id": "b000186",
+      "revision": 1,
+      "file": "entries/b000186.json",
+      "title": "随机抽样与随机分派",
+      "originalTitle": "Random Sampling and Random Assignment",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "实验设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "学校想试一款背单词的小程序。英语角来了四十名志愿者，大家抽签决定一半用新程序，一半用纸卡。活动结束，海报写着“随机抽取全校学生”。为什么抽签箱就在讲台上，这句话还是让人挑出了错？"
+      }
+    },
+    {
+      "id": "b000187",
+      "revision": 1,
+      "file": "entries/b000187.json",
+      "title": "顺序平衡",
+      "originalTitle": "Counterbalancing",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000187-ink.png",
+        "alt": "甲组先喝 A 再喝 B，乙组先喝 B 再喝 A，箭头表示先后顺序。",
+        "caption": "条纹只为读图时认出样品，实际试喝用相同杯子。两种茶都有机会排在第一杯。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "实验设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "奶茶店请熟客试两款新茶，每个人都喝到两杯。小美负责端盘子，店长拦住她，把一半托盘上的杯子换了位置。为什么每人都能喝到同样的两款茶，大家先喝哪一杯还得专门排班？"
+      }
+    },
+    {
+      "id": "b000188",
+      "revision": 1,
+      "file": "entries/b000188.json",
+      "title": "实验者期望效应",
+      "originalTitle": "Experimenter Expectancy Effect",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "实验设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小帅测试两种拼图说明书，特地把封面都包起来，免得试玩的人认出新版。结果新版那组完成得特别快。后来同事戴上耳机听了几段录像，问他为什么只对一半的人说“慢慢看”。为什么连递说明书的人也得蒙在鼓里？"
+      }
+    },
+    {
+      "id": "b000189",
+      "revision": 1,
+      "file": "entries/b000189.json",
+      "title": "预试",
+      "originalTitle": "Pilot Testing",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "实验设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "听力小测正式开始前，老师先找三个人走了一遍流程。三个人全对，老师却把正式测试推迟了两天。为什么一次满分率百分之百的试跑，反而证明这套题还不能拿去用？"
+      }
+    },
+    {
+      "id": "b000190",
+      "revision": 1,
+      "file": "entries/b000190.json",
+      "title": "操纵检验",
+      "originalTitle": "Manipulation Check",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "实验设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "朋友们试做一款限时猜词游戏，一组屏幕上有倒计时，另一组没有。两组猜对的词差不多，设计师准备写下“紧张不影响发挥”。为什么小美却先问了一句，刚才有几个人看见那个钟了？"
+      }
+    },
+    {
+      "id": "b000191",
+      "revision": 1,
+      "file": "entries/b000191.json",
+      "title": "问卷的情境效应",
+      "originalTitle": "Context Effects in Surveys",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "问卷与调查方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "看完电影，小美给影院打了九分。走到停车场又收到一份问卷，先问车位好不好找、出口堵不堵，最后才问整体体验。她盯着同样的五个字，手指停在了六分。为什么走了几步路，刚才那场电影好像也没那么值了？"
+      }
+    },
+    {
+      "id": "b000192",
+      "revision": 1,
+      "file": "entries/b000192.json",
+      "title": "双重问题",
+      "originalTitle": "Double-Barrelled Questions",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "问卷与调查方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "外卖送到半小时后，小帅收到一题，“对送达速度和餐品温度满意吗？”骑手提前十分钟到了，汤却已经凉透。他把手指从五星移到一星，又挪回中间。为什么明明两件事都有准话，填表时却像是什么都没想好？"
+      }
+    },
+    {
+      "id": "b000193",
+      "revision": 1,
+      "file": "entries/b000193.json",
+      "title": "开放题与封闭题",
+      "originalTitle": "Open-Ended and Closed-Ended Items",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "问卷与调查方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "健身房给退卡的人打电话，问卷列了价格、距离、器械和教练。小美四项都很喜欢，只好勾了其他。店长翻开留言才发现，一排“其他”里反复出现同一个字。为什么做了四个选项，还是输给一个空白框？"
+      }
+    },
+    {
+      "id": "b000194",
+      "revision": 1,
+      "file": "entries/b000194.json",
+      "title": "便利抽样",
+      "originalTitle": "Convenience Sampling",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "问卷与调查方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "图书馆在借阅台收了八百份问卷，绝大多数人觉得开放时间正合适。小帅天天下班赶到门口都吃闭门羹，看见结果才发现自己一次也没机会填。为什么问得越勤，最想延长开放时间的人还是一句话都插不进来？"
+      }
+    },
+    {
+      "id": "b000195",
+      "revision": 1,
+      "file": "entries/b000195.json",
+      "title": "无应答偏差",
+      "originalTitle": "Nonresponse Bias",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "问卷与调查方法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "物业从全楼随机抽了六十户，挨家打电话问白天在家办公吵不吵。接通的人大多说能忍。小美翻出自己的三通未接来电，全在她抱着电脑去咖啡馆的下午。为什么抽名单时没落下她，最后的结果却可能漏掉一类住户？"
+      }
+    },
+    {
+      "id": "b000196",
+      "revision": 1,
+      "file": "entries/b000196.json",
+      "title": "分层抽样与整群抽样",
+      "originalTitle": "Stratified and Cluster Sampling",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000196-ink.png",
+        "alt": "左楼每层各亮一户，右楼只有中间一层亮起，共三户。",
+        "caption": "每扇窗代表一户，亮色表示抽中。左图从每层随机抽一户，右图随机抽一层，再访问全层。两种结果均为示例。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "研究设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "一栋小楼三层，每层三户。物业想随机找三户问问楼道灯够不够亮。小帅跑遍三层，小美一口气敲完二楼三扇门就回去了。为什么俩人都照着抽签结果办事，交上来的楼层名单却差这么多？"
+      }
+    },
+    {
+      "id": "b000197",
+      "revision": 1,
+      "file": "entries/b000197.json",
+      "title": "交互作用",
+      "originalTitle": "Interaction Effect",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "餐馆换了扫码菜单。午市客人说省了时间，晚市的客人却开始排队等纸菜单。店长把全天平均一算，点菜时间几乎没变。为什么一项看上去毫无动静的改动，能同时招来表扬和投诉？"
+      }
+    },
+    {
+      "id": "b000198",
+      "revision": 1,
+      "file": "entries/b000198.json",
+      "title": "中断时间序列设计",
+      "originalTitle": "Interrupted Time-Series Design",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小区在电梯口贴了取件提醒。月底一看，快递柜里的过夜包裹比上月少了一半。小帅正准备给海报设计师报喜，管理员却把三个月的交班本摊在桌上。为什么多翻了几页旧账，这张海报就没那么神了？"
+      }
+    },
+    {
+      "id": "b000199",
+      "revision": 1,
+      "file": "entries/b000199.json",
+      "title": "成熟效应",
+      "originalTitle": "Maturation as a Threat to Internal Validity",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "people": [],
+      "kind": "研究设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "幼儿园开了穿衣训练营。开学时只有几个孩子会拉拉链，学期末几乎人人都会。小美正想把照片配上“课程效果”，忽然发现隔壁没开课的班也已经很少有人举着外套找老师。为什么两次照片都是真的，标题却很难写？"
+      }
+    },
+    {
+      "id": "b000200",
+      "revision": 1,
+      "file": "entries/b000200.json",
+      "title": "多基线设计",
+      "originalTitle": "Multiple-Baseline Design",
+      "disciplines": [
+        "研究方法"
+      ],
+      "minutes": 1,
+      "preview": {
+        "src": "images/b000200-ink.png",
+        "alt": "三家店在同一条时间轴上先后升旗，虚线随之转为实线。",
+        "caption": "旗子标出各店开始试用新办法的时间。虚线是原先的观察期，实线是试用期，线条不表示销量或效果。",
+        "sourceId": "s1",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "研究设计",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "三家分店总把打包餐具漏在柜台。小美想试一种新贴纸，印了三卷，却先只给一家，隔几天再给第二家，最后才轮到第三家。为什么明明材料都备齐了，这场试验还得故意拖着不一起开始？"
       }
     }
   ],
   "images": {
     "images/b000001-door-ink-b.png": {
-      "small": "images/b000001-door-ink-b-r3-800.webp",
+      "small": "images/b000001-door-ink-b-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
-    "images/b000003-ties-ink-b.png": {
-      "small": "images/b000003-ties-ink-b-r3-800.webp",
+    "images/b000003-ties-xiaoshuai.png": {
+      "small": "images/b000003-ties-xiaoshuai-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000004-rates-ink-b.png": {
-      "small": "images/b000004-rates-ink-b-r3-800.webp",
+      "small": "images/b000004-rates-ink-b-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000007-beats-ink.png": {
-      "small": "images/b000007-beats-ink-r3-800.webp",
+      "small": "images/b000007-beats-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000012-recall-ink.png": {
-      "small": "images/b000012-recall-ink-r3-800.webp",
+      "small": "images/b000012-recall-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000015-blink-ink.png": {
-      "small": "images/b000015-blink-ink-r3-800.webp",
+      "small": "images/b000015-blink-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000016-hand-ink.png": {
-      "small": "images/b000016-hand-ink-r3-800.webp",
+      "small": "images/b000016-hand-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000018-frame-ink.png": {
-      "small": "images/b000018-frame-ink-r3-800.webp",
+      "small": "images/b000018-frame-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000020-decoy-ink.png": {
-      "small": "images/b000020-decoy-ink-r3-800.webp",
+      "small": "images/b000020-decoy-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000022-cycle-ink.png": {
-      "small": "images/b000022-cycle-ink-r3-800.webp",
+      "small": "images/b000022-cycle-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000023-doors-ink-b.png": {
-      "small": "images/b000023-doors-ink-b-r3-800.webp",
+      "small": "images/b000023-doors-ink-b-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000024-bridges-ink.png": {
-      "small": "images/b000024-bridges-ink-r3-800.webp",
+      "small": "images/b000024-bridges-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000025-mobius-ink.png": {
-      "small": "images/b000025-mobius-ink-r3-800.webp",
+      "small": "images/b000025-mobius-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000026-voronoi-ink.png": {
-      "small": "images/b000026-voronoi-ink-r3-800.webp",
+      "small": "images/b000026-voronoi-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000027-map-ink.png": {
-      "small": "images/b000027-map-ink-r3-800.webp",
+      "small": "images/b000027-map-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000028-doppler-ink.png": {
-      "small": "images/b000028-doppler-ink-r3-800.webp",
+      "small": "images/b000028-doppler-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000029-rain-ink.png": {
-      "small": "images/b000029-rain-ink-r7-800.webp",
+      "small": "images/b000029-rain-ink-r10-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000030-rotation-ink.png": {
-      "small": "images/b000030-rotation-ink-r3-800.webp",
+      "small": "images/b000030-rotation-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000031-upwell-ink.png": {
-      "small": "images/b000031-upwell-ink-r3-800.webp",
+      "small": "images/b000031-upwell-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000034-well-ink.png": {
-      "small": "images/b000034-well-ink-r3-800.webp",
+      "small": "images/b000034-well-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000035-perspective-ink.png": {
-      "small": "images/b000035-perspective-ink-r3-800.webp",
+      "small": "images/b000035-perspective-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000036-haze-ink.png": {
-      "small": "images/b000036-haze-ink-r3-800.webp",
+      "small": "images/b000036-haze-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000037-vase-ink.png": {
-      "small": "images/b000037-vase-ink-r3-800.webp",
+      "small": "images/b000037-vase-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000038-wheel-ink.png": {
-      "small": "images/b000038-wheel-ink-r3-800.webp",
+      "small": "images/b000038-wheel-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000039-kula-ink.png": {
-      "small": "images/b000039-kula-ink-r3-800.webp",
+      "small": "images/b000039-kula-ink-r5-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000040-strata-ink.png": {
-      "small": "images/b000040-strata-ink-r3-800.webp",
+      "small": "images/b000040-strata-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000046-parallax-ink.png": {
-      "small": "images/b000046-parallax-ink-r3-800.webp",
+      "small": "images/b000046-parallax-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000047-abell2813-ink.png": {
-      "small": "images/b000047-abell2813-ink-r3-800.webp",
+      "small": "images/b000047-abell2813-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000048-transit-ink.png": {
-      "small": "images/b000048-transit-ink-r3-800.webp",
+      "small": "images/b000048-transit-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000049-lock-ink.png": {
-      "small": "images/b000049-lock-ink-r3-800.webp",
+      "small": "images/b000049-lock-ink-r6-800.webp",
       "width": 1536,
       "height": 1024
     },
     "images/b000050-retro-ink.png": {
-      "small": "images/b000050-retro-ink-r3-800.webp",
+      "small": "images/b000050-retro-ink-r6-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000058-ink.png": {
+      "small": "images/b000058-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000061-ink.png": {
+      "small": "images/b000061-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000080-ink.png": {
+      "small": "images/b000080-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000099-ink.png": {
+      "small": "images/b000099-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000118-ink.png": {
+      "small": "images/b000118-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000129-ink.png": {
+      "small": "images/b000129-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000149-ink.png": {
+      "small": "images/b000149-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000175-ink.png": {
+      "small": "images/b000175-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000187-ink.png": {
+      "small": "images/b000187-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000196-ink.png": {
+      "small": "images/b000196-ink-r1-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000200-ink.png": {
+      "small": "images/b000200-ink-r1-800.webp",
       "width": 1536,
       "height": 1024
     }

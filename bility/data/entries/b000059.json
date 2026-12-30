@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000059",
+  "revision": 1,
+  "title": "链接目的",
+  "originalTitle": "Link Purpose in Context",
+  "aliases": [
+    "上下文中的链接目的"
+  ],
+  "disciplines": [
+    "人机交互",
+    "无障碍设计"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "链接可以借助程序能确定的上下文说明目的。脱离上下文不清楚，不能单独据此判定违规。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "校庆通知下有三个附件，分别是停车证、座位表和节目单。小美打开读屏软件的链接列表，耳机里却是“下载，下载，下载”。每个按钮旁边明明都写了文件名，为什么一换种读法，三个文件就分不清了？"
+  },
+  "sections": [
+    {
+      "heading": "把链接单独拎出来",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "网页允许人按顺序阅读，也可以让辅助工具列出其中所有链接，像翻目录那样选一个。链接目的指跟过去能得到什么、做什么。单独拿出来仍有意义的文字，在后一种读法里尤其有用。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美记得节目单放在最后。可办公室中途补了一份合唱团名单，插在页面什么地方，她没听到。现在列表里多了第四个“下载”。靠位置记住的办法，刚好在通知更新时失灵。"
+        }
+      ]
+    },
+    {
+      "heading": "隔得近也得连得上",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一条链接的目的，有时可以由文字和程序能识别的上下文共同交代。比如完整句子里已经写清了下载对象，辅助工具能找到那句话。仅仅把两个互不相关的元素挪到一起，肉眼看着是一对，程序得到的关系却可能很弱。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "因此不能只统计页面上有多少个“详情”，就断定它们全有问题。还要看每个入口跟什么文字相连。反过来，即使上下文可查，逐次调回上下文也得花时间。"
+        },
+        {
+          "type": "example",
+          "text": "老师把附件名本身改成链接。第二天节目单又换了顺序，小美照样从列表里一下听见了“节目单，修订版”。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 2.4.4: Link Purpose (In Context)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000053",
+      "relation": "contrast",
+      "reason": "跳到正文减少经过的项目，链接目的决定听到某个项目时能否选对。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

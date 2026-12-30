@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000093",
+  "revision": 1,
+  "title": "主导地位",
+  "originalTitle": "Master Status",
+  "aliases": [
+    "首要身份"
+  ],
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论身份在互动中的突出程度，不能按称谓推断个人最看重的身份。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美第一次参加小区合唱团，刚说完在学校教数学，群里立刻有人问孩子补课的事。排练了两个月，群里还叫她老师。明明没人知道她唱哪个声部，为什么这份工作先成了全团认识她的方式？"
+  },
+  "sections": [
+    {
+      "heading": "哪一个称呼跑到了前面",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "社会学里，一个人能同时占据多种社会位置。女儿、教师、邻居、女高音，各自连接着一批关系。有时某一项在他人眼里格外突出，盖过了其余身份，成为交往中的主导地位。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "排练厅临时少了一把钥匙，团长想找人管出勤。有人脱口而出“让老师管吧”。小美原本只想趁下班唱会儿歌，结果从讲台一路走到排练厅，手里又多了一张点名册。"
+        }
+      ]
+    },
+    {
+      "heading": "显眼不等于地位最高",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "主导说的是一种身份对他人反应的影响。它可能让人获得信任，也可能让别的本领长期没有机会露面。哪个身份最醒目，还要看具体场合和相处的人。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "有人喊老师只是出于礼貌。若大家知道她擅长调音、总找她商量曲目，单看一个称呼便说职业盖过全部身份，证据就太少。"
+        },
+        {
+          "type": "example",
+          "text": "有天钢琴伴奏请假，小美把包放下坐到了琴凳前。下周团长发排练通知，头一次在她名字后面写了两个字，“伴奏”。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Social Structure: The Building Blocks of Social Life",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s08-01-social-structure-the-building-.html",
+      "locator": "Statuses · master status",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000094",
+      "relation": "contrast",
+      "reason": "主导身份让旁人优先看见某一面，角色冲突则发生在几种要求难以兼顾时。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

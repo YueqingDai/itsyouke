@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000092",
+  "revision": 1,
+  "title": "再社会化",
+  "originalTitle": "Resocialization",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "集中管理是典型场景之一。早起行为本身不能证明经历了再社会化。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "退役后头一回跟家人出去玩，小帅天刚亮就把床铺收好，在酒店大堂等集合。妹妹睡到九点，慢悠悠发来一句“今天各玩各的”。为什么已经没人发号施令了，他安排一天的方式还像在队里？"
+  },
+  "sections": [
+    {
+      "heading": "连决定权也换了地方",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "社会化伴随人学习怎样在群体里生活。进入新环境后，原有的习惯、价值和行为方式若要经历大幅改造，社会学称之为再社会化。训练营是研究这类过程常用的场合之一。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "入营前小帅也会早起，可那时几点起取决于早班车。后来同一声哨响，全屋的人一起行动。慢一分钟牵涉同伴，全队的时间表慢慢变成了他判断事情该怎么做的依据。"
+        }
+      ]
+    },
+    {
+      "heading": "生活的几部分合到一起",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在某些机构里，住宿、工作和休闲集中在同一处，由同一权威按统一日程安排。原来能在家和单位之间切换的多套规矩，可能被一套贯穿全天的安排代替。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "搬个工位、学一条新规定，通常不足以描述这么大的变化。即使接受相同安排，每个人认同、抵触或保留下来的部分也会不同。"
+        },
+        {
+          "type": "example",
+          "text": "妹妹下楼时，小帅已经替全家查好三条路线。他在纸上把“集合时间”划掉，换成了“想一起吃午饭的，十二点见”。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Resocialization and Total Institutions",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s07-05-resocialization-and-total-inst.html",
+      "locator": "Resocialization and Total Institutions",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000091",
+      "relation": "contrast",
+      "reason": "学校日常可以悄悄传递观念，再社会化强调原来的一套生活方式被重新塑造。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

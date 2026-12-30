@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "b000080",
+  "revision": 1,
+  "title": "偏好注视法",
+  "originalTitle": "Preferential Looking",
+  "aliases": [
+    "优先注视法"
+  ],
+  "disciplines": [
+    "心理语言学"
+  ],
+  "kind": "研究方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "家中片段和配图均为示例。单次注视不能判定语言水平。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "外婆翻到绘本上画着熊的那页，问“小熊在哪儿？”孩子没伸手，也没说话，眼睛倒往左边瞟了一下。爸爸觉得他听懂了，外婆说那只熊本来就好看。怎样让这一眼透露更多消息？"
+  },
+  "sections": [
+    {
+      "heading": "两幅图一起出现",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "偏好注视法利用的是目光在不同目标之间的分配。研究语言理解时，孩子面前可以同时出现两幅图，扬声器里响起指向其中一幅的词语。研究者记录孩子转头或看向哪个位置，不必等孩子开口回答。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "左边是小熊，右边是公交车。第一次声音提到熊，孩子往左看。第二次还是这两样东西，声音里换成公交车。要是目光也跟着换了方向，外婆那句“小熊画得好看”就没法独自解释两次选择。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000080-ink.png",
+          "alt": "孩子面对左右分列的小熊和公交车，听见小熊后看向左图。",
+          "caption": "偏好注视任务示意。虚线标出一种可能的注视方向，画面不是实验记录。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "左边也可能更吸引人",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种测量把能说出词语和听词后能找到相应事物分开。要解释孩子是否利用了声音里的信息，得把听到哪一个词跟看向哪一个对象联系起来，不能只问总共看熊多久。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "左右互换还能查另一件事。有的孩子可能一直朝有窗的那一边看。图片亮度、动作、走神和一次偶然转头也会影响观察。"
+        },
+        {
+          "type": "example",
+          "text": "爸爸拿起绘本正想把熊挪到右边，孩子先翻了页，径直去找那辆车了。家里这次小游戏有了新线索，距离一份稳定的测量还早。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 11.6 Understanding word combinations",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/11-6-understanding-word-combinations/",
+      "locator": "11.6 Understanding word combinations 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000079",
+      "relation": "contrast",
+      "reason": "习惯化先等反应减弱，偏好注视让不同目标同时出现。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

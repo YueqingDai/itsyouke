@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000164",
+  "revision": 1,
+  "title": "供给弹性与调整时间",
+  "originalTitle": "Time and Price Elasticity of Supply",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场机制",
+  "evidence": {
+    "status": "contextual",
+    "note": "调整时间是供给弹性的影响因素之一，具体幅度需实际资料。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "音乐节附近的民宿一夜之间涨了价。房东把家里的折叠床都翻出来，还是只多接了两位客人。第二年同一条街挂出十来块新招牌。为什么涨价的消息一天就传遍了，能订到的房间却要隔那么久才多起来？"
+  },
+  "sections": [
+    {
+      "heading": "知道有人愿意住，还得有房",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "供给价格弹性衡量价格变化时，供给量相对能变动多大。考察的时间长短很重要，眼下动不了的设备和场地，过一段时间可能都能重新安排。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "演出前一天，房东能做的是把空房收拾出来。隔壁那座闲置两年的小楼没有淋浴，楼梯也还没修。即使订房电话一直响，今晚能接待的人数也相当有限。"
+        }
+      ]
+    },
+    {
+      "heading": "时间多了，选择往往也多了",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "较长时间里，经营者有机会改变用途、添置设备，其他经营者也可能进入。面对类似的价格变化，供给通常有更多调整余地，因而可能表现出更高的价格弹性。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若场地一直不能改建，或大家都认为热闹只此一次，等得久也未必会多出新房。第二年房间变多，还可能同时受其他活动影响。"
+        },
+        {
+          "type": "example",
+          "text": "第三次办音乐节，房东接到一个熟悉的电话。去年借折叠床的邻居这回问的是，洗床单的店周末还接不接单。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Price Elasticity of Supply",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s08-03-price-elasticity-of-supply.html",
+      "locator": "Time and the price elasticity of supply",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000163",
+      "relation": "contrast",
+      "reason": "需求弹性看顾客买多少，供给弹性看卖家有多少余地改动供应量。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

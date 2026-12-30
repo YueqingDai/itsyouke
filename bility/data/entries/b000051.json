@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000051",
+  "revision": 1,
+  "title": "无障碍字幕",
+  "originalTitle": "Captions",
+  "aliases": [
+    "听障字幕"
+  ],
+  "disciplines": [
+    "无障碍设计",
+    "影视传播"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "限于预录的同步媒体。字幕按音轨提供信息，不能凭剧情猜测补写身份。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美在地铁上静音追剧。屏幕里的母亲正在切菜，忽然关掉水龙头，把女儿推进卧室。台词一个字也没漏，弹幕却都在说“他又回来了”。为什么只关了声音，整场戏就少了一个人？"
+  },
+  "sections": [
+    {
+      "heading": "门外那串钥匙",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "给一段有声画面配无障碍字幕，首先要找出声音独自承担了哪些叙事任务。万维网联盟的网页无障碍指南把说话人、对白和有意义的音效都列进字幕要传递的信息。人物开口只是声音出场的一种方式。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "这集开头，父亲回家时总先在楼道里抖一下钥匙，再敲两短一长。厨房那场戏里，镜头压根没离开过母女。钥匙碰了两下，水声一停，那几下敲门声就格外清楚。母亲没有台词，观众却和她同时认出了门外的人。"
+        }
+      ]
+    },
+    {
+      "heading": "字幕也有说早了的时候",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "字幕要跟声音发生的时间对得上。听得见的观众能辨认出谁在画外说话，文字也得提供相应线索。反过来，声音本来就没有透露的身份，字幕也得留出同样的悬念。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "假如门外只有几声陌生的敲击，直接写成“父亲敲门”，就替观众做了尚无根据的判断。把每一下切菜声都塞进两行字里，又容易挤走真正有区别的那一下。"
+        },
+        {
+          "type": "example",
+          "text": "小美回家重看，换了一条字幕轨。画面上先跳出“楼道里钥匙碰响”，接着是“敲门，两短一长”。这回母亲还没放下菜刀，她就认出了这个人。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 1.2.2: Captions (Prerecorded)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000052",
+      "relation": "contrast",
+      "reason": "口述影像把看不见的动作说出来，字幕则把听不见的线索写下来。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

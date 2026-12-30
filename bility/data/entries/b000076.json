@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000076",
+  "revision": 1,
+  "title": "语体转换",
+  "originalTitle": "Style Shifting",
+  "aliases": [
+    "风格转换"
+  ],
+  "disciplines": [
+    "社会语言学"
+  ],
+  "kind": "研究方法与概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "风格与交往场合有关，不能由单一措辞反推出稳定的亲疏关系。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅在工位上给哥哥打电话，开口就是“烦请确认一下到场时间”。哥哥乐了，说他接错人了。小帅看看旁边等着登记的同事，挂了电话才发来一句“哥，几点到？”怎么同一件事、同一个哥哥，半分钟里换了两套说法？"
+  },
+  "sections": [
+    {
+      "heading": "话也有场合",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一个人可以在几种表达风格之间移动。社会语言学讨论语体时，除了消息指向的内容，也看说话双方熟不熟、地位关系怎样、场合有多正式。用词、发音和句式都能给出线索。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "哥哥来公司送设备，在家是哥哥，登记表上却是供货方的联系人。小帅头一句说给哥哥听，旁边还有一位正在填表的同事。那句话也让同事知道，到场时间还得等对方确认。"
+        }
+      ]
+    },
+    {
+      "heading": "两套说法之间还有许多档",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "正式和随意可以连成一条连续的带子。把称呼留下，把请求说短，或者保留完整的礼貌表达，改用彼此熟悉的昵称，都可能落在中间。相同的一对人也会随着活动变化调整风格。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一个人突然客气，可能因为生分，也可能在开玩笑或照着表念。只凭一句“烦请”，还分不出哪种解释占了上风。"
+        },
+        {
+          "type": "example",
+          "text": "晚上哥哥提着空箱子回家，站在厨房门口问“烦请确认一下开饭时间”。这次两个人一听就笑了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 10.4 Language conveys more than semantic meaning",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-4-language-conveys-more-than-semantic-meaning/",
+      "locator": "10.4 Language conveys more than semantic meaning 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000006",
+      "relation": "contrast",
+      "reason": "会话含意推断言外信息，语体选择还能标出眼前这段关系。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

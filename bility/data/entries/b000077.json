@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000077",
+  "revision": 1,
+  "title": "方言调查的取样偏差",
+  "originalTitle": "Dialect Survey Sampling Bias",
+  "disciplines": [
+    "社会语言学"
+  ],
+  "kind": "研究方法与概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "历史调查有特定目的。取样偏差相对于希望描述的群体判定。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "家乡话征集活动先请村里几位老人录了音。年轻人一听都说地道，可轮到他们录日常聊天，又被嫌“掺了外面的词”。如果从小住在这里的人说的话也被删掉了，最后保存下来的究竟是谁的家乡话？"
+  },
+  "sections": [
+    {
+      "heading": "先决定找谁开口",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "早期一些方言调查偏爱很少迁居、年纪较大、住在乡村的男性。研究者希望借此接近他们认为较早、较少受外部影响的说法。选择标准透露了调查想要追问的历史，也给结果划下范围。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "活动里有位每天坐班车去城里的女售票员，认得沿线各村对同一个站点的不同叫法。按“最好不常出村”这一条，她的录音先被搁在一边。偏偏她每天都在用这些叫法跟乘客确认下车的地方。"
+        }
+      ]
+    },
+    {
+      "heading": "老说法与全貌",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "变异社会语言学把城市和不同社会群体的语言差异也纳入观察。要描述一个地方当下怎样说话，除了找出保存较早说法的人，还得考虑谁在不同生活场合使用哪些变体。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若目标明确是找出某个老词的读音，先去请教仍在使用它的老人很合理。问题出在把这份针对性的录音换上“全镇日常用语”的封面。"
+        },
+        {
+          "type": "example",
+          "text": "最后那位售票员交了两段录音。一段在家喊孩子起床，一段在车上报站。连同一个站名，她自己都说了两个版本。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 10.5 Variationist methods and concepts",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-5-variationist-methods-and-concepts/",
+      "locator": "10.5 Variationist methods and concepts 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000075",
+      "relation": "contrast",
+      "reason": "年龄可用于研究语言变化，只访某一年龄群却会漏掉其他人的说法。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

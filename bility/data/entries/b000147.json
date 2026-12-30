@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000147",
+  "revision": 1,
+  "title": "内容分析法",
+  "originalTitle": "Content Analysis",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "方法依赖样本与编码规则，节目内容不能直接证明观众反应。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "两个人一起看完十二集家庭剧，约好数一数爸爸做了几顿饭。小美数出两顿，小帅数出九顿。两人从头对了一遍进度条，发现谁都没看漏。为什么相差七顿饭，症结全在那盘凉拌黄瓜上？"
+  },
+  "sections": [
+    {
+      "heading": "按什么单位记一笔",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "内容分析把文字、声音或影像材料当成研究对象。研究者先限定材料范围，再决定哪些内容要归在一起、用什么单位记录，让不同材料之间的比较有共同依据。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美只在一顿饭从备料到上桌主要由爸爸完成时画圈。小帅的表头写的是参与做饭。妈妈炒三个热菜，爸爸拍一盘黄瓜，在第二张表里也能记上一笔。"
+        }
+      ]
+    },
+    {
+      "heading": "表头一改，问题也跟着改",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一批节目可以按镜头、场景或整集来分析。分类规则决定最后的数字能够回答什么。屏幕上出现了多少次某类行为，跟观众记住了多少次，还得靠不同的材料判断。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一个切菜镜头被剪进三集回顾，按播出次数可以记三回，按剧情里的晚餐只发生了一回。哪种记法更合适，取决于想知道谁看见了什么。"
+        },
+        {
+          "type": "example",
+          "text": "两个人把表改成了两列。最后一集，爸爸忙活整晚，端上桌的只有那盘黄瓜。这一回两支笔同时画了圈。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Methods of Researching Media Effects",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s05-03-methods-of-researching-media-e.html",
+      "locator": "Content Analysis",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000146",
+      "relation": "contrast",
+      "reason": "讨论长期观看的影响之前，可以先检验屏幕里究竟反复出现了什么。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

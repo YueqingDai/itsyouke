@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000160",
+  "revision": 1,
+  "title": "时移收视",
+  "originalTitle": "Time-Shifted Viewing",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介产业概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "借数字录像机说明延后观看，主观临场感属于情境举例。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "周六深夜，爸爸坐在电视机前，盯着一场已经结束五个小时的球赛。家人谁也不能把比分说出口。为什么电视台早就播完了，他进球时跳起来的那一下，跟看直播几乎没区别？"
+  },
+  "sections": [
+    {
+      "heading": "节目走一张表，观众走另一张",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "时移收视指把实际观看挪到原定播出时间之后。数字录像机可以按设置录下电视节目，观众有空再调出来，也能预先选定某一档节目的多集内容，省去每次守在电视旁的工夫。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "爸爸周六上晚班，出门前设好录像。九点钟开球时，机器在家里接收节目。他到家先把手机扣在鞋柜上，烧好水才从开场哨看起。"
+        }
+      ]
+    },
+    {
+      "heading": "录得下来的是画面",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "录制让观众重新安排观看的时点。节目表决定机器什么时候得接到信号，实际生活则决定人什么时候按下播放。原来必须同时发生的两件事由此分开。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "要是爸爸只看赛后剪成的三分钟集锦，内容本身也经过了重新选择。录下整场比赛能保住过程，却没法把周围的人也留在五小时前。"
+        },
+        {
+          "type": "example",
+          "text": "下半场刚开始，楼下有人喊了一声冠军。爸爸立刻起身关窗。比起遥控器上的快进键，他这晚更怕的是那扇没关紧的窗户。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Influence of New Technologies",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s12-04-influence-of-new-technologies.html",
+      "locator": "The Impact of DVRs and the Internet · recording episodes",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000143",
+      "relation": "contrast",
+      "reason": "媒介融合讨论同一内容跨平台流动，时移收视可以在同一台电视上完成。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

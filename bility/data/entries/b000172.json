@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000172",
+  "revision": 1,
+  "title": "寡头市场的相互依赖",
+  "originalTitle": "Strategic Interdependence in Oligopoly",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场结构与行为",
+  "evidence": {
+    "status": "contextual",
+    "note": "市场范围和实际替代程度决定一家企业能否显著影响另一家。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小镇两家影院隔街相望。周三下午，一家贴出夜场半价，另一家的值班经理刚打开票务后台，又让同事去看看海报最下面那行小字。为什么决定自家今晚收多少钱，还得先看对面活动到星期几？"
+  },
+  "sections": [
+    {
+      "heading": "折扣贴出去，别人也会动",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "少数企业主导的市场称为寡头市场。这里一个显著特点是相互依赖。一家公司的选择足以改变另一家的处境，作决定时就有理由预估几个具体对手接下来会怎样回应。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "对面只便宜一晚，老顾客也许只是换个地方看一场。要是整个暑假都便宜，这边新出的套票可能一本都卖不动。经理还得琢磨，跟着降价以后，对面会不会再送爆米花。"
+        }
+      ]
+    },
+    {
+      "heading": "看起来同步的两张价目表",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "相互依赖使每家企业的结果同时取决于自身选择和竞争者的行动。各自独立决定的两次调整，也可能因为一方预料到了另一方的行动而互相呼应。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "两家同时改价，还可能因为片方出了统一活动，或当天恰好都没坐满。光凭价格一起变化，判断不了店家的动机，也无法证明双方事先商量过。"
+        },
+        {
+          "type": "example",
+          "text": "同事回来报信，海报最底下印着“仅限晚十一点后”。经理看了一眼自家十点就散场的排片表，把后台关掉了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Oligopoly: Competition Among the Few",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s14-02-oligopoly-competition-among-th.html",
+      "locator": "Interdependence in oligopoly",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000171",
+      "relation": "contrast",
+      "reason": "许多小店可以关注整体客流，少数大对手之间往往还要单独猜对方的反应。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

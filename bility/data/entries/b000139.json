@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000139",
+  "revision": 1,
+  "title": "神圣与世俗",
+  "originalTitle": "The Sacred and the Profane",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "文化人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "采用社会学和人类学的分析概念，具体物品的地位取决于场合。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "搬家时，外公把一只磕了边的白瓷碗裹了四层报纸。橱柜里还有七只一模一样的，随手摞进了纸箱。小帅拿错一只去盛汤，全桌人立刻站了起来。为什么偏偏那只有缺口的碗碰不得？"
+  },
+  "sections": [
+    {
+      "heading": "被单独放到一边",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在涂尔干讨论的分类里，神圣事物被从日常生活中区分出来，受到特别的尊重和照料。相对的世俗事物可以按平日的办法使用。这里的世俗没有骂人的意思。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "外公家每年祭祖只取出这一只碗。谁从柜子里请出来、装什么、用完收在哪一层，家里人都有说法。旁边七只来自同一套餐具，装剩菜、喂猫都没人拦。"
+        }
+      ]
+    },
+    {
+      "heading": "分界写在用法里",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这套区分跟群体赋予物品的意义有关。同样的材质和形状可以对应截然不同的行为规则。观察人们什么时候必须停手、谁可以接触，能帮助理解那道界线。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "易碎的古董也会被仔细包起来，家里仅剩的纪念品也可能舍不得用。珍贵、易损和受到仪式性的敬重有交集，却不能光凭包装来辨认。"
+        },
+        {
+          "type": "example",
+          "text": "小帅后来发现，缺口是去年才磕的。更早以前，外婆已经用一根红棉线把它跟另外七只分了开来。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Religion",
+      "url": "https://pressbooks.pub/perspectives/chapter/religion/",
+      "locator": "Sacred and profane",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000138",
+      "relation": "contrast",
+      "reason": "仪式能标记人的身份，也会划出哪些东西必须特别对待。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

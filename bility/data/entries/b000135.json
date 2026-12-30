@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000135",
+  "revision": 1,
+  "title": "商品链",
+  "originalTitle": "Commodity Chain",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "经济人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "商品链是追踪框架，例中地址和分工属于虚构场景。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅拆开一包茶，看见袋子正面印着山名，背面写着沿海城市，快递又从家附近的仓库发出。朋友问茶是从哪儿来的，他一口气报了三个地方。为什么每个地址都能查到，拼起来还是少了一截？"
+  },
+  "sections": [
+    {
+      "heading": "一袋茶有好几个出发点",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "研究食物的商品链，可以沿着它从生产地到零售处经历的环节往下追。谁种植、谁处理原料、谁把成品送到出售的地方，都是这条链上可以分别查问的事。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "客服解释，山里收的是鲜叶，沿海那家负责把几种茶拼在一起，附近的仓库只接收已经封口的小袋。小帅原以为印在袋子上的公司能说出每一步是谁做的。"
+        }
+      ]
+    },
+    {
+      "heading": "追一种原料会遇到岔路",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一件商品在抵达货架前可能经过几次转手和加工。沿着某一种原料追溯，关注点会从包装上的最终品牌移到各环节的参与者，以及他们之间怎样交接。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "列出了几处地址，还不能算出哪一段赚得最多。要回答收入怎样分，还需要每次交易的价格、成本和数量。标签也未必对应手上这袋的批次。"
+        },
+        {
+          "type": "example",
+          "text": "小帅后来问的是，鲜叶采下来当晚在哪儿制成毛茶。客服这回没再复制公司地址，转头去找那一批的收货单。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Subsistence",
+      "url": "https://pressbooks.pub/perspectives/chapter/subsistence/",
+      "locator": "Glossary · Commodity Chain",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000134",
+      "relation": "contrast",
+      "reason": "集中分派跟追踪一件商品经历的生产、加工和销售环节，问的是不同问题。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

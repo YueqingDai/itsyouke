@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000084",
+  "revision": 1,
+  "title": "加农效应",
+  "originalTitle": "Ganong Effect",
+  "aliases": [
+    "词汇偏向效应"
+  ],
+  "disciplines": [
+    "语言学",
+    "认知科学"
+  ],
+  "kind": "语言现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "依据教材所述英语实验的分类倾向，不把耳机故事当成实验复现。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "旧耳机里传来一句英语，开头那一下介于 d 和 t 之间。小美听到后半截，忽然觉得开头清楚了。要是把同一个模棱两可的音接到两个不同的词尾上，人会不会连刚才听到的是哪个音都改口？"
+  },
+  "sections": [
+    {
+      "heading": "让开头停在中间",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "加农的实验把语音做成从一个音逐渐过渡到另一个音的系列，再让听者判断其中的声音。特别值得看的是靠近分类边界的部分，声学线索还不足以让听者轻松选定一边。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "把最初那个辅音先空出来，后面接 ash。填 d 会得到英语单词 dash，填 t 得到的组合在实验使用的词汇里不成词。把后半截换成 ask，情况翻了过来，task 是熟词，dask 却不是。"
+        }
+      ]
+    },
+    {
+      "heading": "同一个开头，两种倾向",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "当相同的含混起始音放进这两种环境，听者的分类更倾向于能组成真词的那一边。这种词汇知识影响语音分类的现象称为加农效应。起始部分可以完全相同，整段刺激却有不同的结尾。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "结果说明已有知识参与了判断，单凭一次选择还难以定位它在听觉加工哪一步起作用。清晰的发音也不一定被熟词牵走。"
+        },
+        {
+          "type": "example",
+          "text": "小美把那句录音的前半截单独剪出来，刚才十拿九稳的判断又开始摇摆。被剪掉的恰好还有让她认出整个词的部分。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 13.4 Evidence for ‘top-down’ effects of word knowledge on perception",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/13-4-evidence-for-top-down-effects-of-word-knowledge-on-perception/",
+      "locator": "13.4 Evidence for ‘top-down’ effects of word knowledge on perception 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000014",
+      "relation": "contrast",
+      "reason": "误导信息常在事件之后加入，这里的词汇线索就在辨认语音的当下。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

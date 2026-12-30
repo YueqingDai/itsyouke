@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000106",
+  "revision": 1,
+  "title": "组织公民行为",
+  "originalTitle": "Organizational Citizenship Behavior",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "额外行为的界线取决于具体岗位和成员的角色理解。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美调去隔壁分店，原来的店照样准点开门，交接表每一栏都打了勾。可接下来一周，新人打错了三次价签，快递也退回两箱。为什么少了一个人，掉在地上的全是清单以外的事？"
+  },
+  "sections": [
+    {
+      "heading": "交接表里找不到的那五分钟",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "组织公民行为通常指有利于同事或组织运转、超出正式工作要求的自愿行为。帮新人熟悉规矩、主动提醒容易踩的坑，都可能落进这个范围。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美以前下班要赶公交。等车的五分钟，她顺手看一眼第二天的促销价，再把两种长得极像的礼盒分开放。快递员换班，她还会告诉对方后门周二上锁。"
+        }
+      ]
+    },
+    {
+      "heading": "谁把顺手的事接过去",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "工作表现可以分成不同部分。完成本职任务的情况是一部分，愿意为整个工作环境额外做点什么是另一部分。只盯着个人当天的出货量，容易漏掉后者给旁人省的力气。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果核对促销价已经写进晚班职责，做同一个动作就属于正常履职。也不能因为有人自愿帮过忙，就把后来没留下来的人一概说成不够热心。"
+        },
+        {
+          "type": "example",
+          "text": "店长问新人交接时漏了哪一步。新人指着货架说，两种盒子从来就挨着放。直到小美偶尔回来取雨伞，大家才第一次听说那五分钟。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Work Behaviors",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s08-03-work-behaviors.html",
+      "locator": "Organizational Citizenship Behaviors",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000105",
+      "relation": "contrast",
+      "reason": "主动多做的一步，可能在另一个人心里早已算作应尽的义务。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

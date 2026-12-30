@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000197",
+  "revision": 1,
+  "title": "交互作用",
+  "originalTitle": "Interaction Effect",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "研究设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "分钟数用于演示差值，真实交互作用需要适当设计与估计。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "餐馆换了扫码菜单。午市客人说省了时间，晚市的客人却开始排队等纸菜单。店长把全天平均一算，点菜时间几乎没变。为什么一项看上去毫无动静的改动，能同时招来表扬和投诉？"
+  },
+  "sections": [
+    {
+      "heading": "得看另一件事处在什么状态",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "研究设计里，一个因素对结果的影响随着另一个因素的水平而改变，叫作交互作用。关键要比较的是同一种改动在不同条件下各带来多大变化，方向甚至可以相反。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设独自来吃饭时，从纸菜单换成扫码，点单从四分钟缩到两分钟。四人聚餐时，同样的改动让点单从六分钟变成八分钟。一个人少两分钟，一桌人反倒多两分钟。"
+        }
+      ]
+    },
+    {
+      "heading": "把两次变化放在一起",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "若两种场景出现得一样多，合并以后，改动前后平均都是五分钟。平均差接近零，跟不同条件下的变化彼此抵消可以同时成立。两边即使都变快，只要幅度不同，也值得比较。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "午市和晚市还差着菜品、客流和店员人数。要判断同行人数是否真让菜单的作用不同，不能只拿两个时段的记录互相替代。"
+        },
+        {
+          "type": "example",
+          "text": "店长到晚市坐了一桌。四个人都能打开菜单，偏偏每个人都把那盘招牌菜加进了购物车。大家花了好一会儿才发现多了三盘。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Multiple Independent Variables",
+      "url": "https://opentextbc.ca/researchmethods/chapter/multiple-independent-variables/",
+      "locator": "Main Effects and Interactions",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000004",
+      "relation": "contrast",
+      "reason": "分组后结论可能变化，交互作用具体问一种条件的效果是否随另一条件改变。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

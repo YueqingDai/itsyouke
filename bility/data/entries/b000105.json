@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000105",
+  "revision": 1,
+  "title": "心理契约",
+  "originalTitle": "Psychological Contract",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "描述当事人感知的交换义务，不作合同效力判断。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅替同事顶了四个周日。轮到乐队演出，店长说月底盘点，谁也不能调休。工资一分没少，加班费也结清了。为什么小帅越翻入职时的聊天记录，越觉得店里欠了东西？"
+  },
+  "sections": [
+    {
+      "heading": "没落到排班表上的那句话",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "心理契约指员工心里那份关于双方各自该付出什么、又该换回什么的理解。其中一些内容没有明文约定，可能来自招人时的谈话、过去的惯例或一次具体的承诺。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "招人那天店长听说他玩乐队，笑着说平常肯救场，赶上演出店里总能想办法。小帅每次顶班都记下日期。他以为这些周日攒起来，足够换到一个周六。"
+        }
+      ]
+    },
+    {
+      "heading": "同一笔账还有另一本",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "当员工认为组织没兑现应尽的义务，就可能感到心理契约遭到破坏。起作用的是当事人怎样理解那份交换，另一方甚至可能没有意识到双方已经在算账。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "只盼着放假跟相信店里答应过放假有区别。前者落空也会惋惜，后者还有可能伤到信任。至于正式约定如何认定，需要另看具体材料。"
+        },
+        {
+          "type": "example",
+          "text": "店长拿出上月特意多批的顶班补贴，觉得人情早就还了。小帅翻回那句“总能想办法”，才发现从头到尾，两个人都没说过办法究竟是什么。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Work Attitudes",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s08-02-work-attitudes.html",
+      "locator": "Psychological Contract",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000104",
+      "relation": "contrast",
+      "reason": "价值观合得来之外，双方还可能对彼此欠下的承诺理解不同。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

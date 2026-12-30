@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000143",
+  "revision": 1,
+  "title": "媒介融合",
+  "originalTitle": "Media Convergence",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "沿用詹金斯的分类，媒介融合有多种分析口径。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅说外婆最近迷上了一部电视剧。问到昨晚演了什么，外婆却把结局都讲完了。电视台明明还没播到一半，外婆连视频会员都没开。为什么全家追的是同一个故事，进度却连集数都对不上？"
+  },
+  "sections": [
+    {
+      "heading": "一个故事在几处安家",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "詹金斯讨论媒介融合时区分了几种现象。小说变成剧集，故事在不同媒体平台间流动，属于文化融合的一面。阅读、收听、看视频的技术集中到同一台设备上，则涉及技术融合。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "外婆每天择菜时听小说，晚饭后陪家人看改编剧，睡前还要翻一眼读者群。剧里刚搬来的邻居，在小说里已经搬走两年。两条故事线挤在同一部手机里。"
+        }
+      ]
+    },
+    {
+      "heading": "还有一个忙着切换的人",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种分类还把一个人同时应付多种媒介活动称作有机融合。设备能做几件事，跟使用者是否在同一段时间里分配注意，是可以分别观察的现象。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一本小说在手机上从头读到尾，设备虽然集成了很多功能，读者却可能一件别的事都没做。改编也可能改掉结局，知道原著并不保证猜中下集。"
+        },
+        {
+          "type": "example",
+          "text": "第二晚外婆把手机扣在桌上，跟着电视里的邻居一起吃惊。编剧把搬家那段删了，留下的人正准备跟主角合开一家店。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Media Mix: Convergence",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s04-04-media-mix-convergence.html",
+      "locator": "Jenkins · Kinds of Convergence",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000142",
+      "relation": "contrast",
+      "reason": "全球在地化关心跨地域调整，媒介融合还会追踪故事怎样跨过不同载体。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000110",
+  "revision": 1,
+  "title": "任务完整性",
+  "originalTitle": "Task Identity",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "工作设计与评价",
+  "evidence": {
+    "status": "contextual",
+    "note": "工作特征模型中的一个维度，分析依赖任务单位。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "修鞋摊搬进连锁店后，小美一天能给几十双鞋换跟，手艺用得比以前还勤。有人问最近最得意的是哪一双，她翻了半天手机，只找到一排鞋底。为什么干完的活儿越来越多，能讲完的故事反倒少了？"
+  },
+  "sections": [
+    {
+      "heading": "一双鞋从哪儿开始算",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "工作特征模型里的任务完整性，关心一个岗位能在多大程度上从头到尾完成一件可以辨认的工作，并且看得到最终结果。一项操作练得多熟，是另一个问题。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "从前有位老人拿着婚礼穿过的皮鞋来问，细跟能不能改矮些。小美量了高度，找皮料配色，改完让老人走两圈。后来收到一张合照，她一眼就认出鞋面上的铜扣。"
+        }
+      ]
+    },
+    {
+      "heading": "工序齐全也可能只做了一截",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这套模型把工作的完整程度跟技能多样性、工作对别人的影响等特征分开讨论。一个岗位能用到很多技术，却可能始终接触不到一件产品的起点和终点。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "把任务划得多大也有关系。单看换跟，小美照样独立完成了整道工序。换成让一双旧鞋重新适合主人穿，接单和试走就成了缺失的两头。"
+        },
+        {
+          "type": "example",
+          "text": "月底分店送回一张返工单，写的是“走路偏”。小美认得自己的针脚，却连那双鞋原先偏向哪一边都得从档案里找。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Motivating Employees Through Job Design",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s10-02-motivating-employees-through-j.html",
+      "locator": "Job Characteristics Model · task identity",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000109",
+      "relation": "contrast",
+      "reason": "工作种类多跟能独立完成一件看得见的成品并非一回事。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

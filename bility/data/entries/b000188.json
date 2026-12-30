@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000188",
+  "revision": 1,
+  "title": "实验者期望效应",
+  "originalTitle": "Experimenter Expectancy Effect",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "实验设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "实验者预期是一种可能影响，需要排除其他行为差异。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅测试两种拼图说明书，特地把封面都包起来，免得试玩的人认出新版。结果新版那组完成得特别快。后来同事戴上耳机听了几段录像，问他为什么只对一半的人说“慢慢看”。为什么连递说明书的人也得蒙在鼓里？"
+  },
+  "sections": [
+    {
+      "heading": "知道答案的人也在现场",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "实验者期望效应指研究者预期某组会有怎样的表现，这份预期通过不经意的行为差异影响了参与者。即使两边拿到完全相同的书面要求，实际经历也可能不同。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅参与了新版说明书的制作。看到试玩者快要找到正确的拼块，他会不自觉地往前凑一点。轮到旧版，有人把边角朝上举了好一会儿，他一直低头看表。"
+        }
+      ]
+    },
+    {
+      "heading": "提示不一定出自题面",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "语气、给出的鼓励和等待多久都可能随期待而变化。让直接接触参与者的人也不知道眼前是哪种条件，是减少这条影响途径的一种办法，统一操作过程也有帮助。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "观察到两种语气还得看先后。也可能是参与者已经表现出犹豫，小帅才开口安慰。只凭几句录像，不能把两组全部时间差都归到他身上。"
+        },
+        {
+          "type": "example",
+          "text": "再试时，另一位同事给说明书编了号。小帅第一次从头看到尾都猜不准手上是哪版，收摊时才发现自己连那只熟悉的秒表都很少去碰。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Conducting Experiments",
+      "url": "https://opentextbc.ca/researchmethods/chapter/conducting-experiments/",
+      "locator": "Experimenter Expectancy Effects",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000185",
+      "relation": "contrast",
+      "reason": "分组之外，负责执行实验的人也可能让两个条件悄悄有了差别。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

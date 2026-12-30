@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000154",
+  "revision": 1,
+  "title": "五分钱影院",
+  "originalTitle": "Nickelodeons",
+  "disciplines": [
+    "媒介史"
+  ],
+  "kind": "媒介史实",
+  "evidence": {
+    "status": "supported",
+    "note": "依据美国早期商业放映史，街边店面属于常见形态。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "商场新开了一家小放映厅，进去要穿过一排奶茶店。小帅嫌它没有电影院的气派，朋友却说早年美国不少影院干脆就是拿街边店铺改的。为什么一枚小硬币能给一整类电影院起名字？"
+  },
+  "sections": [
+    {
+      "heading": "门票就是招牌",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "二十世纪初，美国出现了一批被称作 nickelodeon 的电影放映场所。这个名字跟五美分的入场费有关。许多放映厅设在改造过的临街店面里，用不着先走进一座华丽的大剧院。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "想想下班后只剩一点零钱的观众。要是看一场演出得提前攒下好几天的余钱，周末才好约人。拐过街角、花一枚硬币就能进去，临时起意也有了可能。"
+        }
+      ]
+    },
+    {
+      "heading": "进门的机会多了",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这类影院尤其受到当时一些负担不起现场戏剧演出的工薪观众欢迎。固定放映场所迅速增多，电影也逐渐成为大众娱乐，随之而来的是对新片的持续需求。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "五美分在当时意味着多少，不能直接拿今天一枚硬币的购买力来比。如今的小影厅可能靠高价包场经营，哪怕门脸很像，当年的低价条件也未必还在。"
+        },
+        {
+          "type": "example",
+          "text": "小帅走出放映厅，发现隔壁店还没叫到取餐号。他回头看看门口的小黑板，忽然明白一间店面能让路过的人多出怎样一个去处。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · The History of Movies",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s11-01-the-history-of-movies.html",
+      "locator": "The Nickelodeon Craze (1904–1908)",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000153",
+      "relation": "contrast",
+      "reason": "低价报纸拓展读者，低票价的固定放映场所则改变了谁能经常看电影。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

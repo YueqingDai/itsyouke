@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000158",
+  "revision": 1,
+  "title": "电台格式",
+  "originalTitle": "Radio Station Formats",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介产业概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "电台格式描述编排定位，不能用来预测个人必然喜好。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "长途车刚开出服务区，爸爸拧着收音机找台。每个频道只听几秒，听到一首从来没听过的歌，他反倒松开了手，说这个台准行。为什么连歌名都叫不上来，他却像是已经听过下一首？"
+  },
+  "sections": [
+    {
+      "heading": "频率后面还有一种格式",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "广播里的格式指电台用来确定节目类型和目标听众的一套安排。音乐台可以围绕某种风格、年代或几类作品来编排，让听众在不同时间打开时，仍能大致认出这个台的取向。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "爸爸说，刚才几个台都在播新歌，这个台播的录音里有熟悉的乐器声，主持人接着报了一个年轻时常听的组合。下一首是什么猜不着，接下来半小时的口味倒有点把握。"
+        }
+      ]
+    },
+    {
+      "heading": "新歌也会变成一代人的老歌",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "美国广播发展中，一批听流行榜长大的听众后来未必还想追逐最新热门作品。专门播放旧日流行曲的电台由此找到了听众，同样叫老歌，还可以按不同年代继续细分。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一首怀旧插曲也可能只是临时点播。辨认电台格式还得听几个时段。不同年纪的人会喜欢同一首歌，目标听众跟实际坐在车里的乘客也有差别。"
+        },
+        {
+          "type": "example",
+          "text": "到下一个服务区，后排的小孩已经会跟着哼了。爸爸问起那首陌生的歌，小孩说在游戏视频里听过好多回。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Radio Station Formats",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s10-02-radio-station-formats.html",
+      "locator": "Formats and audiences · oldies stations",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000157",
+      "relation": "contrast",
+      "reason": "行业杂志按读者职业聚拢选题，电台也可以按听众偏好组织全天节目。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

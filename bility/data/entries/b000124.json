@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000124",
+  "revision": 1,
+  "title": "主位与客位",
+  "originalTitle": "Emic and Etic Perspectives",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "田野研究方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "两种描述可以并用，圈内人的看法也可能不一致。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "婚宴散席，门口还坐着一桌没怎么动筷子的人。小帅觉得奇怪，明明都是最亲的家人，怎么反倒被安排在离新郎新娘最远的地方？姑姑听完却说，那桌才是家里最放心交给他们的位子。为什么同一个座次有两套讲法？"
+  },
+  "sections": [
+    {
+      "heading": "坐在门口那桌叫什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "田野研究里，主位描述尽量使用当地成员自己理解和区分事物的方式。客位描述则从观察者的角度整理材料，可以采用外部分析的分类。两个词说的是解释的视角。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "姑姑管那桌叫接客桌。迟来的亲戚找谁，司机把礼盒交给谁，小孩跑出门该喊谁，都归这桌人管。问她这桌排第几，她想了半天，觉得问题有点怪。"
+        }
+      ]
+    },
+    {
+      "heading": "距离也有自己的用途",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "研究者若要比较多场宴席，可以另记每桌离出入口多远、每个人中途起身几次。这类外部分类能揭示成员未必常挂在嘴边的规律，却可能漏掉当地那套分工的名字和意义。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "亲戚之间也会有分歧。姑姑觉得坐门口受信任，忙了一晚的表弟却觉得每年都轮到这一桌很吃亏。一个人的解释不能包办全家。"
+        },
+        {
+          "type": "example",
+          "text": "小帅在座次表旁写下“接客桌”，又添了一行小字。最后一盘鱼上来之前，这桌有三个人连自己的椅子都还没找到。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Doing Fieldwork: Methods in Cultural Anthropology",
+      "url": "https://pressbooks.pub/perspectives/chapter/doing-fieldwork-methods-in-cultural-anthropology/",
+      "locator": "Emic and Etic Perspectives",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000089",
+      "relation": "contrast",
+      "reason": "理解当地做法还可以追问，解释用的分类究竟出自谁。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

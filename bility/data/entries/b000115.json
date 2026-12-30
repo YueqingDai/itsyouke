@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000115",
+  "revision": 1,
+  "title": "信息过滤",
+  "originalTitle": "Filtering in Communication",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "过滤涉及管理对方反应的动机，不能由消息变短直接推出。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "演出还有两天，灯光师说“能亮，不能调色，配件还在路上”。传到制片人那里，成了“灯已经能亮”。为什么每个人都能指着原话说没撒谎，舞台上却少了一整场蓝色的夜戏？"
+  },
+  "sections": [
+    {
+      "heading": "删掉半句也能改变消息",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "组织沟通中的信息过滤，指为了影响接收者的反应，有意扣住或改变一部分信息。整句话可以句句属实，只要挑选过哪些事实值得上报，听的人就可能得到另一幅图景。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "现场负责人怕制片人听完立刻换掉合作多年的灯光师，想再等半天。传话时先报了能亮，打算配件到了再补一句。助理听见这条好消息，顺手把备用灯的询价撤了。"
+        }
+      ]
+    },
+    {
+      "heading": "谁在预演对方的反应",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "信息经过几层转述，每一层都可能根据对方想听什么、说了以后会怎样来挑选内容。最终拍板的人失去的，可能恰好是决定要不要启动备用方案的依据。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "记漏了调色两个字，或双方约好只汇报供电测试，也会留下同样短的记录。要辨认过滤，得知道当时为什么把后半句压了下来。"
+        },
+        {
+          "type": "example",
+          "text": "夜戏排到海边那一幕，导演问蓝光什么时候能试。灯光师调出最早那条语音，大家第一次听见“能亮”之后还有七八秒。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Communication Barriers",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s12-03-communication-barriers.html",
+      "locator": "Barriers to Effective Communication · Filtering",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000101",
+      "relation": "contrast",
+      "reason": "规程可能偏离原有目标，汇报中的删减则会改变上级听到的情况。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

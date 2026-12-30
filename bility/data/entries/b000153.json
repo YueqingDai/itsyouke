@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000153",
+  "revision": 1,
+  "title": "便士报",
+  "originalTitle": "Penny Press",
+  "disciplines": [
+    "媒介史"
+  ],
+  "kind": "媒介史实",
+  "evidence": {
+    "status": "supported",
+    "note": "依据美国报业史中的具体案例，不推及所有廉价报纸。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美整理搬家用的旧报纸，随手扫了一眼，半版商店广告，旁边是邻里趣闻。爸爸说买报纸是为了看新闻，她却想起十九世纪美国有份报纸，创刊时就把登广告也写进了办报目标。为什么卖得这么便宜，还肯把纸留给商家？"
+  },
+  "sections": [
+    {
+      "heading": "一美分买一份",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一八三三年，本杰明·戴在美国创办《太阳报》。这份报纸开本小，卖一美分，采用蒸汽动力印刷机印制，成为美国便士报发展中的代表。价钱低到可以向更广泛的人群招徕生意。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "想象街边一家修鞋店，门口贴一张招牌，来往的人得碰巧经过。若一份报纸能跟着许多人一起回家，修鞋店就多了一个让别处居民知道地址的机会。"
+        }
+      ]
+    },
+    {
+      "heading": "同一张纸也卖给了两类人",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "戴既要让普通人买得起新闻，也希望报纸成为有用的广告媒介。《太阳报》给广告留下不少空间，新闻则大量选用人情故事和警方消息，争取更广的读者。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "印刷速度、售价、选题和广告在这段历史里一起发生变化。仅凭报纸便宜，很难判断其中哪一项单独就能让报纸成功，也不能推算每份的利润。"
+        },
+        {
+          "type": "example",
+          "text": "小美又摊开那张旧报纸。修鞋铺的地址排在寻物启事旁边。两行小字都盼着有人瞧见，只是出钱买这张报纸的人和出钱把字印上去的人不同。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · History of Newspapers",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s07-01-history-of-newspapers.html",
+      "locator": "The Penny Press · The Sun, 1833",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000151",
+      "relation": "contrast",
+      "reason": "畅销书导向集中押注少数作品，便士报尝试靠低价吸引更广的日常读者。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

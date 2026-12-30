@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000065",
+  "revision": 1,
+  "title": "心理词库",
+  "originalTitle": "Mental Lexicon",
+  "disciplines": [
+    "语言学",
+    "语义学"
+  ],
+  "kind": "语言现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "词库是解释词汇知识的理论构想。固定组合的存储方式仍可有不同分析。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "学中文的同事发消息问“小帅昨晚放了一只什么颜色的鸽子”。办公室先是一静，接着笑成一片。小帅昨晚只是没去打球。为什么单个字全查对了，合起来的意思却离球场十万八千里？"
+  },
+  "sections": [
+    {
+      "heading": "词典里没收的那一条",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "语言学用心理词库谈一个人掌握的词汇知识。里面牵涉声音、可以出现的语法位置，还有一段形式和特定意思之间的联系。有些联系很难靠现成规则推出来，使用一种语言的人得另行学会。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "“放走一只白鸽”能拆开理解。换成“被队友放了鸽子”，队友是不是养过鸟已经无关紧要。小帅到了球场，发现约好来的人一个也没来，才是这句话常用的地方。"
+        }
+      ]
+    },
+    {
+      "heading": "多长才算一条",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一种分析把某些成语、习惯用语也看成需要储存的单位，因为单靠零件的意思拼不出整体。反过来，一个从没听过的新组合，只要构造办法熟悉，听者也有可能当场听明白。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这套比方不意味着脑内真有一本按页码排列的词典。哪些常用组合会整块留下、哪些临时组合起来，不能仅凭书写时中间有没有空格决定。"
+        },
+        {
+          "type": "example",
+          "text": "同事后来听见“昨晚那场球又被鸽了”，愣了一下，居然也笑了。刚学会的那条联系，比原先查过的鸟类词条派上了更大的用场。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 7.4 The mental lexicon",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/7-4-the-mental-lexicon/",
+      "locator": "7.4 The mental lexicon 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000063",
+      "relation": "contrast",
+      "reason": "结构分析在组合词语，心理词库还得解释哪些搭配要整体记住。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

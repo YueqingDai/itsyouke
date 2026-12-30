@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000190",
+  "revision": 1,
+  "title": "操纵检验",
+  "originalTitle": "Manipulation Check",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "实验设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "检验针对目标变量，不能单独证明最终结果的因果路径。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "朋友们试做一款限时猜词游戏，一组屏幕上有倒计时，另一组没有。两组猜对的词差不多，设计师准备写下“紧张不影响发挥”。为什么小美却先问了一句，刚才有几个人看见那个钟了？"
+  },
+  "sections": [
+    {
+      "heading": "放了一个钟，造出了多少紧张",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "实验想改变的有时是紧张感、心情这类不能直接拨动的状态。研究者安排一个具体情境，再用额外的测量确认目标状态有没有按预期变化，这一步叫操纵检验。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "计时器摆在右上角，词卡却从屏幕底部一张张冒出来。有人盯着词卡，结束后才发现还有个钟。也有人看见倒数，觉得时间多得用不完，玩得比平时还放松。"
+        }
+      ]
+    },
+    {
+      "heading": "猜对几个词回答不了前半句",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "结果没有明显差别时，额外测量有助于区分两种可能。原先的安排没有拉开目标状态，或者状态确实不同，后面的任务表现却没出现预期的变化。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "问有没有注意到钟，只能检查看见没有。要了解紧张程度还得另找合适的测量。提问放得太早，又可能提醒参与者专门盯着时间。"
+        },
+        {
+          "type": "example",
+          "text": "第二轮结束，小美把两道问题分开问。最紧张的那位压根没看钟，他刚才一直担心坐在旁边的队友猜不出自己画的鸡。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Multiple Dependent Variables",
+      "url": "https://opentextbc.ca/researchmethods/chapter/multiple-dependent-variables/",
+      "locator": "Manipulation Checks",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000189",
+      "relation": "contrast",
+      "reason": "预试排查流程，操纵检验专门确认想改变的心理状态有没有改变。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000169",
+  "revision": 1,
+  "title": "进入壁垒",
+  "originalTitle": "Barriers to Entry",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "生产与成本概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "壁垒须针对具体市场分析，案例只讨论经营条件。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "园区里唯一一家果汁店中午总要排半小时。小帅找来会榨汁的朋友，连二手冰柜都看好了。跑了几天才发现，最难弄到的东西是墙上那个插座。为什么有顾客、有设备，第二家店还是开不出来？"
+  },
+  "sections": [
+    {
+      "heading": "先找卡在门口的条件",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "进入壁垒是妨碍新企业进入某个市场的条件。对关键资源的控制、某些排他性安排或者生产成本上的优势，都可能让已有经营者在一段时间里免受新对手的挑战。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "园区只有一个能接冷柜和清洗设备的固定摊位，早被老店整年租下。其他位置只准摆临时展台。朋友把插线板也带来了，管理方指着摊位用途那一栏摇头。"
+        }
+      ]
+    },
+    {
+      "heading": "门口也可以换一个位置",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "壁垒能否维持，还取决于竞争者有没有其他途径提供可以替代的产品。市场边界怎样划分，会直接改变眼前这道限制看起来有多高。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "园内现榨可能确实只有一家。把午餐时能买到的饮料全算进来，便利店、外卖和自带饮品都会改变判断。排长队也可能只说明高峰来得集中。"
+        },
+        {
+          "type": "example",
+          "text": "第二周朋友没再去看插座。他在园区门口站了一个中午，数一数有多少人愿意走出闸机，到马路对面取一杯饮料。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · The Nature of Monopoly",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s13-01-the-nature-of-monopoly.html",
+      "locator": "Barriers to Entry",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000002",
+      "relation": "contrast",
+      "reason": "质量信息不对称可能让卖家退出，进入壁垒则解释新卖家为什么难以出现。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

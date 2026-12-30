@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000152",
+  "revision": 1,
+  "title": "焦点小组访谈",
+  "originalTitle": "Focus Groups",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "群体访谈适合探索理解方式，不能代替代表性抽样。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "试映会后，六位观众在问卷上都勾了“结尾太长”。导演准备剪掉最后三分钟。制片人请他们坐下来一起聊，十分钟后导演却把剪辑师叫了回来。为什么六张一模一样的选票，连一秒钟都没法照着剪？"
+  },
+  "sections": [
+    {
+      "heading": "让答案挨在一起说",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "焦点小组是一种围绕特定主题进行的群体访谈。主持人提出问题，参与者说出自己的反应，也可以回应别人提出的细节。媒介研究常用它进一步了解受众怎样理解一段内容。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "第一个人说散场前火车开得太久。旁边的人连忙摆手，说最喜欢的就是那趟车，真正拖沓的是上车前那通电话。还有人以为字幕出来电影就结束了，根本没看见火车。"
+        }
+      ]
+    },
+    {
+      "heading": "听见分歧也听见用词",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "小组讨论能让研究者接触到受访者解释感受时使用的词和理由。一个含糊的评价，在其他人追问或举出不同例子以后，可以拆成几个更具体的问题。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "最先发言的人也可能带偏讨论。坐在一起的六个人都没反对某个说法，无法证明影院里大多数观众也这样想，更不能直接把举手数当作市场比例。"
+        },
+        {
+          "type": "example",
+          "text": "主持人最后把进度条拉回电话响起的地方。这回问题换成了“从哪一刻开始以为电影要结束了”。六个人指了四个位置。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Methods of Researching Media Effects",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s05-03-methods-of-researching-media-e.html",
+      "locator": "Focus Groups",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000127",
+      "relation": "contrast",
+      "reason": "关键知情人提供熟悉领域的线索，小组访谈还让参与者听见彼此的回答。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

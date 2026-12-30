@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000194",
+  "revision": 1,
+  "title": "便利抽样",
+  "originalTitle": "Convenience Sampling",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "问卷与调查方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "便利样本能回答的问题受招募范围限制，偏差方向需核查。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "图书馆在借阅台收了八百份问卷，绝大多数人觉得开放时间正合适。小帅天天下班赶到门口都吃闭门羹，看见结果才发现自己一次也没机会填。为什么问得越勤，最想延长开放时间的人还是一句话都插不进来？"
+  },
+  "sections": [
+    {
+      "heading": "伸手就能接到问卷的人",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "便利抽样从研究者容易接触、愿意参加的人里收集资料。它能让调查较快开始，但如果容易接触这件事正好跟要研究的问题有关，样本和想了解的整群人就可能相差很远。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "借阅台白天发、傍晚发，周末也发。每天来还书的人甚至会被问到两次。可只有闭馆以后才能赶到的那些人，遇到这张问卷的机会始终很小。"
+        }
+      ]
+    },
+    {
+      "heading": "八百份回答的是哪一群人",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "样本量很大，仍可能反复覆盖同一类容易找到的对象。能否把结果推到更大范围，要看招募路径跟目标人群的关系，以及缺席的人在关心的问题上是否有所不同。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若只想了解今天办完借阅手续的读者，借阅台就是个合适的接触点。若关心的是附近居民有没有时间进馆，这个点就把进得来当成了先决条件。"
+        },
+        {
+          "type": "example",
+          "text": "图书馆把另一张问卷贴到外门。小帅第一次扫到码时，玻璃后面那张负责收问卷的桌子，已经整整齐齐盖上了布。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Conducting Surveys",
+      "url": "https://opentextbc.ca/researchmethods/chapter/conducting-surveys/",
+      "locator": "Sampling · convenience sampling",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000186",
+      "relation": "contrast",
+      "reason": "在身边找到愿意参加的人，之后即使随机分组，也不会自动扩大样本覆盖。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

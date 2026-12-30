@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000144",
+  "revision": 1,
+  "title": "议程设置",
+  "originalTitle": "Agenda Setting",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "传播理论讨论议题显著性，个案不能证明影响方向。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "业主会上，楼里两派人难得有了共识。第一件要谈的必须是停车。可刚说要不要拆花坛，两边就吵得拍桌子。为什么一连看了半个月同一份社区报，大家只在会议议程的第一行达成了一致？"
+  },
+  "sections": [
+    {
+      "heading": "看法相反也能共享一张清单",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "议程设置理论关注媒体对不同议题的突出程度，跟公众觉得哪些问题重要之间的联系。一个话题反复出现在显眼位置，可能逐渐挤到人们心里那张待办清单的前面。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "社区报连续几期把车位排在头版。车主收藏的是深夜找车位的照片，养花的住户剪下了绿地变小的报道。两边拿到会场上的报纸折角，恰好都在同一个位置。"
+        }
+      ]
+    },
+    {
+      "heading": "排第一跟投赞成是两回事",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "研究议程设置时，可以分别考察报道里哪些议题突出，以及公众给各议题排出的相对重要性。即使两个顺序很接近，也还要分清究竟是什么推动了变化。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "也许附近停车场刚好停业，记者和居民同时碰上这件麻烦。只对照一场会议和几张报纸，很难判断哪一边先影响了另一边。"
+        },
+        {
+          "type": "example",
+          "text": "会议快结束时，小美从包里掏出电梯检修记录。那是上个月全楼排在第一位的议题，这晚却只剩十分钟留给它。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Media Effects Theories",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s05-02-media-effects-theories.html",
+      "locator": "Agenda-Setting Theory",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000018",
+      "relation": "contrast",
+      "reason": "框架影响同一件事怎样被理解，议程设置关心哪件事先得到重视。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

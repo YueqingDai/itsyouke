@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000186",
+  "revision": 1,
+  "title": "随机抽样与随机分派",
+  "originalTitle": "Random Sampling and Random Assignment",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "实验设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "抽样与分派分别涉及代表性和组间可比性，均有适用条件。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "学校想试一款背单词的小程序。英语角来了四十名志愿者，大家抽签决定一半用新程序，一半用纸卡。活动结束，海报写着“随机抽取全校学生”。为什么抽签箱就在讲台上，这句话还是让人挑出了错？"
+  },
+  "sections": [
+    {
+      "heading": "第一次抽的是谁来",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "随机抽样从目标人群中按随机程序选出参加研究的样本。随机分派发生在已经有了一批参与者以后，用随机方式决定各人进入哪种实验条件。两次抽签要解决的问题不同。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "这四十个人自己走进了英语角。那天要排练、打工，或者一见英语活动就绕路的学生，名字都没进箱子。箱里装的只有二十张写程序、二十张写纸卡的签。"
+        }
+      ]
+    },
+    {
+      "heading": "第二次抽的是做什么",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "随机分派使原有水平、练习习惯等差异不容易被固定分到某一边，便于比较两种方法。它不能保证每次抽出的两组都恰好一样，也不能改变起初有哪些人愿意来。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "反过来，从全校名单里随机抽出四十人，再让各人选最喜欢的方法，样本来路变了，两组之间却又可能混进原先的偏好。"
+        },
+        {
+          "type": "example",
+          "text": "小美把海报上的句子改成“英语角志愿者随机分组”。抽签箱仍放在原处，准备下周再用，这回箱子旁多摆了一份报名说明。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Experimental Design",
+      "url": "https://opentextbc.ca/researchmethods/chapter/experimental-design/",
+      "locator": "Random Assignment and Random Sampling",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000185",
+      "relation": "contrast",
+      "reason": "分派可以减少组间系统差异，抽样另管哪些人有机会进入研究。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000166",
+  "revision": 1,
+  "title": "边际报酬递减",
+  "originalTitle": "Diminishing Marginal Returns",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "生产与成本概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "数字为自拟示例，讨论其他投入固定时的新增产量。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "馄饨摊请了第二个帮手，午市比昨天多出二十碗。请来第三个，只多出五碗。小帅觉得新来的手慢，换班时特地盯了一会儿，才发现三个人包得一样快。为什么同样一双手，换个进场顺序，功劳就差了这么多？"
+  },
+  "sections": [
+    {
+      "heading": "新添一个人多做了多少",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "短期里，保持某些投入不变，继续增加同一种投入，超过一定程度后，每多加一单位带来的新增产量可能越来越少。这里要比较的是每次新添的那一截产量。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设同样长的午市，一名帮手时全摊出五十碗，两名时七十碗，三名时七十五碗。锅始终只有一口。最后那位把托盘都摆满了，前一锅还没捞出来。"
+        }
+      ]
+    },
+    {
+      "heading": "多得少跟越做越少",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "边际报酬递减时，新增产量仍可以为正，总产量还在增加。只有再加人使总产量反而下降，才进入负边际报酬的情形。两种情况经常被一句“人多没用”混在一起。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果添人的同时也添一口锅，固定的条件就变了。实际出餐数还会被当天来了多少客人限制，冷清的一天不能单拿来衡量厨房能做多少。"
+        },
+        {
+          "type": "example",
+          "text": "周末三个人换了站位，先来的那位排到最后。他低头一看，自己面前也堆起了两托盘等下锅的馄饨。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Production Choices and Costs: The Short Run",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s11-01-production-choices-and-costs-t.html",
+      "locator": "Increasing, Diminishing, and Negative Marginal Returns",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000164",
+      "relation": "contrast",
+      "reason": "供给弹性把时间考虑进来，边际报酬递减先按住一些投入不动。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

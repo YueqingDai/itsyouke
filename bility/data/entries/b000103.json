@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000103",
+  "revision": 1,
+  "title": "权威的正当性",
+  "originalTitle": "Types of Legitimate Authority",
+  "aliases": [
+    "韦伯的三种权威"
+  ],
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "三类权威是分析用的理想类型，实际动机常有混合。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "老街办灯会，仓库钥匙交给了新当选的主任。搬灯那天，大伙照例等老铺传人先开箱。半路下起雨，人群又齐刷刷跟着一个没挂工牌的姑娘往回跑。为什么拿到钥匙，没能一并接过号召力？"
+  },
+  "sections": [
+    {
+      "heading": "同一句话凭什么管用",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "韦伯把人们承认权威的理由分成几种典型。有人信奉沿袭下来的规矩，有人认可依照正式规则设立的职位，还有人相信某个人具有非凡的禀赋或使命。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "按章程，主任有权调拨库里的灯。至于点第一盏灯，哪怕这一届主任恰好也是老铺的传人，街坊仍可能说，祖辈留下的规矩，谁家做的灯就该谁家开箱。"
+        }
+      ]
+    },
+    {
+      "heading": "换个人试试",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "法理型权威跟着职位走，传统型权威依托既有习俗，魅力型权威则特别依赖追随者对特定人物的信念。这几种依据在真实场合可以交织在一起。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "雨里跟着姑娘跑，或许只是她举着唯一一把大伞。要说街坊把她当作能救活整场灯会的人，还得听听人们私下怎么解释那份信任。"
+        },
+        {
+          "type": "example",
+          "text": "次年主任换届，仓库钥匙当天就交了出去。老铺的开箱礼照旧。至于去年那位姑娘，大家还在打听，她今年肯不肯回来领队。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Power and Authority",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s17-01-power-and-authority.html",
+      "locator": "Traditional, Rational-Legal and Charismatic Authority",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000102",
+      "relation": "contrast",
+      "reason": "权力可以集中到几个人手里，成员为何承认其发号施令的资格是另一个问题。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

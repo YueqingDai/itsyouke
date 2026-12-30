@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000075",
+  "revision": 1,
+  "title": "表观时间法",
+  "originalTitle": "Apparent Time Analysis",
+  "aliases": [
+    "拟实时研究"
+  ],
+  "disciplines": [
+    "社会语言学"
+  ],
+  "kind": "研究方法与概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "年龄组是历史线索，推断依赖语言习惯的相对稳定。虚构称呼没有代表性。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "社区做口述史，退休老师把超市叫作“自选商场”，年轻店员听完直笑。小美想知道这叫法是不是快没人用了。可录音机是今年才买的，为什么今天录下的几代人，说不定也能留住几十年前的声音？"
+  },
+  "sections": [
+    {
+      "heading": "让不同年龄的人站在同一年",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "直接比较同一社区两个年代的语言材料，叫实时分析。缺少早年记录时，研究者还可以比较今天不同年龄组的用法，借此推测变化方向。这条迂回的路叫表观时间法。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "采访时，小美又遇到几位比老师年纪还大的邻居。他们有人说超市，也有人一路把店叫作商店。于是她记下每人在哪儿长大、平时怎么买菜，还保留同一个人在不同时候换说法的录音。"
+        }
+      ]
+    },
+    {
+      "heading": "藏在推测里的前提",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种推断倚重一个条件。若某些说话习惯在青春期后相对稳定，年长者今天的说法才可能保存他们早年形成的模式。单个新词很容易学会，不能指望每个称呼都像封存完好的录音。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "还有一种可能，每一代人到了一定年纪都会换说法。只看今年这一次，年龄差异容易被误认作历史方向。"
+        },
+        {
+          "type": "example",
+          "text": "后来有人找来一盒老磁带，里面是退休老师年轻时录的菜价。小美最高兴的是终于能做第二种比较，看同一个人前后到底换没换过口。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 10.3 Language changes",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-3-language-changes/",
+      "locator": "10.3 Language changes 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000076",
+      "relation": "contrast",
+      "reason": "跨年龄差异可能记录代际变化，情境风格则让同一个人随场合改变说法。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

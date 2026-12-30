@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000185",
+  "revision": 1,
+  "title": "混淆变量",
+  "originalTitle": "Confounding Variable",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "测量方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "混淆因素提供替代解释，不表示它一定造成了差异。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "水果店把草莓从门口搬到收银台，销量一下多了三盒。小帅认定顾客结账时更容易顺手拿一盒，小美却问搬到收银台以后是不是每天都开着空调。为什么一台离草莓好几米远的空调，能让这场试卖很难下结论？"
+  },
+  "sections": [
+    {
+      "heading": "还有什么跟着位置一起变",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "实验里，除了打算比较的因素，另一个可能影响结果的变量若也跟着不同条件系统地变化，就可能成为混淆变量。观察到差异时，它给出了另一条说得通的解释。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "原来门口朝西，下午果盒一直晒着太阳。换到收银台后，整天都有冷风。顾客买得多，可能因为看见草莓的时机变了，也可能因为傍晚的果子看着更新鲜。"
+        }
+      ]
+    },
+    {
+      "heading": "有变化还得看跟谁一起变",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "无关因素在各组都有高有低，可能让结果更难看清。若偏偏总是一组高、另一组低，并且有机会改变结果，就很难把它跟真正要考察的因素分开。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "两处若都摆上同款冷藏柜，温度这条解释会弱一些。门口客流、进货批次和促销安排仍可能不同。多卖三盒本身也可能只是偶然。"
+        },
+        {
+          "type": "example",
+          "text": "第二次试卖前，小帅拿来两支温度计。到了傍晚，第一位停在门口的顾客问，今天怎么连草莓也搬进柜子里了？"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Experiment Basics",
+      "url": "https://opentextbc.ca/researchmethods/chapter/experiment-basics/",
+      "locator": "Confounding Variables",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000181",
+      "relation": "contrast",
+      "reason": "测量口径即使统一，比较条件之间仍可能多出另一种解释。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

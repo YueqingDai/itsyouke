@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "b000129",
+  "revision": 1,
+  "title": "婚后居住模式",
+  "originalTitle": "Postmarital Residence Patterns",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "亲属制度",
+  "evidence": {
+    "status": "contextual",
+    "note": "同住与近居均可出现，个别地址不足以认定社会规范。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "婚后小美跟丈夫搬进新家，锅碗瓢盆全是新买的。外婆坚持说小两口还住在娘家，丈夫却说房门钥匙都没给长辈。为什么连厨房都分开了，两种说法还能各有道理？"
+  },
+  "sections": [
+    {
+      "heading": "一扇门和一段路",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "人类学描述婚后居住模式时，会看新婚伴侣跟哪一边的亲属同住或住得近。从妻居可以包括住在妻方母亲的家人附近，从夫居也可以包括靠近夫方父亲的家人。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美的新房在母亲家隔壁，两栋楼共用一个小院。她自己买菜做饭，晚上把晾衣杆递过院墙，外婆就能顺手把第二天要带的床单搭上来。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000129-ink.png",
+          "alt": "左边两代人同住一屋，右边分住在相邻的两处。",
+          "caption": "同住和近居都可能符合跟随一方家庭居住的习惯。图中只画距离，无法据此判断跟的是哪一方。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "单过还有几种意思",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "另立住处、与双方亲属分开建立家庭，常被称作新居制。比较居住模式时，关注的是婚后建立家庭与亲属聚居的惯常关系，单独开伙只回答了其中一部分。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "同一座小院可能是碰巧有空房，也可能是几代人都会给成家的女儿留住处。只凭小美这一家住得近，还不能断定整条街有什么制度。"
+        },
+        {
+          "type": "example",
+          "text": "外婆把院门后的刻痕指给丈夫看。小美的姨妈婚后也住过隔壁，搬走那天才把晾衣杆交了出来。丈夫总算听明白外婆说的“家”有多大。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Family and Marriage",
+      "url": "https://pressbooks.pub/perspectives/chapter/family-and-marriage/",
+      "locator": "Glossary · Matrilocal, Patrilocal and Neolocal residence",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000128",
+      "relation": "contrast",
+      "reason": "称呼标记亲属类别，居住模式描述婚后日常生活靠近哪一方。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

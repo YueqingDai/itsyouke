@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000181",
+  "revision": 1,
+  "title": "操作性定义",
+  "originalTitle": "Operational Definition",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "测量方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "测量程序决定指标覆盖的范围，不保证它适合所有目的。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅跟同事争论楼下哪家店出餐快。两个人各去蹲了一中午，结果一个说米粉店赢，一个说盖饭店赢。翻出手机里的秒表截图，双方连结束时间都一样。为什么偏偏从什么时候开始按表，能把冠军换掉？"
+  },
+  "sections": [
+    {
+      "heading": "“快”要从哪一秒算",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "操作性定义说明研究里一个概念究竟用什么程序测量或记录。概念上都想知道顾客等了多久，落实成可重复的观察时，得说明起点、终点和记录办法。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅在排到队尾时按表，拿到餐时停。同事等到付完钱才开始计时。米粉店只有一个收银台，前面十几个人慢慢选浇头，等付完钱，厨房已经煮好了半碗粉。"
+        }
+      ]
+    },
+    {
+      "heading": "同一个词可以有几种测法",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一个抽象概念可以有不止一种操作性定义。不同程序抓住其中不同的部分，写清操作才能让别人知道数字从哪里来，也方便比较两项研究是否真的在谈同一件事。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "想知道午休够不够用，排队的时间很难省略。想了解付款后多久能叫到号，第二种记录又更直接。两块表走得再准，也不会替人选定问题。"
+        },
+        {
+          "type": "example",
+          "text": "后来两人干脆在同一单上按了三次计时。米粉店老板最先借走那张表，他只看了排队到付款的那一段。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Understanding Psychological Measurement",
+      "url": "https://opentextbc.ca/researchmethods/chapter/understanding-psychological-measurement/",
+      "locator": "Conceptual and Operational Definitions",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000147",
+      "relation": "contrast",
+      "reason": "内容分析要先定编码口径，其他研究也要把抽象概念落到具体测法上。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

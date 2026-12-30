@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000163",
+  "revision": 1,
+  "title": "需求价格弹性与总收益",
+  "originalTitle": "Price Elasticity of Demand and Total Revenue",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场机制",
+  "evidence": {
+    "status": "contextual",
+    "note": "数字为自拟演算，前后两周的销量本身不能识别价格弹性。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "洗衣店把单件衬衫的清洗价从十元提到十二元，一周少收了十件。店员数着空衣架叹气，老板对完收银记录却说这项生意进账更多了。为什么客人送来的衣服少了，抽屉里还能多出八十元？"
+  },
+  "sections": [
+    {
+      "heading": "贵一点跟少卖一点在拔河",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "需求价格弹性比较需求量变化的相对幅度和价格变化的相对幅度。只看销量涨跌，判断不了总收益会往哪边走。卖出这些衬衫清洗服务的总收入，等于单价乘上件数。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设原来一周收一百件，每件十元，收入一千元。提价后收九十件，每件十二元，收入一千零八十元。少洗十件损失的收入，被留下那九十件多付的钱盖过去了。"
+        }
+      ]
+    },
+    {
+      "heading": "再少几件就不同了",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "其他条件不变，需求缺乏价格弹性时，提价会提高总收益。需求富有价格弹性时，数量退得足够多，提价反而会降低总收益。比较的是相应价格区间里的反应。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "假如提价后只收到八十件，收入就变成九百六十元。这里还没扣房租、人工和耗材。收银记录多出八十元，离利润多出八十元还有一张成本表。"
+        },
+        {
+          "type": "example",
+          "text": "老板把空衣架收起来，翻到上一年同一周的记录。那周碰巧有家公司送来整批制服，拿哪一周作比较又成了问题。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · The Price Elasticity of Demand",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s08-01-the-price-elasticity-of-demand.html",
+      "locator": "Price Elasticity of Demand and Changes in Total Revenue",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000162",
+      "relation": "contrast",
+      "reason": "替代关系看另一件商品的反应，需求价格弹性看这件商品自己少卖多少。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

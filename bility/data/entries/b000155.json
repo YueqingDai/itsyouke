@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000155",
+  "revision": 1,
+  "title": "平装书革命",
+  "originalTitle": "The Paperback Revolution",
+  "disciplines": [
+    "媒介史"
+  ],
+  "kind": "媒介史实",
+  "evidence": {
+    "status": "supported",
+    "note": "讨论特定出版史变化，不把平装形式的发明归给企鹅。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美要把喜欢的小说送给同事，书店里同一部作品有两个版本。她买了硬壳的送人，自己留下能卷起来塞进包里的那本。为什么书里的字可以完全相同，拿去送人时却会犹豫便宜的那本够不够体面？"
+  },
+  "sections": [
+    {
+      "heading": "纸封面曾经带着另一层印象",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在英国企鹅出版社兴起以前，廉价纸封面的读物早已存在。其中许多制作粗糙，供人短时消遣。二十世纪英国平装书出版的一次重要变化，是把低价、简洁设计和有文学价值的作品放到了一起。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "同一位读者，想在路上读一本小说，可能乐意挑轻薄的版本。等到要送礼，又希望对方一眼看出挑书时花了心思。封面先替还没翻开的文字传出了一部分消息。"
+        }
+      ]
+    },
+    {
+      "heading": "便宜的书也能认真选",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "企鹅推出设计简洁的平装书，重视收入哪些作品。这种做法帮助改变了人们对好书应当长什么样的看法，后来还有更多出版商进入平装书市场。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "纸封面出现得更早，企鹅的意义主要在于出版选择和市场观念的变化。书能卖多少，还会受到发行、定价和作者声望等许多因素影响。"
+        },
+        {
+          "type": "example",
+          "text": "同事拆开礼物，第一句话是能不能换成小美包里的那个版本。她每天换两趟地铁，想空出一只手抓扶杆。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · History of Books",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s06-01-history-of-books.html",
+      "locator": "Paperback revolution · Penguin Books",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000153",
+      "relation": "contrast",
+      "reason": "报纸降低单次购买门槛，平装书还撬动了装帧与作品价值之间的联想。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

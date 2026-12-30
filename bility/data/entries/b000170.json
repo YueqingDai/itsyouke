@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000170",
+  "revision": 1,
+  "title": "自然垄断",
+  "originalTitle": "Natural Monopoly",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "生产与成本概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "采用规模经济模型，供水场景仅说明条件，不判断实际地区。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小区开会谈供水，有人提议再请一家公司来竞争。邻居问得很具体，楼下那条刚铺好的路，难道要挖开再埋一套管子？为什么多来一家卖水的，有时反而会把每户分摊的工程费用抬高？"
+  },
+  "sections": [
+    {
+      "heading": "先把铺管子的钱算进去",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一种常见的自然垄断模型里，在市场所需的全部产量范围内，生产规模越大，长期平均成本越低。由一家供应全部需求，可能比几家各自建设、分别供应更节省资源。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设整条街只住几十户，管网先得铺到街尾才接得到最后一家。两家公司如果都要覆盖全街，各铺一遍主管道，每一套却只分到一部分住户，工程费就更难摊开。"
+        }
+      ]
+    },
+    {
+      "heading": "自然二字说的是成本条件",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种模型关心的是把同样的产量交给一家或几家，哪种安排的生产成本更低。需求范围很重要，市场扩大、技术变化以后，平均成本未必会一直往下走。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若几家可以共用一套管网，重复铺管的前提就不同了。由一家建设成本较低，也不能直接保证它报给住户的价钱最低，收费还牵涉其他安排。"
+        },
+        {
+          "type": "example",
+          "text": "会议记录最后拆成了两行。一行问谁来维护地下那套管子，另一行问每个月水费单上的数字由谁来定。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · The Nature of Monopoly",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s13-01-the-nature-of-monopoly.html",
+      "locator": "Economies of Scale and Natural Monopoly",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000169",
+      "relation": "contrast",
+      "reason": "有的进入障碍来自独占场地，自然垄断的关键在整个需求范围内的成本结构。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

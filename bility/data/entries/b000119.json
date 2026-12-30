@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000119",
+  "revision": 1,
+  "title": "结果相互依赖",
+  "originalTitle": "Outcome Interdependence",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "共用结果改变利害关系，未必自然产生合作。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "三名送花员各跑一片街区，平常早上见一面，晚上才碰头。这个月一到四点，跑完的人就开始往别人负责的街区绕。为什么地址没变，花也没变，大家突然关心起另外两辆车开到哪儿了？"
+  },
+  "sections": [
+    {
+      "heading": "谁的成绩算在谁头上",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "团队设计里有一种联系叫结果相互依赖。一个成员最后拿到的奖励，在多大程度上受其他成员的表现影响，跟做事的过程需要多少人配合，可以分别考察。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "上个月按各自准时送到的单数发奖。这次店里跟婚庆公司签了整场布置的单，三个会场都在五点前摆好，三个人才一起拿到额外的那笔钱。"
+        }
+      ]
+    },
+    {
+      "heading": "最后一束花跟所有人有关",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "任务相互依赖来自完成工作所需的配合，结果相互依赖则可以由奖励安排建立。原先各自就能完成的任务，只要共用一份成绩，成员就多了一层利害联系。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "共同拿奖也可能让人互相埋怨。有人为了帮忙绕远路，有人一连打了六个催促电话，奖励规则没有规定他们究竟会用什么方式应对。"
+        },
+        {
+          "type": "example",
+          "text": "周六小帅把车停在桥边，接走同事车上最后两束。送货单上仍是同事的名字。月底核对工资，两个人的明细里却都多了同一行。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Understanding Team Design Characteristics",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s13-03-understanding-team-design-char.html",
+      "locator": "Team Tasks · outcome interdependence",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000118",
+      "relation": "contrast",
+      "reason": "工作时可以各忙各的，最后拿到什么却可能取决于全组。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

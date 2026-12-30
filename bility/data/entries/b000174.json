@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000174",
+  "revision": 1,
+  "title": "价格歧视",
+  "originalTitle": "Price Discrimination",
+  "aliases": [
+    "差别定价"
+  ],
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场结构与行为",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论经济学模型及其条件，不对具体票务安排作法律判断。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "同一场话剧，同一排挨着的两个座位，小帅拿全价票，表弟凭学生证少付了四十元。进场时检票员没急着看座号，先对了半天照片。为什么剧院肯把票卖便宜，却特别在意最后坐进去的是谁？"
+  },
+  "sections": [
+    {
+      "heading": "少收的钱对应什么差别",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "经济学里的价格歧视，讨论卖家把相同或相近的商品以不同价格卖给不同顾客，而价差不能单靠供货成本的不同来解释。要实行这种定价，卖家得有一定的定价能力。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "表弟看见全价时想等下次，学生票一放出来，当晚就下了单。小帅周末难得有空，原价也愿意去。座椅一样宽，舞台望过去也没差多少。"
+        }
+      ]
+    },
+    {
+      "heading": "便宜票得留在那一组",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "分组定价还需要能区分顾客，并且限制低价买到的人转手卖给原本愿付高价的人。否则只要找个符合条件的人代买，原来分开的两种价格就很难维持。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若一个座位被柱子挡住，另一个正对舞台，价差还可能反映体验不同。学生票也可能出于普及戏剧的考虑，单看票根辨不出剧院的全部动机。"
+        },
+        {
+          "type": "example",
+          "text": "散场时表弟问能不能用剩余名额给朋友带一张。小帅指了指入口处的牌子，优惠票进场时得再看一次本人证件。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Extensions of Imperfect Competition: Advertising and Price Discrimination",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s14-03-extensions-of-imperfect-compet.html",
+      "locator": "Conditions for Price Discrimination",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000163",
+      "relation": "contrast",
+      "reason": "需求对价格的反应不同，可能给同一卖家分组定价的空间。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000193",
+  "revision": 1,
+  "title": "开放题与封闭题",
+  "originalTitle": "Open-Ended and Closed-Ended Items",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "问卷与调查方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "两种题型各有信息得失，开放回答仍需要系统整理。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "健身房给退卡的人打电话，问卷列了价格、距离、器械和教练。小美四项都很喜欢，只好勾了其他。店长翻开留言才发现，一排“其他”里反复出现同一个字。为什么做了四个选项，还是输给一个空白框？"
+  },
+  "sections": [
+    {
+      "heading": "先给答案，还是先听说法",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "封闭题让人从预设选项里选择，方便作答和比较。开放题让受访者用自己的话回答，在研究者还不知道有哪些可能答案时，尤其容易带出原先没想到的内容。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美去健身房总要带一只大包。更衣柜又窄又浅，冬天塞进一件羽绒服就关不上门。留言里有人嫌柜子太小，有人嫌柜门不好锁，还有人嫌晚班结束根本找不到空柜。"
+        }
+      ]
+    },
+    {
+      "heading": "同一个字后面还有差别",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "开放回答需要额外的时间阅读、分类，有些人也会因为费劲直接跳过。封闭选项简便，却会给回答者一份提示清单，没被列出的理由可能更难进入结果。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "看见许多人写了“柜”，还不能断定买一排新柜就能解决。哪些人愿意留言，租柜、尺寸和空位各占多少，都需要继续分辨。"
+        },
+        {
+          "type": "example",
+          "text": "下一轮电话接通，店长把那句“器械够用吗”往后放了放。第一位顾客聊了两分钟，他才听懂，对方说的是门口存头盔的柜子。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Constructing Survey Questionnaires",
+      "url": "https://opentextbc.ca/researchmethods/chapter/constructing-survey-questionnaires/",
+      "locator": "Open-Ended and Closed-Ended Items",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000192",
+      "relation": "contrast",
+      "reason": "把一题拆成两题之后，还要决定答案能不能由受访者自己写。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

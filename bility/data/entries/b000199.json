@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000199",
+  "revision": 1,
+  "title": "成熟效应",
+  "originalTitle": "Maturation as a Threat to Internal Validity",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "研究设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "成熟是前后差异的一种解释，不能仅凭同步进步断定课程无效。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "幼儿园开了穿衣训练营。开学时只有几个孩子会拉拉链，学期末几乎人人都会。小美正想把照片配上“课程效果”，忽然发现隔壁没开课的班也已经很少有人举着外套找老师。为什么两次照片都是真的，标题却很难写？"
+  },
+  "sections": [
+    {
+      "heading": "孩子在两次拍照之间长大了",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "比较一项活动开始前后的表现时，参与者可能因为成长、日常学习等自身发展过程而改变。即使没有那项活动也会出现的变化，可能让人高估或误判活动的作用，这类解释叫成熟效应。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "从九月到一月，孩子们在家还要扣睡衣、拉书包、给布偶穿衣服。有的孩子开学时要用两只手捏住拉链头，后来已经能一只手扶好另一边。"
+        }
+      ]
+    },
+    {
+      "heading": "进步是真的，原因还要另外找",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "单组前后测能记录同一批人发生了什么，却看不到这批人在同一段时间里没参加课程会怎样。处境相近、同期观察的另一组，可以为自然变化的幅度提供参考。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "隔壁班年龄偏大，或者家长恰好都换了更好拉的外套，也会影响比较。两班最后都会拉，不代表学会的时间一样早，课程也可能让孩子少等了几周。"
+        },
+        {
+          "type": "example",
+          "text": "小美后来把相册按日期重排。最让老师开心的一张落在十一月，一个刚学会的孩子正低着头，替旁边的小伙伴把拉链底端对齐。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Quasi-Experimental Research",
+      "url": "https://opentextbc.ca/researchmethods/chapter/quasi-experimental-research/",
+      "locator": "One-Group Pretest-Posttest Designs · maturation",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000198",
+      "relation": "contrast",
+      "reason": "时间序列可以揭示早已有的变化，成熟效应特指参与者自身随时间发展。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000180",
+  "revision": 1,
+  "title": "税负归宿",
+  "originalTitle": "Tax Incidence",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "经济学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "虚构交易演示局部均衡概念，不对应任何现实税率。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "桌游里每卖出一张船票，船主要交两枚硬币给银行。小美当船主，交完钱说两个人各出了一枚。乘客摊开双手，明明连银行都没去过。为什么规则写着船主付钱，乘客的口袋也会跟着变轻？"
+  },
+  "sections": [
+    {
+      "heading": "谁去交钱跟谁少了钱",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "税负归宿分析关心一项税最终由谁实际承担。负责把钱交出去的一方可以通过交易价格的变化，把一部分负担传到另一方。判断时要跟没有这项税的情况比较。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设原先船票十枚硬币，增加这项税以后，成交价变成十一枚。乘客比原先多花一枚，船主收到十一枚，交出两枚后只剩九枚，也比原先少留一枚。"
+        }
+      ]
+    },
+    {
+      "heading": "为什么不干脆卖十二枚",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在竞争市场的简化模型里，负担怎样分跟供给和需求对价格变化的相对敏感程度有关。较难因为价格变动而调整交易数量的那一方，往往会承担较多。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果一涨价乘客就改走便桥，船主很难让大家接受十二枚。反过来，若船随时能开去另一条河，船主也有别的选择。各担一枚只是一组假设。"
+        },
+        {
+          "type": "example",
+          "text": "这一轮结束，小美把银行的收据放到一边。两人拿出上一轮的票根和船主的钱袋，终于在两处各找到了少掉的那一枚。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Financing Government",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s18-02-financing-government.html",
+      "locator": "Tax Incidence Analysis",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000163",
+      "relation": "contrast",
+      "reason": "销量对价格的反应除了影响进账，也关系到一笔税最终落在谁身上。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

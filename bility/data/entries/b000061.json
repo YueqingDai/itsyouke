@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "b000061",
+  "revision": 1,
+  "title": "指针取消",
+  "originalTitle": "Pointer Cancellation",
+  "disciplines": [
+    "人机交互",
+    "无障碍设计"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "按下与松开由具体控件解释。示例不保证所有应用都能滑出取消。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "手机快从手里滑下去，小美一把攥住，大拇指正好摁在“发送”上。她没敢松手，慢慢把指头挪到旁边的空白处才抬起来。消息还在输入框里。为什么有的按钮碰到就算数，有的却还能这样反悔？"
+  },
+  "sections": [
+    {
+      "heading": "按下和抬起隔着一小段时间",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "触摸屏能区分手指刚接触屏幕和离开屏幕这两个时刻。网页上的单指操作可以把执行留到抬起时，让使用者在按错以后仍有机会退出。无障碍设计把这类避免或纠正误触的安排放在指针取消这一项里。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "按下那一瞬间，发送键已经变暗了。小美看见颜色有变化，以为消息已经发走。其实这个按钮只是在告诉她手指落在了哪里。等手指滑出边界，颜色恢复了，抬起也没发出消息。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000061-ink.png",
+          "alt": "左图手指在发送键内抬起，右图指尖沿虚线移到键外再抬起。",
+          "caption": "在这个示例中，两次都按中了发送键，抬手的位置决定了是否发出消息。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "也有按下就得响的键",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在抬起时才完成、完成前能中断，或者完成后有撤销机会，都是可以考虑的路径。有的控件按下时先产生变化，松开恰好把变化反转。关键在于一次落错位置会留下什么后果。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "模拟琴键时，落指的时刻本身就决定了节奏。若每个音都等抬手才响，按得越久，出声越晚。这样的任务有理由把动作放在按下时。"
+        },
+        {
+          "type": "example",
+          "text": "小美再打开另一款聊天工具，只拿一条空白草稿试了试。手指往外滑，按钮一路跟着亮。上一次救了急的那段空白，并非每款软件都留着。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 2.5.2: Pointer Cancellation",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pointer-cancellation.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000058",
+      "relation": "contrast",
+      "reason": "拖动替代让移动更容易，指针取消让误触有机会在完成前停下来。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

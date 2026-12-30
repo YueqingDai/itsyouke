@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000165",
+  "revision": 1,
+  "title": "有约束力的价格上限",
+  "originalTitle": "Binding Price Ceiling",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场机制",
+  "evidence": {
+    "status": "contextual",
+    "note": "按竞争市场模型解释可能的短缺，自拟数字只示范数量缺口。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "学校给来参加毕业典礼的家长留了十间客房，规定每间不能超过一百元。小美提前一周守在网页前，按钮一亮就点，还是没订到。为什么把房费压到人人都能接受，接下来的竞争却精确到了秒？"
+  },
+  "sections": [
+    {
+      "heading": "便宜到哪一步才起作用",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "价格上限规定了最高能收多少。按通常的竞争市场模型，如果上限低于原本能让供需相等的价格，它就会实际约束交易。按这个价格想买的数量可能多过愿意提供的数量。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设一百元一间时，有十二组家长愿意各订一间，学校只有十间可订。即使网页不卡、操作全对，也会有两组落空。把页面刷新得更快，改变的只是排在前面的人。"
+        }
+      ]
+    },
+    {
+      "heading": "房间还得有个分法",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "出现短缺以后，有限的数量需要通过价格以外的办法分派。谁先排到、谁符合资格、抽签抽中谁，都可能决定最后谁能按这个价钱住进去。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若附近酒店平时只收八十元，一百元的上限可能根本碰不到。单看一开售就订完，也不能断定是限价造成的，毕业典礼本身就会让需求集中。"
+        },
+        {
+          "type": "example",
+          "text": "小美最后订了远一站的旅馆。等学校发来候补通知，她已经把早上从旅馆到礼堂那段路走了一遍。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Government Intervention in Market Prices: Price Floors and Price Ceilings",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s07-02-government-intervention-in-mar.html",
+      "locator": "Price Ceilings · shortages and allocation",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000164",
+      "relation": "contrast",
+      "reason": "供给短期难调整时，限制价格也可能把争夺转到排队和资格上。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

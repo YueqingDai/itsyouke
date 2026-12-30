@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000178",
+  "revision": 1,
+  "title": "开放使用的共有资源",
+  "originalTitle": "Open-Access Resources",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "经济学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论缺少排他安排的情形，不把所有共有制度视为开放取用。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "周六上山摘野果，小美特意留下几串还没熟透的，打算下周再来。走到山脚碰见一队人提着篮子往上走，她突然有点想折回去。为什么果子还没变甜，早点摘下来的念头却一下子变强了？"
+  },
+  "sections": [
+    {
+      "heading": "留下的果子归谁",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "资源经济学关心一种处境，某项资源缺少明确的排他使用安排，许多人能取用，而一个人取走的部分会减少别人可得的数量。这样的开放使用可能带来过度取用的压力。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "要是自家院里那棵树，小美很乐意等到果子发紫再摘。山坡上这一片没有约定谁采哪一棵。她多等几天，果子熟得更好，最后吃到的却完全可能是别人。"
+        }
+      ]
+    },
+    {
+      "heading": "等得起的人还要等得到",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "当克制取用的好处分散给许多人，当下少拿的代价却由个人承担，个人选择就可能跟维持资源长期利用的目标发生冲突。这种激励在缺少有效约束时格外值得留意。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "共同使用不代表毫无规则。若村里约好分片轮采，彼此还能确认执行情况，留下的果子就有了不同的去处。看到公用的果林，不能直接预言它会被摘空。"
+        },
+        {
+          "type": "example",
+          "text": "第二周小美再去，山口已经挂起了当季采摘安排。那天轮到的正是上周遇见的那队人，她这才知道自己漏看了什么。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Natural Resources and Conservation",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s16-03-natural-resources-and-conserva.html",
+      "locator": "Common property resources and property rights",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000177",
+      "relation": "contrast",
+      "reason": "路灯多照一个人不太影响旁人，一篮野果被摘走后留给后来者的就少了。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

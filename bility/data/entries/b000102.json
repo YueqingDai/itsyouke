@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000102",
+  "revision": 1,
+  "title": "寡头统治铁律",
+  "originalTitle": "Iron Law of Oligarchy",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "米歇尔斯的理论命题存在争议，不能视为普遍定律。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "读书会每年改选，今年连主持人都换了三轮。书店老板接到场地预约，照旧先给那两个创办人打电话。为什么选票年年投，换一家书店这种小事还是得等老成员点头？"
+  },
+  "sections": [
+    {
+      "heading": "谁记得押金押在哪里",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "米歇尔斯提出过一个很强的命题，叫寡头统治铁律。即便一个组织起初强调人人参与，随着事务增多，实际权力也容易集中到少数长期处理事务的人手里。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "最早大家围着一张桌子选书。后来要排十几场活动，有人专管借场地，有人收报名费。只有这两人知道哪家可以赊账，哪些作者愿意周末来，哪笔押金还没退。"
+        }
+      ]
+    },
+    {
+      "heading": "每次省事都可能留下痕迹",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "分工让熟手积累经验、信息以及跟外界打交道的渠道。普通成员再想接手，先得花时间弄清来龙去脉。原来为方便办事交出去的工作，也带走了提出可行方案的机会。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "“铁律”是这个主张的名字，现实中有反例。老成员人缘好、大家愿意听意见，跟绕开两个人就完全办不成事，仍有一段距离。"
+        },
+        {
+          "type": "example",
+          "text": "新主持人把过去几年的往来邮件整理成共享清单。下一回书店涨价，另一个成员自己联系了图书馆。会上第一次摆出了两份都能签的报价。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Formal Organizations",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s09-03-formal-organizations.html",
+      "locator": "Michels · iron law of oligarchy",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000101",
+      "relation": "contrast",
+      "reason": "目标置换追踪规程如何变成目的，这个命题追踪决定权怎样集中。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

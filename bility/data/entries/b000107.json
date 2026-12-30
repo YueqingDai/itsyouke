@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000107",
+  "revision": 1,
+  "title": "程序公平与互动公平",
+  "originalTitle": "Procedural and Interactional Justice",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "采用教材的三分框架，有些研究还会单列信息公平。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "培训名额只有一个，小帅落选了。名单贴出来那天他没意见，午饭后经理在群里补发了一段说明，他反倒去申请复核。为什么结果没动，补的一句解释却让人越看越窝火？"
+  },
+  "sections": [
+    {
+      "heading": "名额是怎样定下来的",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "组织公平研究里，分配公平关注结果，程序公平关注得到结果的过程。标准是否前后一致、当事人有没有机会提供信息或纠正错误，都会影响人们对程序的评价。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "这次按过去半年独立带班的天数排。小帅差两天，查过排班表，连调班补记都算进去了。要是截止日期在看过名单以后才临时改动，他对规则的看法就可能变样。"
+        }
+      ]
+    },
+    {
+      "heading": "话又是怎样传到耳朵里的",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "互动公平关注人在执行决定的过程中受到怎样的对待。被认真听取、得到有尊严的回应，跟在众人面前被取笑，即便配上完全相同的分配结果，也可能留下不同感受。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一句难听的话未必说明有人篡改分数。反过来，经理逐个打电话安慰人，也不能让一套偷偷改过的标准自动恢复公平。"
+        },
+        {
+          "type": "example",
+          "text": "经理写的是“连班都排不满的几位，先学会吃苦”。复核时小帅带来另一张表。上个月那几次空班，是经理亲自借调他去新店教人了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Process-Based Theories",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s09-03-process-based-theories.html",
+      "locator": "Procedural and Interactional Justice",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000021",
+      "relation": "contrast",
+      "reason": "分到多少左右接受意愿，决定怎样做出和怎样传达也会影响公平感。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

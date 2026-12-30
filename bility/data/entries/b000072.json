@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000072",
+  "revision": 1,
+  "title": "言语行为",
+  "originalTitle": "Illocutionary Force",
+  "aliases": [
+    "言外之力"
+  ],
+  "disciplines": [
+    "语言学",
+    "语用学"
+  ],
+  "kind": "理论框架",
+  "evidence": {
+    "status": "contextual",
+    "note": "同一表达可有不同交际功能。情境中的承诺解释属于编辑示例。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "桌上的蛋糕还没切，哥哥说“最后一块留给小美”。妹妹打开手机，把这句话又读了一遍，原来她在念昨天的聊天记录。为什么一模一样的几个字，从哥哥嘴里说出来像个保证，换妹妹念就成了提醒？"
+  },
+  "sections": [
+    {
+      "heading": "说话也能办事",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一句话描述的内容，和讲出这句话在交谈中完成的动作，可以分开。语言学中说的言外之力，关注说话人在发问、作出断言、提出要求，还是承担某项承诺。同样一块蛋糕，能在好几种动作里出现。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "哥哥正握着餐刀，刚答应负责分蛋糕。大家说完人数，他朝还没到的小美的位置点点头。此后若盘子空了，很可能有人来找哥哥兑现刚才的话。"
+        }
+      ]
+    },
+    {
+      "heading": "念出台词的人",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "判断一种言语行为，除了看词句，还得把它放回当时的交流里。转述一项承诺的人，可以只是在报告那项承诺存在。说话之后有没有产生预期的效果，又是另外一层。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "妹妹负责翻聊天记录，她完全可以在提醒哥哥的同时拒绝分蛋糕。即使没人听见提醒、最后一块还是被吃掉了，提醒这件事也已经做过了。"
+        },
+        {
+          "type": "example",
+          "text": "小美赶到，发现桌上留了一块，上面插着写有名字的小旗。她问谁特意留的。哥哥指着蛋糕，妹妹举起手机，两人邀功的理由还真不一样。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 8.9 Illocutionary meaning",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/8-9-illocutionary-meaning/",
+      "locator": "8.9 Illocutionary meaning 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000006",
+      "relation": "contrast",
+      "reason": "含意分析听者推断出什么，言语行为关心说话人正在做什么。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

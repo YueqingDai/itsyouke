@@ -10,7 +10,7 @@
   const statusLabel = { supported: "特定条件下有实证支持", historical: "历史观点", disputed: "存在争议",
     refuted: "已被反驳", contextual: "依语境理解", untested: "尚待检验" };
   const access = { abstract: "摘要", full: "全文", metadata: "书目信息", excerpt: "节选" };
-  const titles = { feed: "漫游", deck: "卡片", gallery: "图集", recent: "最近读过", saved: "我的收藏", search: "搜索", related: "换个视角" };
+  const titles = { feed: "漫游", deck: "卡片", gallery: "图集", recent: "最近读过", saved: "收藏夹", search: "搜索", related: "换个视角" };
   const pager = $("#pager");
   const viewer = $("#viewer"), canvas = $("#canvas"), photo = $("#photo");
   const galleryIds = () => feed.ids.filter(id => cards.get(id).preview);

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000151",
+  "revision": 1,
+  "title": "畅销书导向",
+  "originalTitle": "Blockbuster Syndrome in Publishing",
+  "aliases": [
+    "重磅书策略"
+  ],
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "用来分析特定出版策略，不代表所有出版社的做法。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "追了五年的推理小说，前四本都加印过，第五本却迟迟没消息。小美在签售会上听作者说，出版社每一本都赚到了钱。为什么一个从没亏过的系列，还是没能等到下一份合同？"
+  },
+  "sections": [
+    {
+      "heading": "能回本之外还有一道比较",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "出版研究里有个说法叫畅销书导向，描述出版社集中力量寻找有望大卖的作品。编辑时间、预付款和宣传预算向少数候选书倾斜时，持续有小幅盈利的作者也可能很难得到续约。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "这个系列有一批固定读者，每次新书上架，头一个月就能卖掉大半。编辑知道下一本大概也能卖得动。同一档期还有一部准备拍成剧的长篇，宣发团队只能完整跟进一本。"
+        }
+      ]
+    },
+    {
+      "heading": "赌的是还没出现的读者",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "出版商作决定时只能估计未来的需求。把有限资源集中到少数可能热卖的作品上，意味着其他作品能得到的支持减少。入选的那一本最后能不能卖得动，仍有不确定性。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "停更也可能因为作者想歇一年，或双方没谈拢修改意见。销量稳定和没有续约同时出现，还不足以断言出版社采用了这种策略。"
+        },
+        {
+          "type": "example",
+          "text": "签售快结束时，有人问第五本的凶手想好了没有。作者点点头，翻开随身的本子，里面夹着一排已经写好的新章节名。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Current Publishing Trends",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s06-04-current-publishing-trends.html",
+      "locator": "Blockbuster Syndrome",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000121",
+      "relation": "contrast",
+      "reason": "满意化找到合用方案便停手，畅销书导向把资源押在少数有望大卖的作品上。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000101",
+  "revision": 1,
+  "title": "目标置换",
+  "originalTitle": "Goal Displacement",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "组织分析中的可能机制，结单快本身不足以证明置换。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小区的路灯坏了。物业半小时内来了三次电话，头两次问能不能先点办结，第三次教小帅明天怎么重新报修。灯还黑着，为什么把同一件事拆成两个工单，大家就能准时下班？"
+  },
+  "sections": [
+    {
+      "heading": "一开始只是怕漏掉报修",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "组织把抽象的目的拆成能执行的规程。久而久之，完成规程本身可能占了上风，甚至妨碍当初想做的事。社会学里把这种手段变成目的的变化叫作目标置换。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "最早值班簿上没日期，换班就容易漏单。后来每张单都要记时间，月底看超时多少。灯罩要隔天才能送到，旧单留到明早，今晚这一班就多一个红点。"
+        }
+      ]
+    },
+    {
+      "heading": "一盏灯可以留下两个好成绩",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "规则容易检查，原本的目的往往难得多。组织成员只要照章办事就能交差时，对规则的坚持可以一直延续到它跟服务对象的需要发生冲突的那一刻。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果夜里已经架起临时照明，第二天再换灯罩，分成应急和维修两单有实际意义。判断关键在于拆单以后，走夜路的处境发生了什么变化。"
+        },
+        {
+          "type": "example",
+          "text": "第二天送货员按地址找过来，打电话问坏的是哪一盏。小帅翻开昨天的记录，照片、灯杆编号和定位，全留在那张已经办结的单子里。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Formal Organizations",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s09-03-formal-organizations.html",
+      "locator": "The Disadvantages of Bureaucracy · goal displacement",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000100",
+      "relation": "contrast",
+      "reason": "推进任务之前，还得辨清手头的任务是否仍服务于原来的目的。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

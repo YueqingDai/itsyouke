@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000125",
+  "revision": 1,
+  "title": "深描",
+  "originalTitle": "Thick Description",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "田野研究方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "解释需有情境材料支持，细节多寡本身不能保证可信。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美拍了段十秒钟的视频。外婆把红包塞过去，姨妈推回来。又塞，又推，最后红包落在孩子的帽兜里。放慢四倍，动作看得清清楚楚。为什么一问姨妈到底想不想收，全家还是吵成两派？"
+  },
+  "sections": [
+    {
+      "heading": "慢放不会自动补上前情",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "人类学家格尔茨讨论的深描，要求把行为放回发生的情境，交代参与者共享的意义，以及观察者凭什么作出某种解释。动作本身可以记得很细，理解它还需要另一类细节。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "视频开始前，大人们刚约好今年不互包红包。外婆答应得很爽快，转身却拿出一个印着学校名字的旧信封。姨妈第一回推开时说的是“刚说好的”。"
+        }
+      ]
+    },
+    {
+      "heading": "多写哪一笔才有用",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "深描关心的背景会改变人们对事件的理解。谁有资格送、这笔钱算哪一类、当事人沿用怎样的说法，都可能帮助分辨外形相似的动作在当地承担的意义。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "信封的颜色、沙发的宽度当然也能记下来。除非它们跟这家人的规矩有关，多写几页未必能帮人分清推辞是客套、拒绝还是另有缘由。"
+        },
+        {
+          "type": "example",
+          "text": "后来小美找到视频的后半截。外婆说钱是学校退回来的书费，一直忘了还。姨妈这次伸手去掏帽兜，先把信封翻了个面。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Doing Fieldwork: Methods in Cultural Anthropology",
+      "url": "https://pressbooks.pub/perspectives/chapter/doing-fieldwork-methods-in-cultural-anthropology/",
+      "locator": "Glossary · Thick description",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000124",
+      "relation": "contrast",
+      "reason": "主位和客位区分解释的角度，深描关心哪些背景让一个动作有了含义。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

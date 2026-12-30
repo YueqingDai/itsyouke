@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000132",
+  "revision": 1,
+  "title": "内婚与外婚",
+  "originalTitle": "Endogamy and Exogamy",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "亲属制度",
+  "evidence": {
+    "status": "contextual",
+    "note": "内外婚指群体期待，实际配对分布还受接触机会影响。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "整理地方故事时，小帅听到两句老话。一句说婚事得在山谷里找，另一句说成家一定要找外人。他以为抄反了一个字。为什么老人听完录音，连连点头说两个规矩从来没打过架？"
+  },
+  "sections": [
+    {
+      "heading": "外面是哪一个外面",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "人类学里的内婚指群体要求成员在指定范围内选择婚姻对象，外婚则要求从特定群体之外选择。两个概念都必须说清用来划分内外的那个群体。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "故事中的山谷有好几个家族。老人口中的外人指别的家族，哪怕从小住在隔壁，也算外人。住到山外的同族人，走三天才能见上一面，仍然算自家人。"
+        }
+      ]
+    },
+    {
+      "heading": "同一门婚事可以符合两条规矩",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一个人可能同时属于几种范围不同的群体。若一种婚配期待以社区为界，另一种以家族为界，同一对伴侣就有可能既符合社区内婚，也符合家族外婚。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "翻到登记册，发现大多数伴侣都在本地长大，还不能说明当地有内婚要求。也许大家平时很少出谷，能认识的人主要就住在附近。"
+        },
+        {
+          "type": "example",
+          "text": "小帅把笔记里单独一个“外”字圈住，补上“家族”两个字。再听录音，老人当时还顺口举了例子，隔壁卖豆腐的那一家。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Family and Marriage",
+      "url": "https://pressbooks.pub/perspectives/chapter/family-and-marriage/",
+      "locator": "Glossary · Endogamy and Exogamy",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000088",
+      "relation": "contrast",
+      "reason": "规范可以限定交往对象，内婚和外婚还要说明以哪个群体为界。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

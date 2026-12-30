@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000126",
+  "revision": 1,
+  "title": "参与观察",
+  "originalTitle": "Participant Observation",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "田野研究方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "参与带来位置特定的材料，需要跟其他记录相互核对。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "社区厨房每周送一顿饭，登记表上按楼号排队。小帅来旁听了三回，笔记都写着从一号楼开始。第四回他系上围裙帮忙装饭，第一只递到手里的袋子却写着九号楼。为什么站进厨房，顺序就变了？"
+  },
+  "sections": [
+    {
+      "heading": "把站的位置换一换",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "参与观察是人类学田野工作常用的方法。研究者参与当地成员正在做的活动，同时观察和记录。在旁边听人讲怎么做，跟自己也要接住下一只袋子，接触到的线索会有差别。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "灶台边没人谈楼号。有人喊“粥先走”，另一位把饭盒盖掀开一道缝。轮到小帅往袋子里放勺子，他才发现九号楼的粥要交给赶早班的家属顺路带走。"
+        }
+      ]
+    },
+    {
+      "heading": "跟着哪一个人做很要紧",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "实际参与让研究者有机会接触习惯动作和不常被解释的安排，也把观察限定在特定的位置。送餐的人、盛饭的人、等在家里的人，经历的可以是同一顿饭的不同部分。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "帮过一次忙还不足以概括这间厨房。那天有临时换班，老手也可能特意把简单的活儿留给新人。原先那张表还得拿回来对照。"
+        },
+        {
+          "type": "example",
+          "text": "下一周小帅跟着送餐车出门。车子果然先停在一号楼，九号楼的粥早在发车前就从侧门走了。两次笔记记录的原来是两种顺序。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Doing Fieldwork: Methods in Cultural Anthropology",
+      "url": "https://pressbooks.pub/perspectives/chapter/doing-fieldwork-methods-in-cultural-anthropology/",
+      "locator": "Participant observation",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000125",
+      "relation": "contrast",
+      "reason": "深描关心如何呈现意义，参与观察关心研究者怎样接触到日常实践。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

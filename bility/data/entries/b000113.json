@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000113",
+  "revision": 1,
+  "title": "表层扮演与深层扮演",
+  "originalTitle": "Surface Acting and Deep Acting",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "工作设计与评价",
+  "evidence": {
+    "status": "contextual",
+    "note": "区分调节方式，不凭外表判断真诚程度。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "游乐园闭园前，有个孩子排到合影区又哭着跑开，来回三次。两位穿玩偶服的演员轮流蹲下来招手。下班一聊，一位说脸都笑僵了，另一位说后来还真舍不得走。为什么同一个动作能有两种演法？"
+  },
+  "sections": [
+    {
+      "heading": "先动的是嘴角还是心情",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "工作有时要求人表现出特定的情绪。情绪劳动研究把调整外在表情、语气的做法叫表层扮演，把试着改变内心感受，让它接近工作要求的做法叫深层扮演。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "第一位惦记末班车，心里一直在倒数。每回小孩靠近，她就把嗓子提亮一点，把手挥慢一点。面罩把整张脸都挡住了，孩子仍能从动作里读到欢迎。"
+        }
+      ]
+    },
+    {
+      "heading": "想象也可以是工作的一部分",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "深层扮演会把力气花在唤起某种感觉上，譬如换个角度理解眼前的人。原本就自然流露的情绪又是另一种情况，表现得亲切并不总需要一番调节。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "哪种过程更费劲，单看笑容持续了多久很难回答。两种做法也可能接连发生，先按要求蹲下来，聊了几句才慢慢换了心境。"
+        },
+        {
+          "type": "example",
+          "text": "第二位说，后来特意想起小时候第一次看舞狮，喜欢得不得了，又怕那张大嘴。再看孩子躲到柱子后面，她忽然很想等他探出头来。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Emotions at Work",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s11-05-emotions-at-work.html",
+      "locator": "Emotional Labor · surface and deep acting",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000100",
+      "relation": "contrast",
+      "reason": "照顾团队气氛是一种功能，调整表情或感受说的是当事人的过程。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

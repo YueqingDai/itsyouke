@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000123",
+  "revision": 1,
+  "title": "行话的沟通壁垒",
+  "originalTitle": "Jargon as a Communication Barrier",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "行话的作用与障碍都依赖双方共享的知识。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "印刷店发消息说“文件记得留出血”。小美把海报从头检查到尾，确认连一张人物照片都没有，回了句“这版很干净”。为什么对方看完回复，马上打电话问是不是第一次做海报？"
+  },
+  "sections": [
+    {
+      "heading": "几个字就能交接一件事",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "行话是一群人在共同工作中熟悉的专门用语或缩写。共享背景的人能借它省掉很长的解释。离开这个圈子，同一个词却可能唤起一套完全无关的日常意思。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "店员担心海报裁切时边缘露白，希望底色往成品边界外多铺一点。平时跟设计师交接，说一句留出血就能继续做。小美听成了画面内容有问题，认真查完还报了平安。"
+        }
+      ]
+    },
+    {
+      "heading": "最难发现的是双方都答得很快",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "沟通过程里，熟悉一套术语的人容易高估听者对这些词的了解。完全陌生的缩写可能很快招来追问，碰上人人都认识的字，误会却能藏在顺畅的接话里。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "换成两家都做印刷的店，同一个词也未必包含完全一致的尺寸要求。知道词义跟知道这次订单约定了多少，还有一步。"
+        },
+        {
+          "type": "example",
+          "text": "店员第二次问的是“裁掉一圈以后，边上还能剩下底色吗”。小美放大画布，才发觉自己一直检查的是海报正中间。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Communication Barriers",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s12-03-communication-barriers.html",
+      "locator": "Business Jargon",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000115",
+      "relation": "contrast",
+      "reason": "信息可能被刻意扣住，也可能完整送到却只有圈内人看得懂。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000179",
+  "revision": 1,
+  "title": "劳动的派生需求",
+  "originalTitle": "Derived Demand for Labor",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "经济学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "按劳动需求模型说明间接联系，用工变化可能有多种来源。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "毕业季一过，照相馆不再找小帅周末帮忙。老板发来消息，夸他修图速度比春天快了一倍，接着又说暑假实在排不出班。为什么一个人越来越能干，店里愿意买下的那几小时却变少了？"
+  },
+  "sections": [
+    {
+      "heading": "顾客先来买什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "企业愿意使用多少劳动，跟增加劳动能多生产多少成品、这些成品能卖什么价有关。人们把这种从最终产品或服务的需要引出的用工需求，叫作派生需求。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "六月每多修完一套毕业照，摄影师就能接下一组预约。周末多排一个人，可以把积压的照片变成能交付的订单。到了七月，等着修的文件夹从二十个变成了两个。"
+        }
+      ]
+    },
+    {
+      "heading": "速度只说了一半",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在竞争市场的简化分析里，新增劳动带来的产出，要结合产品价格来看其价值。产品市场发生变化，哪怕工人的技术没有退步，企业对劳动的需求也可能跟着改变。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一家店少排班还可能是换了软件、改了分工，或把修图交给外地团队。单凭某个人的排班表，推不出整个行业需要的劳动都在减少。"
+        },
+        {
+          "type": "example",
+          "text": "开学前一周，老板又发来消息。附近三所学校同时来拍证件照，小帅刚问这次照片要多精细，对方先回了个数字，八百人。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Labor Markets at Work",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s15-03-labor-markets-at-work.html",
+      "locator": "Demand for labor and marginal product",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000166",
+      "relation": "contrast",
+      "reason": "新增一双手能多做多少，还得配上这些成品能卖多少，才接近用工需求。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

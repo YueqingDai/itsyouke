@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000133",
+  "revision": 1,
+  "title": "广义互惠与平衡互惠",
+  "originalTitle": "Generalized and Balanced Reciprocity",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "经济人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "依据回报预期区分交换方式，同一关系中可以并存。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "出院那天，邻居拎来一锅鸡汤。小美洗净砂锅，往里面放了张等价的超市卡。妈妈看见赶紧把卡抽了出来。为什么借来的锅一定得还，认真把鸡汤也折成钱还回去，反而让人觉得生分？"
+  },
+  "sections": [
+    {
+      "heading": "还锅跟还人情是两笔账",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "经济人类学把不指望获得某项特定回报的给予称为广义互惠。若送出时就期待在一定时间里收到价值相当的东西，则更接近平衡互惠。差别在于双方怎样看待回报。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "邻居去年忙着搬家，小美妈妈帮忙接过几次孩子。两家没人记得接了几回，也没人约好拿什么抵。妈妈担心放进一张卡，倒像是通知对方，这笔往来到今天结清。"
+        }
+      ]
+    },
+    {
+      "heading": "等价也可以很亲热",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "平衡互惠同样可以出现在熟人之间。互相约好这次一方请客，下次由另一方回请，关系也能借着有来有往延续。有没有回礼，单看一次还分不出来。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "送汤的人也可能正为垫付食材发愁，收回费用恰好松一口气。两种互惠是比较交换预期的办法，不能按亲疏替当事人作决定。"
+        },
+        {
+          "type": "example",
+          "text": "砂锅送回去时，邻居正扶着凳子拆窗帘。小美进屋帮她托住另一头。妈妈等到晚饭，也没问这趟算不算把鸡汤还上了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Economics",
+      "url": "https://pressbooks.pub/perspectives/chapter/economics/",
+      "locator": "Glossary · Generalized and Balanced Reciprocity",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000039",
+      "relation": "contrast",
+      "reason": "库拉交换有特定的伙伴和物品，日常互惠还可以从回报期待来比较。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

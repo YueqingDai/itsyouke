@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000073",
+  "revision": 1,
+  "title": "交谈中的共同基础",
+  "originalTitle": "Common Ground",
+  "aliases": [
+    "共同背景"
+  ],
+  "disciplines": [
+    "语言学",
+    "语用学"
+  ],
+  "kind": "理论框架",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论会话中共同接受的信息，未必等同于客观事实，也不自动产生分工。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "两位合租室友都知道周五上午停水。小美以为小帅还没看通知，小帅也以为小美不知道。到了晚上，两人一人拎回两大桶水。为什么明明知道同一件事，还是跟只有一个人知道时一样难配合？"
+  },
+  "sections": [
+    {
+      "heading": "两份私人消息",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "谈话里，有些命题被参与者共同当作已经成立的背景。语言学用共同基础来描述这部分内容。两个人各自相信同一件事，和在交谈中都能放心拿这件事当出发点，并非总能重合。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美在电梯里看见通知，小帅听房东提过。回家之前，两人都担心对方空手到家没水用。私下两份一模一样的消息，还没有在两人之间走过一趟。"
+        }
+      ]
+    },
+    {
+      "heading": "群里那句“收到”",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在一种关于会话的模型里，说话人先把主张摆到双方之间。其他人接受之后，这项内容才适合并入共同基础。对方也可能质疑日期，或追问停的是哪栋楼，交谈暂时转向解决那个疑问。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "哪怕双方都确认停水，谁去买水仍是另一件得商量的事。共同基础提供继续分工的前提，不能替他们自动作决定。"
+        },
+        {
+          "type": "example",
+          "text": "第二次停水，小美发了通知。小帅回“周五上午，明白了。水下班带。”她在超市绕过了整排饮用水。这一回，两件事都有了着落。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 8.11 What is a context?",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/8-11-what-is-a-context/",
+      "locator": "8.11 What is a context? 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000071",
+      "relation": "contrast",
+      "reason": "预设是某句话带入的背景，共同基础还考察这些背景是否已获双方认可。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

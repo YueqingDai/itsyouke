@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000088",
+  "revision": 1,
+  "title": "非正式规范",
+  "originalTitle": "Folkways",
+  "aliases": [
+    "民俗规范"
+  ],
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "蛋糕故事是可能的解释，无法从剩余份量直接证明群体规范。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "公司冰箱里还剩半盒蛋糕。中午人人切一块，到下午最后一块却被人切成两半，再过一阵连半块又被切走一半。明明盒盖上写着“随便吃”，大家到底在给谁留那最后一口？"
+  },
+  "sections": [
+    {
+      "heading": "纸上没有的规矩",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "有些行为标准很少写进规章，违背它也谈不上严重过错，却会影响人们对合适举止的判断。社会学常把日常礼节这类较轻的习惯性规范称为民俗规范。餐桌就常是它们出现的地方。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美本来只想尝一点，切半块正合适。第二个人明明挺饿，拿起整块又放下，问旁边的人还有谁没吃。他担心的是，吃完以后恰好有人来找。两个人留下相同的切痕，想的未必一样。"
+        }
+      ]
+    },
+    {
+      "heading": "惯常动作和共同期待",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一种行为经常发生，还不足以说明存在规范。值得留意的是，大家是否觉得某种做法才得体，有人做了别的选择时，周围的人会不会感到意外、开玩笑或解释原因。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "茶水间空调冷，有人总把咖啡放窗边晒着，其他人并不觉得这是人人该做的事。若只是个人习惯，换一种做法也很少需要交代。"
+        },
+        {
+          "type": "example",
+          "text": "临下班，买蛋糕的同事拿了盘子过来，“最后这口谁帮忙收掉？”几个人同时伸了手。原来等着的可能只是这句话。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · The Elements of Culture",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s06-02-the-elements-of-culture.html",
+      "locator": "Norms · folkways",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000096",
+      "relation": "contrast",
+      "reason": "非正式规范描述默认的做法，社会控制追问偏离之后旁人怎样反应。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

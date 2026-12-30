@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000130",
+  "revision": 1,
+  "title": "共居群体",
+  "originalTitle": "Domestic Group",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "亲属制度",
+  "evidence": {
+    "status": "contextual",
+    "note": "采用教材中的共居群体用法，家户统计口径可能不同。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "社区给住户送年菜，登记员问家里几口人。小帅先报了四个，听说还得写跟户主的关系，提笔又改成一个。为什么一张每天都挤得坐不下的饭桌，填到纸上只剩一副碗筷？"
+  },
+  "sections": [
+    {
+      "heading": "谁在一起过日子",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在人类学的家庭研究中，共居群体可以用来指一起居住生活的人，即使成员并不认为彼此是一家人。用这个概念描述日常安排，就不必先替大家认下一门亲戚。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅和三位同事合租两年，周末一起买米，轮到谁晚归，锅里都会留一碗饭。四个人各有一套回老家过年的路线，没有谁把另外三个人写进自家亲属名单。"
+        }
+      ]
+    },
+    {
+      "heading": "搬走的人还算家人吗",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "把共同居住和被承认的家庭关系分别记录，可以保留两种不同的联系。一个家庭的成员可能分住几处，一处住所里也可能同时生活着来自几个家庭的人。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "同一栋宿舍楼里住着上百人。按门牌、按共用的厨房还是按日常共同安排生活来划分，结果会有差别。研究时还得交代具体的观察范围。"
+        },
+        {
+          "type": "example",
+          "text": "登记员最后问的是除夕那锅菜够几个人吃。小帅把已经买好车票的两位室友划掉，又添上过来过节的姐姐。这回纸上是三个人。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Family and Marriage",
+      "url": "https://pressbooks.pub/perspectives/chapter/family-and-marriage/",
+      "locator": "Glossary · Domestic group, Household and Family",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000129",
+      "relation": "contrast",
+      "reason": "婚后近居可能分开过日子，共同生活的人也未必互认亲属。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

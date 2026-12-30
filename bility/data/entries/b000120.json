@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000120",
+  "revision": 1,
+  "title": "群体凝聚力",
+  "originalTitle": "Group Cohesion",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "凝聚力与从众压力有条件地相伴，不能等同。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美的合唱团很少有人缺席。谁感冒了，第二天门口准有一锅汤。可她提议把周日排练挪到周六，群里忽然连个表情都没有。为什么一个这么舍不得落下任何人的团，偏偏听不进一句改时间的建议？"
+  },
+  "sections": [
+    {
+      "heading": "留下来对每个人都很重要",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "群体凝聚力描述成员之间的吸引和联结。大家有共同的身份感，愿意继续做其中一员，遇事容易作为一个整体行动。紧密的联系可以给成员带来归属和支持。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "团里有个老习惯，周日唱完去隔壁吃面。最早只有四个人，后来有人从外地赶回来也要坐一会儿。小美以为自己动的是排练时间，老团员听见的却是聚餐要散。"
+        }
+      ]
+    },
+    {
+      "heading": "要保住的也可能是老规矩",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "当成员把某种惯例视作群体身份的一部分，挑战惯例的人就可能受到冷落。凝聚力强有助于大家遵守共同规范，规范本身鼓不鼓励提出异议，作用会很不同。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一次无人接话还可能因为周六大家都要上班。要看后来有人提出别的时间，团里有没有让不同意见继续说下去的余地。"
+        },
+        {
+          "type": "example",
+          "text": "过了几天，一位老团员私下说周六也能来，停了一会儿又问，那家面馆周六开不开门？后来两个人试着先把饭桌订了下来。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Group Dynamics",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s13-02-group-dynamics.html",
+      "locator": "Group Cohesion",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000097",
+      "relation": "contrast",
+      "reason": "初级群体强调亲密关系，凝聚力还涉及成员想不想留在同一个团体。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000087",
+  "revision": 1,
+  "title": "符号互动论",
+  "originalTitle": "Symbolic Interactionism",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "属于分析互动的视角，不能单从一个动作推知双方已有共识。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "早餐铺里，一只空杯子放到柜台上，老板就往里添豆浆。店里换了个伙计，同一个杯子刚放下就被拿去洗了。小帅这才想起，他跟老板从来没说过续杯两个字。这个暗号是哪天约好的？"
+  },
+  "sections": [
+    {
+      "heading": "杯子没有附带说明",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "符号互动论关心日常交往中，人们如何解释动作，再根据对方的反应调整下一步。一个东西可以在交往里获得大家认得的意义。参与者还会逐步摸清眼前是什么场合，彼此分别该做些什么。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "第一回，老板举了举豆浆壶，小帅把杯子推过去。后来老板见杯子空就添，小帅喝饱了干脆把杯子倒扣在碟子上。这样磨合几次，两人各自省下半句话。"
+        }
+      ]
+    },
+    {
+      "heading": "换个人，省下的半句就回来了",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种解释把注意力放在具体的互动过程。同样的动作换了对象、顺序或地点，别人可能有另一套合理的读法。约定的形成也不只靠一个人事先决定。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "新伙计刚收完三张桌子，放下空杯在他看来是一个用餐结束的信号。要是店里本就贴着“续杯请放此处”，还得把那行字和店规算进来。"
+        },
+        {
+          "type": "example",
+          "text": "小帅伸手拦了一下。第二天新伙计又看见那只杯子，隔着柜台举了举豆浆壶。小帅笑着点了头。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Theoretical Perspectives in Sociology",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s04-03-theoretical-perspectives-in-so.html",
+      "locator": "Symbolic Interactionism",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000072",
+      "relation": "contrast",
+      "reason": "言语行为看一句话完成的动作，符号互动论还考察双方怎样在来回反应中形成约定。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000054",
+  "revision": 1,
+  "title": "可调时限",
+  "originalTitle": "Timing Adjustable",
+  "disciplines": [
+    "无障碍设计",
+    "人机交互"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论网页自设时限。不可替代的实时要求等存在例外，延期只是可选办法之一。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "给一家人报社区手工课，奶奶刚从相册里翻出孙女的证件号码，网页就退回第一步。志愿者替她填，两分钟就搞定了。明明最后一个名额昨天就给家里留好了，这五分钟到底在催谁？"
+  },
+  "sections": [
+    {
+      "heading": "是谁定的钟",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "网页里有两类很像的倒计时。一类跟着外面的事情走，另一类由网页自己定。万维网联盟谈可调时限时，关注的是内容设定的限时。有些人逐字听读表格，有些人靠开关逐项输入，同一页的长度落到手上，耗时能差出很远。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "志愿者对着纸条连续敲数字，奶奶得先关掉挡住提示的键盘，回到相册放大照片，记住一截，再切回来。倒计时没有给这些来回留地方。名额明明还在，抄到一半的表格却丢了。"
+        }
+      ]
+    },
+    {
+      "heading": "多给一分钟也有区别",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "网页可以事先允许关闭时限、在较大范围内调长，或者提前提醒并允许用简单动作反复延期。采用最后这种办法时，指南还对留给人回应的时间和可以延长的次数提出要求。提示一闪而过，动作再简单也可能来不及。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "换到正在落槌的线上拍卖，若截止是实时活动不可替代的一部分，单独让一位买家晚几分钟出价，会改变其他人的竞价条件。指南为这种情形留了例外。"
+        },
+        {
+          "type": "example",
+          "text": "社区老师把报名和抢名额分成了两步。轮到奶奶填资料时，名额早已锁定。填表那只钟就算停下来，排在后面的家庭也不会因此改变顺序。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 2.2.1: Timing Adjustable",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000057",
+      "relation": "contrast",
+      "reason": "时限限制完成一件事能花多久，重复填报则让这件事平白多出几步。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

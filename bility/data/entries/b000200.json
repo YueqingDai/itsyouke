@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "b000200",
+  "revision": 1,
+  "title": "多基线设计",
+  "originalTitle": "Multiple-Baseline Design",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "研究设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "关注跨基线重复出现的时间关系，图中仅示意试用安排。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "三家分店总把打包餐具漏在柜台。小美想试一种新贴纸，印了三卷，却先只给一家，隔几天再给第二家，最后才轮到第三家。为什么明明材料都备齐了，这场试验还得故意拖着不一起开始？"
+  },
+  "sections": [
+    {
+      "heading": "三家店先一起记账",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "多基线设计可以在不同对象、行为或场所持续记录表现，先观察原来的状况，再把同一种改变安排在不同时间开始。每处开始改变之前的那段记录，就是各自的基线。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "三家店从同一天起，每晚抽查同样数量的外卖袋，记录有多少袋漏装餐具。甲店先贴提醒，另外两家仍按原来的办法打包，但一天也没停过记录。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000200-ink.png",
+          "alt": "三家店在同一条时间轴上先后升旗，虚线随之转为实线。",
+          "caption": "旗子标出各店开始试用新办法的时间。虚线是原先的观察期，实线是试用期，线条不表示销量或效果。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "看变化跟着哪一个日子走",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "如果每一家都在轮到自己开始使用贴纸时才出现变化，同一种对应关系就重复了几次。比起三家同一天一起变好，某个当天影响全城的共同事件更难单独解释这种次序。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若甲店员工第二天就去乙店代班，提前把贴纸上的口诀教给大家，各家之间就不再独立。原来漏装情况忽高忽低，也会使改变从哪天开始很难辨认。"
+        },
+        {
+          "type": "example",
+          "text": "第三家贴上提醒那晚，小美没急着算三家平均数。她先翻回乙店还没拿到贴纸的那几天，看看甲店刚开始变化时，隔壁发生了什么。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Single-Subject Research Designs",
+      "url": "https://opentextbc.ca/researchmethods/chapter/single-subject-research-designs/",
+      "locator": "Multiple-Baseline Designs",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000198",
+      "relation": "contrast",
+      "reason": "中断时间序列看一次变化点，多基线设计把启动时间错开并寻找重复出现的变化。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

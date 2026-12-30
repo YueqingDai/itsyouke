@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000095",
+  "revision": 1,
+  "title": "拟剧论",
+  "originalTitle": "Dramaturgical Approach",
+  "aliases": [
+    "印象管理"
+  ],
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "舞台是分析比喻，印象管理本身不等于欺骗。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "视频面试前，小帅把桌上的衣服全挪到了电脑背后，只剩一本书和一杯水。面试官临时想看看他做的模型，他抱起电脑转身，后面一整床衣服跟着入了镜。那一刻，房间里到底哪条界线被搬走了？"
+  },
+  "sections": [
+    {
+      "heading": "从镜头里借一座舞台",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "戈夫曼用戏剧表演来理解日常互动。人们会根据在场的观众安排举止、选择说法、布置环境，让别人形成某种印象。面向观众维持表现的区域常叫前台，能暂时放下这套表现、准备和调整的地方则像后台。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "电脑开着时，一小块桌面负责呈现整洁，桌子下面堆着改坏的模型和备用电池。开会前翻箱倒柜的忙乱，恰好帮忙维持了开会时那份从容。"
+        }
+      ]
+    },
+    {
+      "heading": "谁在看，哪里才算台前",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一房间能承担两种功能。后台也可能坐着一起准备的同伴。决定边界的是一场互动允许哪些人看见哪些准备过程，门和墙只是保持边界的一种办法。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "收好衣服不能说明模型是假的。选择展示方式和编造经历之间还有距离。即使介绍的事全是真的，讲给同学和讲给招聘方听，保留的细节也可能不同。"
+        },
+        {
+          "type": "example",
+          "text": "面试官最后想看的恰好是床边那几件失败品。小帅把它们抱到桌上，翻到背面解释为什么第二版会断。刚才忙着藏起来的东西，成了接下来十分钟的主角。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Social Interaction in Everyday Life",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s08-03-social-interaction-in-everyday.html",
+      "locator": "Dramaturgy and Impression Management",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000090",
+      "relation": "contrast",
+      "reason": "镜中评价关心人如何看待自己，拟剧论追问面对不同观众怎样安排表现。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

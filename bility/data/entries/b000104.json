@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000104",
+  "revision": 1,
+  "title": "人岗匹配与人组织匹配",
+  "originalTitle": "Person–Job and Person–Organization Fit",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "匹配有不同维度，不能从一次选择反推长期表现。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美去两家花店试工，做的都是婚礼手捧花。第一家一天接八场，店长连夸三遍手快，晚上就发了录用消息。第二家嫌她打包慢，她反倒想留下。为什么越是拿手的活儿，越不想接着干？"
+  },
+  "sections": [
+    {
+      "heading": "合拍也分对象",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "组织行为研究把人与工作环境的契合分开看。人岗匹配关心本领跟具体任务的要求能不能对上。人组织匹配关心个人重视的东西、追求的目标跟整个组织是否合拍。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "第一家店的缎带提前剪好，配色按订单编号走。小美做过两年流水席花艺，手一伸就知道下一样该拿什么。临走前她问起那对新人，店长指了指编号。"
+        }
+      ]
+    },
+    {
+      "heading": "把店招换掉再想一遍",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "两种匹配可能同时出现，也可能朝不同的方向走。一个人有能力做好某类工作，仍可能对所在组织的做事方式很失望。认同店里的理念，也不能替代上手所需的技能。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一次试工只碰见一位店长。赶上婚礼旺季，平时愿意陪客人慢慢选花的店也可能只收表格。判断整家店还缺些平常日子的线索。"
+        },
+        {
+          "type": "example",
+          "text": "第二家约她再来练一次打包。那天店里留了半小时，专门听一位新娘讲奶奶家院子里种过哪些花。小美把剪刀放下，搬了把凳子坐过去。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · The Interactionist Perspective: The Role of Fit",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s07-02-the-interactionist-perspective.html",
+      "locator": "Person–Job Fit and Person–Organization Fit",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000100",
+      "relation": "contrast",
+      "reason": "能把活动带好，跟乐不乐意留在这个团体里可以分开看。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

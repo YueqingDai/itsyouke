@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000096",
+  "revision": 1,
+  "title": "非正式社会控制",
+  "originalTitle": "Informal Social Control",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "由互动分析可能的规范反馈，不能确认某个乘客的真实动机。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "夜班车上有人开着外放看短视频。没人起身劝阻，前排有个乘客回头看了一眼，紧接着又有两个人回头。视频还没播完，声音就小了。没人开口，更没开罚单，这节车厢怎么就安静下来了？"
+  },
+  "sections": [
+    {
+      "heading": "一句话也可以省掉",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "社会控制指群体促使成员遵循规范的种种办法。由熟人、同伴或在场者通过日常反应传递的赞许和不满，属于非正式的一面。它可以很轻，轻到只有一次停顿或一阵没人接的话。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "手机主人先把屏幕转向过道，像是以为挡住别人看站牌了。等另一位乘客也朝声音的方向看，他才摸出耳机。目光没有写明理由，接收的人还得猜别人介意什么。"
+        }
+      ]
+    },
+    {
+      "heading": "同样一句“请小声点”",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "有明确职权的人依照规定处理违规，与乘客之间自行提醒，发生作用的渠道不同。非正式的反馈也有鼓励的一面，例如邻居每次见有人扶住电梯门都会特意道谢。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "轻声说话未必就属于非正式，工作人员照章提醒也可以十分客气。反过来，熟人集体冷落某个人可能很严厉，强弱并非两者的分界。"
+        },
+        {
+          "type": "example",
+          "text": "下一站上来一位乘客，靠着椅背就睡着了。手机主人接电话时把手拢在嘴边。这回没有人回头，也没人知道他是不是想起了刚才那几道目光。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Social Control and the Relativity of Deviance",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s10-01-social-control-and-the-relativ.html",
+      "locator": "Formal and informal social control",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000088",
+      "relation": "contrast",
+      "reason": "规范描述大家期待什么，控制机制追踪期待怎样经由旁人的反应传回来。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000112",
+  "revision": 1,
+  "title": "宽大误差",
+  "originalTitle": "Leniency Error",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "工作设计与评价",
+  "evidence": {
+    "status": "contextual",
+    "note": "需有可比较的标准，不能仅凭高分集中作判断。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "实习结束，带教师傅给六个人全打了优秀。转头人事说正好空出六个正式名额，师傅赶紧追到电梯口，说其中两位还不能单独上手。为什么同一位师傅签过的成绩单，连他自己都不敢照着用？"
+  },
+  "sections": [
+    {
+      "heading": "高分里少了哪些区别",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "绩效评价中的宽大误差，指评价者系统性地把表现评得偏高。关键在于跟实际表现或既定标准相比偏宽。一个训练有素的小组人人拿高分，单凭这一点看不出误差。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "评分表写着能独立处理退货才算优秀。两位实习生上周还得喊师傅来核对小票。谈话时师傅一项项指出过，落笔时却说孩子找份工作不容易，少一颗星可能就过不了筛选。"
+        }
+      ]
+    },
+    {
+      "heading": "分数还要去别的地方办事",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "评价者可能想避开难堪的谈话，也可能希望下属得到好处。普遍抬高分数会让组织难以据此区分表现，当事人也可能从记录里看不到需要调整的地方。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "换成只记是否完成实习，六个人都合格完全说得通。问题出在一张本来要区分独立操作能力的表，被当成了送别时的祝福。"
+        },
+        {
+          "type": "example",
+          "text": "电梯门合上前，人事请师傅把需要继续带教的名字圈出来。他接过笔，又把那六颗一模一样的星看了一遍。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Motivating Employees Through Performance Appraisals",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s10-04-motivating-employees-through-p.html",
+      "locator": "What Makes a Good Appraisal? · leniency",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000111",
+      "relation": "contrast",
+      "reason": "评价者看到了哪些行为，和看见后愿意给多低的分，是两层问题。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

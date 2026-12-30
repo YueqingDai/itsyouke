@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000082",
+  "revision": 1,
+  "title": "双语词汇的计量",
+  "originalTitle": "Bilingual Vocabulary Measurement",
+  "disciplines": [
+    "心理语言学"
+  ],
+  "kind": "研究方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论测量口径，不能从家庭词表推断个体发展状况或给语言环境排优劣。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "幼儿园发来一张词汇调查表。外婆说小美家的孩子会说好多菜名，老师却很少听到。原来厨房里讲的是家乡的另一种语言，表格只问入园以后用的那一种。到底是孩子少会了几个词，还是表上少了一列？"
+  },
+  "sections": [
+    {
+      "heading": "语言跟着谁出现",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "双语环境里的词汇可能分散在不同活动里。每种语言接触的总量和场合不同，单独测其中一种，得到的是那种语言里的表现。把两种语言的词汇都纳入观察，回答的又是另一个问题。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "外婆常带孩子择菜，厨房里分得清葱和蒜。到了幼儿园，孩子每天替同桌分蜡笔，颜色的说法反而是老师最熟悉。两位大人各报一张清单，都有好些词对方没听过。"
+        }
+      ]
+    },
+    {
+      "heading": "同一只苹果算几次",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "比较语言经验时，要先说清测量的范围。跨语言合计不能简单解读成某一种语言里的熟练程度。教材讨论双语儿童词汇时，特别区分了单一语言的比较和跨语言的比较。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "两种语言中都会说苹果，按掌握了几种叫法可以记两项，按能给几种水果命名则只添一种。前一个口径留下表达能力的差别，后一个口径留下概念覆盖的差别。"
+        },
+        {
+          "type": "example",
+          "text": "老师最后请外婆把另一张清单也带来。最让两人意外的是，孩子能用两种语言说苹果，却只肯用其中一种语言跟外婆商量再吃半个。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 11.9 Growing up bilingual (or multilingual!)",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/11-9-growing-up-bilingual-or-multilingual/",
+      "locator": "11.9 Growing up bilingual (or multilingual!) 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000081",
+      "relation": "contrast",
+      "reason": "词义扩展看单个词的覆盖范围，双语计量先确定把哪些语言里的词合到一起。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

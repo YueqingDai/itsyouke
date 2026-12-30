@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000090",
+  "revision": 1,
+  "title": "镜中自我",
+  "originalTitle": "Looking-Glass Self",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "关注当事人怎样理解他人的评价，不能据此诊断个人的心理状态。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅第一次主持读书会，低头看见前排两个人在手机上飞快打字。他越讲越短，散场后跟朋友说，果然不适合主持。晚上群里传来两份逐字笔记。那句“不适合”，究竟是谁先说的？"
+  },
+  "sections": [
+    {
+      "heading": "别人眼里站着谁",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "社会学家库利提出“镜中自我”，用它来描述人如何借交往形成对自身的看法。一个人会想象自己在别人面前是什么样子，揣摩旁人怎样评价这副样子，并由此产生自豪、难堪之类的感受。这里起作用的镜子带着想象。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "讲到第二本书，前排又亮了屏。小帅猜那两个人嫌他啰嗦，转身把准备好的趣事跳过去了。散场时他说的是自己的主持能力，起点却是对别人手机里那几行字的猜测。"
+        }
+      ]
+    },
+    {
+      "heading": "同一块屏幕照出两种样子",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "人借助旁人的反应认识自身，旁人的实际判断和自己读出的评价却未必重合。一次误解即使后来解开，当时的尴尬和仓促收尾也确实发生过。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "逐字笔记能说明有人在记录，不能证明整场主持人人满意。时间没掌握好、话筒不好用，也可能让主持人对表现不满意。"
+        },
+        {
+          "type": "example",
+          "text": "下次读书会，小帅给前排留了两份提纲。看见对方把手机收起来，他居然又开始纳闷，这次怎么没人记了？"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Explaining Socialization",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s07-02-explaining-socialization.html",
+      "locator": "Charles Horton Cooley · looking-glass self",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000073",
+      "relation": "contrast",
+      "reason": "共同基础需要交谈者接受，镜中评价即便只是当事人的猜想也可能生效。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000192",
+  "revision": 1,
+  "title": "双重问题",
+  "originalTitle": "Double-Barrelled Questions",
+  "aliases": [
+    "双管问题"
+  ],
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "问卷与调查方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "双重问题损失可解释性，整体评价另有用途。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "外卖送到半小时后，小帅收到一题，“对送达速度和餐品温度满意吗？”骑手提前十分钟到了，汤却已经凉透。他把手指从五星移到一星，又挪回中间。为什么明明两件事都有准话，填表时却像是什么都没想好？"
+  },
+  "sections": [
+    {
+      "heading": "两个判断只有一个空",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "问卷设计里，把两个可以分别判断的问题装进同一题，却只允许给出一个回答，叫双重问题。只要两件事可能得到不同评价，合在一起就会让答案的含义变得难以辨认。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅最后点了三星。另一位顾客等了很久，拿到的却是刚出锅的热汤，也点了三星。还有一位顾客觉得两样都很普通。三条记录并排躺在后台，分数一模一样。"
+        }
+      ]
+    },
+    {
+      "heading": "再多几份也拆不开",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这类问题把不同组合压成同一个选项。汇总以后，很难仅凭这个分数还原每个维度的评价。把两件事分开提问，回答者才有机会保留方向相反的两份意见。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "要是商家只想知道这次外卖总体让人多满意，单独问整体体验就能得到一种总结。麻烦在于点名两个具体项目，事后又想知道究竟该改哪一个。"
+        },
+        {
+          "type": "example",
+          "text": "客服回电先问是不是路上耽搁了。小帅朝保温袋里看了一眼，终于说出了评分表里一直没处放的那句话，来得很快，汤是凉的。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Constructing Survey Questionnaires",
+      "url": "https://opentextbc.ca/researchmethods/chapter/constructing-survey-questionnaires/",
+      "locator": "Writing Effective Items · double barrelled questions",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000191",
+      "relation": "contrast",
+      "reason": "情境效应可能来自上一题，双重问题把两件事直接塞进了同一题。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "b000187",
+  "revision": 1,
+  "title": "顺序平衡",
+  "originalTitle": "Counterbalancing",
+  "aliases": [
+    "顺序抵消"
+  ],
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "实验设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "顺序平衡可分散位置影响，不能保证清除不对称的残留。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "奶茶店请熟客试两款新茶，每个人都喝到两杯。小美负责端盘子，店长拦住她，把一半托盘上的杯子换了位置。为什么每人都能喝到同样的两款茶，大家先喝哪一杯还得专门排班？"
+  },
+  "sections": [
+    {
+      "heading": "第二口总带着第一口的经历",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一个人依次体验多个条件，先前的体验可能影响后面的反应。顺序平衡把不同参与者安排到不同次序里，让某一款样品不至于永远跟第一口或最后一口绑在一起。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设两壶分别装着甲茶和乙茶。要是所有人都先喝甲，解渴的那口全归甲，乙还可能碰上舌头上残留的甜味。人人都试了两种，次序却完全一样。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000187-ink.png",
+          "alt": "甲组先喝 A 再喝 B，乙组先喝 B 再喝 A，箭头表示先后顺序。",
+          "caption": "条纹只为读图时认出样品，实际试喝用相同杯子。两种茶都有机会排在第一杯。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "把先喝的机会分开",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "两种样品可以安排一部分人先甲后乙，另一部分人先乙后甲，参与者随机进入不同次序。这样还能分别查看同一款茶放在前面和后面时，得到的评价有没有变化。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果一款味道特别重，喝过以后很久都尝不清另一款，交换先后也未必能把残留影响抵消干净。换成不同的人各喝一款，又要考虑各人口味差异。"
+        },
+        {
+          "type": "example",
+          "text": "小美把托盘底下的纸条也换了。原先只记喜欢甲还是乙，现在旁边多了一格，刚才端上去的第一杯是哪壶茶。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Experimental Design",
+      "url": "https://opentextbc.ca/researchmethods/chapter/experimental-design/",
+      "locator": "Within-Subjects Experiments · Counterbalancing",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000186",
+      "relation": "contrast",
+      "reason": "随机分派还可以决定同一个人先体验哪种条件。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

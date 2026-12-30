@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000156",
+  "revision": 1,
+  "title": "文学经纪人的兴起",
+  "originalTitle": "The Rise of Literary Agents",
+  "disciplines": [
+    "媒介史"
+  ],
+  "kind": "媒介史实",
+  "evidence": {
+    "status": "supported",
+    "note": "按教材介绍的英国从业个案说明职业分工与佣金。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "作者见面会上，小帅请作家在扉页上签名。排在前面的读者递上一份出版邀请，作家看了两行，就把纸交给身旁一位从没在封面上出现过的人。为什么最了解这本书的人，谈到下一版时反倒往后让了一步？"
+  },
+  "sections": [
+    {
+      "heading": "写书之外还有一份工作",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "十九世纪后期，随着出版业增长，替作者和出版方打交道的文学经纪人开始出现。他们承担中间人的工作，代表作者谈判，让写作和商谈出版条件可以由不同的人来做。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "邀请里有句“其他版本另议”。作家惦记的是新写的后记能不能放进去，身旁的人先问，刚才谈的条件包括哪几种版本，哪些还要等下一轮再谈。"
+        }
+      ]
+    },
+    {
+      "heading": "报酬跟着作者的收入走",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "伦敦的文学经纪人沃特在十九世纪后期采用按作者收入抽取一定比例作为报酬的做法。这样一来，谈判得到的报酬多少，也会关系到经纪人自己的收入。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "共同关心收入，不代表双方对每一项条件都有同样偏好。作者可能更重视熟悉的编辑或者合适的出版时间。早期个案也不能替当代经纪合同规定统一比例。"
+        },
+        {
+          "type": "example",
+          "text": "轮到小帅时，作家还在琢磨后记的最后一句。旁边那位已经把邀请折好，背面写着三个字，先问清。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · History of Books",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s06-01-history-of-books.html",
+      "locator": "Literary agents · Watt and commissions",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000151",
+      "relation": "contrast",
+      "reason": "出版社如何分配资源是一端，经纪人出现后，作者一端也有人专门谈条件。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000150",
+  "revision": 1,
+  "title": "解释性新闻",
+  "originalTitle": "Interpretive Journalism",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "背景分析需有独立材料，可能后果与已发生事实应分开。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "夜班公交加开一趟，报纸标题写着末班车推迟半小时。小帅下班专程去试，还是得走回家。第二天另一篇报道用了三段讲隔壁工厂何时交班。为什么想弄清一班车有没有用，记者先跑去问了厂门口的保安？"
+  },
+  "sections": [
+    {
+      "heading": "时间表说完以后",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "解释性新闻会在基本事实之外提供背景、分析和可能的后果，帮助读者理解一件事为什么发生、对谁有什么意义。报道里可以同时出现新消息和用来理解它的旧材料。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "新末班车晚上十一点从起点站发车，经过厂门口大约十一点十分。工人十一点整下班，打卡、换衣服、走过两道门，再快也很难掐着点赶上。"
+        }
+      ]
+    },
+    {
+      "heading": "多出来的几分钟连起两件事",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "解释工作要把孤立的事实放进相关情境。发车表说明班次如何变化，交班记录说明潜在乘客何时有机会出发。放在一起，才能讨论新增服务可能覆盖到哪些人。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "记者只跟了一晚，恰好撞上临时加班，得出的判断就可能偏窄。至于应该把车再推迟多久，还牵涉其他沿线乘客和调度安排。"
+        },
+        {
+          "type": "example",
+          "text": "记者最后没有删掉那条加车消息，只在旁边补了两次实走的出厂时间。小帅把报纸拍下来，发给了总问他为什么还要步行的家人。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Different Styles and Models of Journalism",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s07-02-different-styles-and-models-of.html",
+      "locator": "Interpretive Journalism",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000149",
+      "relation": "contrast",
+      "reason": "倒金字塔回答先写什么，解释性报道还要决定哪些背景能让事件变得可理解。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

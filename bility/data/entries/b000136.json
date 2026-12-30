@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000136",
+  "revision": 1,
+  "title": "饮食习俗",
+  "originalTitle": "Foodways",
+  "aliases": [
+    "饮食文化实践"
+  ],
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "经济人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "饮食分类随家庭和场合而变，不以个案概括地域。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美把刚出锅的饺子装了一大盘，室友吃得一个不剩。过了十分钟，室友探头进厨房问晚饭几点好。为什么两个人吃的是同一盘东西，一个开始洗碗，另一个还在等开饭？"
+  },
+  "sections": [
+    {
+      "heading": "什么才算吃过饭",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "人类学里的饮食习俗，关注围绕食物和进食形成的文化规范、做法与态度。除了吃什么，还包括哪些东西能凑成一餐，谁跟谁一起吃，什么场合才算正式开饭。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美家包饺子的晚上从不另外煮饭，蘸碟一摆齐就喊人上桌。室友家逢年过节也包饺子，只是刚出锅那一盘向来留给赶回来帮忙的人垫肚子。"
+        }
+      ]
+    },
+    {
+      "heading": "同一种食物可以换位置",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一道食物在生活里的位置要放回当地的用餐安排来看。做法、时间和一起进食的人都可能参与分类。知道原料和分量，还不能完全还原这顿饭对参与者的意义。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "室友多问一句也可能纯粹因为没吃饱。两家厨房的习惯更不能直接推到整个地区。等到两个人都说起家里接下来会端什么，差异才具体起来。"
+        },
+        {
+          "type": "example",
+          "text": "小美拉开冰箱，室友把已经解冻的鱼拿出来。两人商量一阵，决定明晚吃鱼。后来合租群里报菜单，饺子后面总会多写两个字，管饱。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Subsistence",
+      "url": "https://pressbooks.pub/perspectives/chapter/subsistence/",
+      "locator": "Glossary · Foodways",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000135",
+      "relation": "contrast",
+      "reason": "同一袋食物走到餐桌以后，谁在什么时候吃它又是另一条线索。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

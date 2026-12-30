@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000116",
+  "revision": 1,
+  "title": "媒介丰富度",
+  "originalTitle": "Media Richness",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "媒介特征与使用情境共同影响沟通，不存在固定优劣排名。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "合租群里有人提议把沙发卖掉，小美回了“行啊”。晚上沙发真被人搬下了楼，她追到楼梯口，才知道群里三个人都以为她同意了。为什么当面说一遍同样的两个字，搬家师傅立刻就停了手？"
+  },
+  "sections": [
+    {
+      "heading": "两个字之外还有什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "媒介丰富度描述一种沟通渠道能传递多少种线索。例如面对面交谈可以同时听声音、看动作，还能立即追问。只留下一行字时，表情和语调往往得由收信人自己补。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美把尾音拖得很长，眉毛一挑，手指向沙发底下那个拆不开的储物箱。师傅听到一半就回头问，里面还有东西吧。群里的两个字旁边只有一张默认头像。"
+        }
+      ]
+    },
+    {
+      "heading": "留得下来的也有用",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "沟通渠道各有长处。意思还在摇摆时，能迅速来回确认、传递多种信号的渠道有助于澄清歧义。书面信息则便于保存，过一阵子还可以翻出来核对细节。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "群聊也能发照片、语音和视频。具体能带走哪些线索，还得看发消息的人实际用了什么。见面时点头也可能只是表示听见了。"
+        },
+        {
+          "type": "example",
+          "text": "沙发抬回屋里，大家量过储物箱，重新约车。哪天来、几个人、走哪个门，这次师傅特意请小美把细节一行行发到群里。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Different Types of Communication and Channels",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s12-04-different-types-of-communicati.html",
+      "locator": "Channels vary in information-richness",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000115",
+      "relation": "contrast",
+      "reason": "一句话可以被人有意删短，也可能是传话的渠道带不走某些线索。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

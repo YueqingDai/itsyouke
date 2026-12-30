@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000055",
+  "revision": 1,
+  "title": "输入引发的上下文变化",
+  "originalTitle": "On Input",
+  "disciplines": [
+    "无障碍设计",
+    "人机交互"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "针对改变控件设置引起的上下文变化，普通局部更新和主动点击链接另论。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "订周末民宿，小美用方向键在下拉框里挑城市。刚从南京移到南通，页面刷地一下跳到了南通的房源，她本来还想往下翻到宁波。为什么手指只是路过一座城，网站就替她定了目的地？"
+  },
+  "sections": [
+    {
+      "heading": "光标经过还是已经选好",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "网页里的选择框可能在方向键移动时就更新选中值。程序如果把每次改值都当成出发信号，动作还没做完，页面已经变了。无障碍指南把会改变操作环境的这类变化单独拿出来讨论。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美按下第一下时，耳机里刚开始念南通。新页面一开，读屏软件从新标题念起，刚才那个城市列表不在手边了。她退回去再按，仍得先经过南通。对用鼠标直接点宁波的人，这道坎可能从没出现过。"
+        }
+      ]
+    },
+    {
+      "heading": "算出价钱和跳去付款",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "输入时自动改变上下文，关键在使用者动手前能否预料。提前说清选择后会打开新页面，是一种办法。把挑选和确认分开，让明确的按钮负责前往下一页，也能消除路过时触发的麻烦。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "改一晚为两晚，旁边的总价跟着刷新，填写位置和接下来的步骤都还在。这样的局部更新未必改变上下文，不能把所有自动反应都归为同一类。"
+        },
+        {
+          "type": "example",
+          "text": "后来列表旁多了个“查看房源”。小美一路按过南通、南阳，停在宁波，又折回去比较了一次。直到她按下查看，浏览器才添了一条访问记录。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 3.2.2: On Input",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/on-input.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000056",
+      "relation": "contrast",
+      "reason": "自动换页会改变操作环境，更新商品数量可以留在原地。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

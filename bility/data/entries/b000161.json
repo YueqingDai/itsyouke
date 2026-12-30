@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000161",
+  "revision": 1,
+  "title": "低档品",
+  "originalTitle": "Inferior Goods",
+  "aliases": [
+    "劣等品"
+  ],
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场机制",
+  "evidence": {
+    "status": "contextual",
+    "note": "术语依赖其他条件不变时的收入反应，不表示质量等级。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅涨工资后，第一个停掉的订购项目是楼下那家特别好吃的盒饭。老板问是不是口味变了，他一口气推荐了三个同事过去。为什么这么喜欢的一份午饭，放进经济学的分类里还可能叫低档品？"
+  },
+  "sections": [
+    {
+      "heading": "这个名字没给厨师打分",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在价格和其他条件不变时，收入增加反而使需求减少的商品，经济学里称为低档品。这里的高低描述需求怎样跟着收入走，跟食材新不新鲜、手艺好不好是不同的问题。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "原先小帅每周订五天盒饭，午休在工位上吃。手头宽裕后，他愿意多花一点钱，去有座位的店里跟同事坐一会儿。偶尔要赶进度，他惦记的还是那份烧茄子。"
+        }
+      ]
+    },
+    {
+      "heading": "换个人，分类可能掉个头",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "收入增加时需求也增加的商品称为正常品。这种分类依赖具体消费者和所处的收入范围。同样一份盒饭，对原先每天从家里带饭的人，收入多一点反而可能更常买。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "涨工资恰好伴随调岗，新办公室离店更远，也会让订购次数下降。只有分清收入、距离和价格这些变化，才好判断是哪一种关系。"
+        },
+        {
+          "type": "example",
+          "text": "老板把三个新顾客的名字记下，给小帅留了一张散订的小卡片。下星期有一天要加急交稿，他已经提前圈好周三。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Demand",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s06-01-demand.html",
+      "locator": "Demand shifters · income and inferior goods",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000142",
+      "relation": "contrast",
+      "reason": "本地吃法能改变商品形式，收入变化也可能改变同一个人买什么。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

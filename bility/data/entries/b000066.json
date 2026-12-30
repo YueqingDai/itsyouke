@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000066",
+  "revision": 1,
+  "title": "原型效应",
+  "originalTitle": "Prototype Effects",
+  "aliases": [
+    "典型性效应"
+  ],
+  "disciplines": [
+    "语言学",
+    "语义学"
+  ],
+  "kind": "语言现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "区分类别资格、典型性和一时容易想起。例子不代表普遍的鸟类排名。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "幼儿园让家长报个鸟名，群里很快冒出麻雀、喜鹊和燕子。最后一个家长写了企鹅，还有人回了个笑脸。大家都知道企鹅是鸟，为什么说起鸟，有些成员听着就像标准答案，有些却像在抖机灵？"
+  },
+  "sections": [
+    {
+      "heading": "都是成员，像得不一样",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一个类别里的成员，给人的典型程度可以相差很大。这类差异叫原型效应。一个例子能否算进某个类别，和它在多大程度上让人想起这个类别熟悉的样子，可以分开判断。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "园里常来的麻雀个头小，停在窗台上，一有人推门就扑棱一下飞走。小朋友画鸟的时候，添上翅膀、树枝和天空，差不多就画完了。要画企鹅，前两天才画熟的那根树枝突然没处放了。"
+        }
+      ]
+    },
+    {
+      "heading": "脑子里一定有张标准照吗",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "围绕词义的讨论中，典型性是各种解释都得面对的现象。一种思路用一个有代表性的样子来组织类别。观察到人们认为某些成员更典型，和证明脑中只保存了一张平均图像，中间还有距离。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "生活中最先报出的名字还可能和最近看过的节目有关。家长群接龙没有控制谁先回答、谁看过前面的消息，不能拿来排列所有人的典型程度。"
+        },
+        {
+          "type": "example",
+          "text": "到了水族馆，老师再问刚才经过哪个鸟类展区，企鹅成了最先冒出来的答案。下午换了个地方，企鹅的分类可没变。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 7.5 The nature of lexical meaning",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/7-5-lexical-meaning/",
+      "locator": "7.5 The nature of lexical meaning 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000042",
+      "relation": "contrast",
+      "reason": "堆垛悖论追问边界，典型性可以在类别归属毫无争议时出现。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000079",
+  "revision": 1,
+  "title": "习惯化与去习惯化",
+  "originalTitle": "Habituation and Dishabituation",
+  "aliases": [
+    "习惯化范式"
+  ],
+  "disciplines": [
+    "心理语言学"
+  ],
+  "kind": "研究方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "开场是类比。吸吮变化是间接证据，需结合对照解释，不能当作理解词义的证明。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "邻居家的挂钟每到整点就响，刚搬来的小帅头晚醒了好几次。住久了反倒有一天听出钟声走了调。研究婴儿听觉的人也会等一个声音变得没那么新鲜。为什么等到孩子不太搭理它，实验才到了关键处？"
+  },
+  "sections": [
+    {
+      "heading": "先看反应怎样退下去",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "反复呈现相同刺激，观察到的反应可能逐渐减弱，这种变化叫习惯化。换成新刺激之后，反应又增强，研究者就有理由追问，孩子是否觉察到了两者之间的区别。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "大人听两段话，可以点头说听起来不一样。还不会说话的孩子也有能记录的动作。教材介绍的一种办法是在安抚奶嘴上接压力传感器，观察吸吮力度怎样随声音变化。"
+        }
+      ]
+    },
+    {
+      "heading": "换的是声音里的哪一样",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "先重复播放一类声音，等反应减弱，再换另一类。看见反应恢复，能为孩子分辨两类刺激提供线索。换声音时还要尽量管住其他差别，否则音量、说话人也可能成为吸引注意的地方。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果孩子累了，换什么都提不起劲，单看反应变弱还分不清原因。反过来，即便换语言以后反应恢复，也不能由此断定孩子已经听懂了句子的意思。"
+        },
+        {
+          "type": "example",
+          "text": "挂钟那晚多拖出一小截尾音。小帅能立刻说哪里变了，却说不出里面哪只零件松了。察觉差别和弄懂缘由之间，还隔着好几步。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 11.2 When does language learning start?",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/11-2-when-does-language-learning-start/",
+      "locator": "11.2 When does language learning start? 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000080",
+      "relation": "contrast",
+      "reason": "偏好注视看两幅画面之间的选择，习惯化方法看更换刺激前后的反应。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000146",
+  "revision": 1,
+  "title": "涵化分析",
+  "originalTitle": "Cultivation Analysis",
+  "aliases": [
+    "培养分析"
+  ],
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "长期影响属于待检验的解释，接触量与判断相关不等于因果。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅追了几年职场剧，第一次去姐姐公司参观，回来最惊讶的是整层楼连一间能看江景的独立办公室都没有。为什么明知道故事是编的，他还是觉得刚入职的人也该有一张靠窗的大桌子？"
+  },
+  "sections": [
+    {
+      "heading": "虚构故事也有反复出现的背景",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "涵化分析关注长期、大量接触某类媒介呈现，是否可能让人对现实世界的判断渐渐接近屏幕里反复出现的样子。被记住的未必是哪句台词，还可能是某种生活看起来有多常见。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "剧中人物换了好几拨，谈判总在落地窗边，辞职总要收走一箱私人物品。小帅说得出哪段恋情不可信，却从没专门想过那些窗户在普通写字楼里占多大比例。"
+        }
+      ]
+    },
+    {
+      "heading": "一次看完跟几年看惯",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种理论着眼于累积接触和对社会现实的认识。研究时需要弄清内容里反复呈现了什么，再看不同接触程度的人，对现实中的常见程度等问题怎样判断。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "也可能是本来就向往江景办公室的人更爱挑这类剧。同行经验、亲友职业和住在哪座城市都能提供别的线索。一次参观解释不了长期影响。"
+        },
+        {
+          "type": "example",
+          "text": "姐姐指给他看真正靠窗的地方。那儿摆着两台打印机和几盆绿萝。小帅回家再看剧，第一次留意起主角去哪里取打印件。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Media Effects Theories",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s05-02-media-effects-theories.html",
+      "locator": "Cultivation Analysis",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000144",
+      "relation": "contrast",
+      "reason": "议程设置追问什么问题显得重要，涵化分析追问现实在人们眼里是什么样子。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

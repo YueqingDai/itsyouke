@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000148",
+  "revision": 1,
+  "title": "媒介档案研究",
+  "originalTitle": "Archival Research in Media Studies",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "档案提供当时的记录，缺失与留存都需要辨别。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅想给爷爷常去的老电影院做一份片单。翻遍图书馆去年的旧报合订本，唯独三月一场电影都找不到。爷爷却说三月每周都去。为什么两个人核到最后，先找出来的是一张报纸征订广告？"
+  },
+  "sections": [
+    {
+      "heading": "先查当时留下了什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "媒介研究中的档案研究会查阅旧报纸、旧刊物等历史材料，借助当时留下的记录考察过去。今天还能找到的版面，往往也保留着信息当初怎样被编排和传播的线索。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "二月底的电影广告总在最后一版，四月却搬到了中缝。小帅本来按报纸日期逐日翻，后来留意到三月每期的页码都从第四版直接跳到第七版。"
+        }
+      ]
+    },
+    {
+      "heading": "一处空白可以有好几段来历",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "利用过去的出版物研究一段历史，材料来自怎样的刊物、对应哪一段时间，会划定可以回答的问题。报纸有没有预告一场放映，跟电影院那天到底开没开门，也有区别。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "报纸没登、某一版没被保存、检索时漏掉别名，都可能留下同一种空白。反过来，就算有预告，临时取消的放映也未必来得及更正。"
+        },
+        {
+          "type": "example",
+          "text": "征订广告上写着三月起增送周末娱乐专页。管理员听完笑了，起身去找另一本单独装订的册子。爷爷要找的片名就在第一页。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Methods of Researching Media Effects",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s05-03-methods-of-researching-media-e.html",
+      "locator": "Archival Research",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000147",
+      "relation": "contrast",
+      "reason": "内容分析重在如何分类，档案研究还得考虑哪些材料能留到今天。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

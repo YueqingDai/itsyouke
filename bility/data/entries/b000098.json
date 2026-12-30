@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000098",
+  "revision": 1,
+  "title": "参照群体",
+  "originalTitle": "Reference Groups",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "参照作用不要求正式成员身份，公开展示的成绩也未必代表整体。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美第一次跑完五公里，办公室的人都夸她厉害。进了同城跑团的公开频道，翻了几条训练记录，她忽然觉得成绩拿不出手。她连入团申请都没交，怎么已经开始拿这里的规矩给自己打分了？"
+  },
+  "sections": [
+    {
+      "heading": "还没加入，也能当尺子",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一个群体能为人提供评价自己、选择行为和形成期待的标准，社会学把扮演这种角色的群体叫作参照群体。它可以是天天见面的同伴，也可以是一个人希望加入、暂时还不属于的圈子。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "同事拿她跟上个月坐电梯上二楼的那个小美比。跑团里聊的是后半程掉了多少速度。她以前只管跑完，今天头一次翻出手表，把每公里的记录单独点开。"
+        }
+      ]
+    },
+    {
+      "heading": "一把尺子能做两件事",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "有的参照提供比较位置，有的还告诉人哪种行为值得追求。小美可以关心自己的成绩排在哪里，也可能开始学跑团的习惯，把休息日也写进训练日志。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "频道最爱晒成绩的几个人，未必代表整个跑团。拿一块公开留言区当参照，和真正知道这群人的平均水平，本来就需要不同的信息。"
+        },
+        {
+          "type": "example",
+          "text": "后来跑团邀请新成员帮忙带队，要求能陪第一次参加的人慢慢跑完全程。小美看了看那张报名表，头一次觉得自己的速度刚好合适。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Social Groups",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s09-01-social-groups.html",
+      "locator": "Reference Groups",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000097",
+      "relation": "contrast",
+      "reason": "实际一起活动的群体与心中拿来比较的对象可以分开。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000131",
+  "revision": 1,
+  "title": "母系继嗣",
+  "originalTitle": "Matrilineal Descent",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "亲属制度",
+  "evidence": {
+    "status": "contextual",
+    "note": "不由单一继嗣制度推断权力归属或性别地位。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美读一本家族故事，书里孩子都随母亲归入同一支。读到一半，她猜家族开会总该由外婆拍板。翻到下一页，坐在主位的却是外婆的哥哥。为什么按母亲这一边认亲，做决定的还可能是舅舅？"
+  },
+  "sections": [
+    {
+      "heading": "先问哪一支算自己人",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "母系继嗣是一种沿母亲这条线组织亲属归属的方式。这里的母系，回答的是成员资格怎样延续。儿子和女儿都可以属于母亲所在的群体，成员中自然也有男性。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "故事里兄妹俩都在这支家族的名单上。妹妹有了孩子，孩子同样列在这里。哥哥在外地工作，年年回来开会，他在这支家族里的资格并没因为是男性而消失。"
+        }
+      ]
+    },
+    {
+      "heading": "再问谁有权作决定",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "人类学会把继嗣规则跟权威安排分开。母权涉及女性在社会中拥有决策权，母系继嗣本身只说明亲属关系的一种组织方式，不能直接推出具体权力由谁行使。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "舅舅坐上首也可能只是年纪大。真要判断谁能拍板，还得看议题是谁提的，谁能否决，以及决定最后听谁的。席位本身给不了全部答案。"
+        },
+        {
+          "type": "example",
+          "text": "小美往后读，发现那天争的是要不要把老屋租出去。舅舅负责点名，把名字一一读完，才轮到每一户说意见。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Family and Marriage",
+      "url": "https://pressbooks.pub/perspectives/chapter/family-and-marriage/",
+      "locator": "Matrilineal descent and matriarchal authority",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000129",
+      "relation": "contrast",
+      "reason": "婚后靠近谁居住，和沿哪一方确认群体成员资格，是两个问题。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

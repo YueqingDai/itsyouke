@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "b000099",
+  "revision": 1,
+  "title": "二人组与三人组",
+  "originalTitle": "Dyads and Triads",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "群体规模给出结构上的可能性，不能据此预言结盟。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美和室友各养一只猫，客厅窗边留给猫爬架还是晾衣架，争了两星期。空房又租出去一间。新室友也养猫，进门就说想添个吊床。为什么小美忽然觉得，连原先没争议的事也悬了？"
+  },
+  "sections": [
+    {
+      "heading": "两个人没法少数服从多数",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "社会学家齐美尔比较过两人组成的小群体和三人组成的小群体。两个人只有一对关系，双方缺一不可。多一个人，可能单独谈得来的搭档一下子就有三对。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "过去两位室友都想留下客厅的大桌子。现在另外两人常凑在一起吃夜宵，觉得换张靠墙的小方桌，正好能腾出地方摆猫窝。小美第一次成了少数派。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000099-ink.png",
+          "alt": "左侧二人共享一条关系，右侧三人之间可形成三组两两关系。",
+          "caption": "线条只表示可能的配对，三个人中的任何一位都可能居中调解，也可能跟另一位结成同盟。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "同一个人也能当和事佬",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "第三人可以跟其中一方结成联盟，也可以在双方之间调解。还有一处区别藏在退场时。两人组走掉一个就散了，三人组里剩下的两个还能继续搭伙。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这种比较说的是可能出现的关系。租约要是写明改动公用家具得全员同意，两票就换不走一张桌子。养猫的两个人也未必事事合拍。"
+        },
+        {
+          "type": "example",
+          "text": "晾衣架的事最后倒是新室友解决的。她上夜班，白天在家，愿意赶在太阳晒到窗边前把干衣服收进来。谁都没提投票。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Group Dynamics and Behavior",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s09-02-group-dynamics-and-behavior.html",
+      "locator": "The Importance of Group Size · dyad and triad",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000097",
+      "relation": "contrast",
+      "reason": "初级群体看交情深浅，齐美尔则追问多一个人会改变哪些可能性。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

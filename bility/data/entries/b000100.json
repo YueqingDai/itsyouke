@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000100",
+  "revision": 1,
+  "title": "任务型领导与情感型领导",
+  "originalTitle": "Instrumental and Expressive Leadership",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "按群体功能区分领导行为，同一人可兼具两者。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "露营回来，群里要给带队的人送礼物。有人提议送给小帅，车和营位都是他订的。还有一半人坚持送给小美，理由是没有她，车开出城前群就散了。同一趟旅行，为什么大家认的领队是两个人？"
+  },
+  "sections": [
+    {
+      "heading": "谁让车按时出发",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "社会学里有一种分法，按带头的人帮群体解决了什么问题来分。工具性或任务型领导把人手和时间凑到一起，推动大家做成一件事。情感型领导照顾成员的感受，维系彼此的关系。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "出发前一晚，小帅把每家行李的件数填进表格，排好三辆车。有人发现自己连续两次坐最后一排，发了个笑脸，说下回再约吧。表里立刻空出三个座位。"
+        }
+      ]
+    },
+    {
+      "heading": "谁让人愿意坐上车",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "安抚受挫的成员、听清争执的缘由、让落单的人重新参与，都能起到带领群体的作用。一个人可以同时承担两种功能，正式职务也未必能把两件事包圆。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "换座也可能只是为了平衡重量。辨认这两种功能得看当时卡住了什么。单凭谁在群里说话温柔，很难认出谁在照顾关系。"
+        },
+        {
+          "type": "example",
+          "text": "小美私下问了两句才知道，那一家上次坐后排时孩子晕车，怕扫兴一直没说。她约了中途轮换，空出来的三个座位又填上了名字。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Group Dynamics and Behavior",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s09-02-group-dynamics-and-behavior.html",
+      "locator": "Group Leadership and Decision Making",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000099",
+      "relation": "contrast",
+      "reason": "三人组讨论谁能居中调解，领导功能还区分调解与推进任务。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

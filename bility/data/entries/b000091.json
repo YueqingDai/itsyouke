@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000091",
+  "revision": 1,
+  "title": "隐性课程",
+  "originalTitle": "Hidden Curriculum",
+  "aliases": [
+    "潜在课程"
+  ],
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "从学校生活分析价值传递的框架，不由一次课堂表现断定教育效果。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "班级每周都有小组合作课。老师最爱说的词是分工，期末展示却总是拿话筒的孩子上台领奖。第二学期一分组，大家先抢着当汇报员。孩子们到底从上学期学到了什么？"
+  },
+  "sections": [
+    {
+      "heading": "课表之外的课",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "学校除了教授明写在课本和教学目标里的内容，也会经由日常运作传递有关什么值得肯定、怎样与人相处的观念。社会学把这部分学习叫作隐性课程。老师未必专门备过这堂课。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小组里有人联系采访对象，有人校对文字，还有人把断开的录音一段段接好。汇报那天只留了一个上台名额，校刊照片里也只出现了一个名字。后来的孩子从照片里就能找出最容易被看见的那份工作。"
+        }
+      ]
+    },
+    {
+      "heading": "一句话和一套安排",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "奖惩怎样分、谁能发言、时间由谁支配，都可能成为学生反复接触的线索。这些线索可以支持课堂上讲的道理，也可能传出另一层意思。隐性也不意味着一定有害。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "单次争当汇报员还可能源于喜欢说话。要判断安排起了多少作用，可以看同学们怎样谈论这份差事，再观察展示办法换掉后谁愿意接什么活。"
+        },
+        {
+          "type": "example",
+          "text": "这学期老师给作品留了一页片尾名单。放映结束时，后排有人突然指着屏幕说，“原来雨声是拿一把米录的。”负责声音的孩子第一次被全班叫住了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Agents of Socialization",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s07-03-agents-of-socialization.html",
+      "locator": "Schools · hidden curriculum",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000088",
+      "relation": "contrast",
+      "reason": "日常规范可以来自同伴，隐性课程特别关注教学安排怎样传递价值。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

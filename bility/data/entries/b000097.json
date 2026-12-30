@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000097",
+  "revision": 1,
+  "title": "初级群体与次级群体",
+  "originalTitle": "Primary and Secondary Groups",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "两类群体是分析上的区分，群体内部可以存在不同亲疏层次。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "拼车群终于要解散了。公司搬家，五个人以后再也不顺路。群主刚发完最后一笔油费，大家却开始商量周末去哪儿吃饭。每天挤在同一辆车里大半年，究竟什么时候开始，没车可拼也还是想见面？"
+  },
+  "sections": [
+    {
+      "heading": "目的办完以后",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "社会学常把交往持久、感情联系深、彼此了解较多的小群体称为初级群体。围绕特定任务形成、成员主要凭各自职分来往的群体，更接近次级群体。这里的先后没有贵贱之分。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "刚开始大家只报上车地点，谁临时有事，就找人顶那一个空位。半年后，副驾驶的位置还空着，司机却不再发招募消息。他知道那位乘客要送孩子开学，迟几分钟也愿意等。"
+        }
+      ]
+    },
+    {
+      "heading": "同一个群里也能长出另一层关系",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "两种类型描述的是交往的主要性质。为任务碰面的人可能在长期相处中建立私人友谊，规模小也未必自动亲密。一辆四座车能让陌生人坐得很近，却不能保证他们下车后还有联系。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "周末吃一顿散伙饭也可能只是结清人情。后来没有排班、没有油费，谁遇到麻烦还能把人约出来，才会留下更多线索。"
+        },
+        {
+          "type": "example",
+          "text": "搬家三个月以后，群里很久没出现过定位。那天有人突然发了家医院的地址，底下第一条回复还是从前那句，“老地方上车？”"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Social Groups",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s09-01-social-groups.html",
+      "locator": "Primary and Secondary Groups",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000003",
+      "relation": "contrast",
+      "reason": "关系强弱讨论两人之间的联系，群体类型还要看成员为何聚在一起。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

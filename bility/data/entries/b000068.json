@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000068",
+  "revision": 1,
+  "title": "名词的可数性",
+  "originalTitle": "Countability",
+  "disciplines": [
+    "语言学",
+    "语义学"
+  ],
+  "kind": "语言现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "例子限于英语中常见的份量读法。具体一份有多少取决于场合。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "英语课上刚讲过水一般不可数，第二天小美在国外餐厅就听见隔壁桌要了“two waters”。店员连问都没问，拿来两杯水。水什么时候突然变得能数了？"
+  },
+  "sections": [
+    {
+      "heading": "数到二的时候在数什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "英语里，有一类名词通常能直接跟数词组合，也能用复数形式。另一类通常把东西当作连续的材料或总量来谈，想数时常得另找单位。可数性描述的是词在语言里的用法，光看桌上那样东西未必猜得准。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "隔壁桌下单时，店里按杯上水。一声“two waters”，两个人面前就各多了一杯。要是同样一句话出现在按瓶卖水的柜台，递过来的也可能是两瓶，数字依然没变。"
+        }
+      ]
+    },
+    {
+      "heading": "一整个南瓜的去向",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "语境有时也让平常按个数的东西转成材料来理解。教材拿南瓜举例，完好的南瓜能一个个数，打烂之后铺得到处都是，说话人可能只关心地上那一片是什么。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这和东西能不能物理分割没有简单对应关系。两瓶水倒进同一个壶，仍然可以追问原来倒了几瓶。英语里的复数变化，也不宜照搬成所有语言的判断方法。"
+        },
+        {
+          "type": "example",
+          "text": "甜品上桌，店员问还要不要水。小美这回听见邻桌只说再添一点。桌上还是那两个杯子，客人此刻关心的换成了水量。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 7.7 Countability",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/7-7-countability/",
+      "locator": "7.7 Countability 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000066",
+      "relation": "contrast",
+      "reason": "典型性涉及类别成员，可数性关心一句话里把什么当作一份。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

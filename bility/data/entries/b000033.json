@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "b000033",
-  "revision": 1,
+  "revision": 5,
   "title": "城市热岛",
   "originalTitle": "Urban Heat Island",
   "aliases": [
@@ -30,7 +30,7 @@
   },
   "intro": {
     "type": "example",
-    "text": "夏夜十点，骑车从河边的苗圃回家。过了高架，进入两侧都是楼房的老商业街，迎面吹来的风像刚关火的烤箱。明明太阳已经落下去好几个钟头了。"
+    "text": "小帅晚上骑车回家，过桥前还觉得短袖有点凉，拐进老商业街，衣服又贴到了背上。等红灯时，外卖小哥往后退了两米，躲开空调的热风。可一路骑过几排早就关门的店，还是热。太阳都落山好几个钟头了，街上怎么还在往外冒热气？"
   },
   "sections": [
     {
@@ -49,7 +49,7 @@
         },
         {
           "type": "editorial",
-          "text": "要让骑车人沿路的感受变成可以比较的数字，可以在苗圃和商业街各放一支同样的温度计，离地一样高，避开直射阳光和空调排风口，同时记录一个昼夜。这样能把地点的差异和骑车路上时间流逝的影响拆开一些。"
+          "text": "红灯还没变，车往后挪一点就没那么热了。这股风显然代表不了整条街。要知道商业街是不是整夜都比桥外的郊区热，得避开排风口，挑离地高度相近的位置，两边同时记温度。骑车一路过来，地点在变，天也一直在变凉。"
         }
       ]
     },
@@ -85,14 +85,14 @@
       "paragraphs": [
         {
           "type": "editorial",
-          "text": "假设一张卫星热图显示，厂房的深色屋顶比附近草地高出十几度。行人看到的气温预报却只有一两度的差距。两幅图完全可能都测得很准。一幅看的是材料表面，一幅关心人在地面附近呼吸的空气。",
+          "text": "居民群里有人贴了张卫星热图。厂房屋顶红得发紫，比旁边的草地热十几度。另一个人截了天气预报，说两边明明只差一两度。这两个读数倒有可能都准。前一张图看的是屋顶和草地表面，后一张看的是近地面的空气。",
           "sourceIds": [
             "s1"
           ]
         },
         {
           "type": "editorial",
-          "text": "因此，想知道街角新种的树有没有改善候车体验，除了观察屋顶和路面的颜色，还要走到站牌旁边，看看乘客等车时能不能真正站进阴影里。"
+          "text": "对停在路口的人来说，整片街区夜里能不能凉下来，和眼下这个红灯该停在哪儿，是两个尺度的问题。热图上很难认出那台空调的出风口，小哥却知道往后退两米。"
         }
       ]
     }
@@ -102,7 +102,7 @@
       "id": "s1",
       "role": "reference",
       "citation": "Urban Heat Islands - Earth Observatory Kids",
-      "url": "https://earthobservatory.nasa.gov/blogs/eokids/wp-content/uploads/sites/6/2018/08/EOKids_201701_UHI.pdf#page=4",
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/eokids/wp-content/uploads/sites/6/2018/08/EOKids_201701_UHI.pdf#page=4",
       "locator": "NASA Earth Observatory Kids 文章中石材和路面蓄热、地面与空气温度的段落。",
       "access": "excerpt"
     },

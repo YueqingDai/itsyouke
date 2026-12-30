@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000086",
+  "revision": 1,
+  "title": "词义扩大与缩小",
+  "originalTitle": "Semantic Broadening and Narrowing",
+  "disciplines": [
+    "语言学",
+    "认知科学"
+  ],
+  "kind": "语言现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "两个英语词说明范围变化的方向，并非所有历史词义关系都能排成包含关系。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美把“火车到站了”译成英文，老师提了一句，如今能说火车 arrive，这个词早年却跟坐船上岸有关。火车当然没长出船桨。一个旧词是怎么把后来才有的交通工具也装进去的？"
+  },
+  "sections": [
+    {
+      "heading": "把上岸那一条拿掉",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一个词原来只适用于某类情形，后来适用的范围扩大，旧的情形也仍然算数，这种变化叫词义扩大。判断时得看先后两批用法究竟能指哪些事情，不能只盯字母有没有变化。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "轮船开到港口可以说抵达，火车停在站台同样可以，客人走到门口也行。把这几件事放在一起，保留下来的是到了目的地。至于水路、岸边和漫长的航行，已经不必场场都有。"
+        }
+      ]
+    },
+    {
+      "heading": "也有词慢慢收小了",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "英语 arrive 的早期形式借自法语，曾指长途海上航行后抵达陆地。反过来，如今指鹿的 deer，早期对应的词曾有宽得多的动物指称范围。原来的大圈逐渐缩小，叫词义缩小。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这类方向得靠不同时代的用例来辨认。某位旅客单独用了一次夸张的比喻，还看不出整个语言社群会不会沿用。"
+        },
+        {
+          "type": "example",
+          "text": "老师接着问，船今天到了岸还能不能用 arrive。小美点点头。老用法还坐在原来的位子上，只是旁边已经坐满了新乘客。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 14.6 Semantic change",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/14-6-semantic-change/",
+      "locator": "14.6 Semantic change 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000081",
+      "relation": "contrast",
+      "reason": "儿童早期的范围变化发生在个人学习中，历史词义变化要看一代代人的用法。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

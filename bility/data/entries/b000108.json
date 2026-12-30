@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000108",
+  "revision": 1,
+  "title": "期望理论",
+  "originalTitle": "Expectancy Theory",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "动机理论讨论主观判断，不能从缺席直接诊断原因。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "咖啡店办拉花比赛，冠军能去外地参加三天培训。店长把奖品从普通车票换成了商务座，报名表还是空着。为什么三位最有希望拿奖的店员，看完海报都把笔放了回去？"
+  },
+  "sections": [
+    {
+      "heading": "练了能不能赢",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "期望理论把行动前的盘算拆成几道问题。多花力气能不能让表现变好，表现好了能不能换来承诺的结果，那个结果对当事人究竟有多大吸引力。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "第一位店员值晚班，每晚只剩清洗机器的时间，觉得再挤十分钟也练不到比赛水平。第二位去年拿过第一，后来因为店里缺人，最终去培训的是排得开班的同事。"
+        }
+      ]
+    },
+    {
+      "heading": "赢了又怎样",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这些判断彼此牵连。相信努力有用的人，仍可能因为不信结果能兑现而停手。即便前两关都过了，奖励对个人的价值很低，也会削弱为它投入的动力。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "报名还有别的理由。有人喜欢现场较量，光是能跟高手同台就值得练习。只看奖品价格，很难推断每个人把什么算作回报。"
+        },
+        {
+          "type": "example",
+          "text": "第三位刚把周末的亲子活动排满，出差还得另找人接孩子。店长说车程能再缩短一小时，她关心的却是获奖以后，能不能只领证书留在本地。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Process-Based Theories",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s09-03-process-based-theories.html",
+      "locator": "Expectancy Theory · expectancy, instrumentality and valence",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000105",
+      "relation": "contrast",
+      "reason": "心理契约看相信对方承诺了什么，期望理论还要看那份回报值不值得争取。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

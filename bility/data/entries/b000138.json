@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000138",
+  "revision": 1,
+  "title": "通过仪式与强化仪式",
+  "originalTitle": "Rites of Passage and Rites of Intensification",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "文化人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "两种仪式功能可重叠，具体含义需结合参与者的实践。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "毕业班上台领证，台下坐着六十年前毕业的老校友。轮到唱校歌，那几排老人比台上的学生还激动。为什么一场专门给毕业生办的典礼，每年都有一群早已毕业的人赶回来参加？"
+  },
+  "sections": [
+    {
+      "heading": "台上有人跨过一道门槛",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "人类学把标记人生阶段转换的典礼称为通过仪式。婚礼、成年礼以及某些毕业典礼都可以从这里理解。重要的是参与者在群体中被承认的身份有了变化。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美上个月就交完论文，借书证也停用了。直到主持人请新一届校友起立，她才慢半拍地跟着站起来。这个称呼过去一直指坐在礼堂后面那些人。"
+        }
+      ]
+    },
+    {
+      "heading": "台下的人又聚到了一起",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "强化仪式的作用在于把共同体成员重新聚拢，有时出现在危机之后。同一场活动可以兼有两种作用，一边送一批人进入新阶段，一边让分散多年的成员重新确认联系。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "有的学校直接寄出证书，资格一样能生效。分析仪式时关注的是人们怎样公开标记变化，以及哪些人借这个机会再次聚在一起。"
+        },
+        {
+          "type": "example",
+          "text": "散场时老校友把一张合影发进群里，往年只有老人认得的那面旗子下，今年多了几十张新面孔。小美也在里面，手里还攥着刚摘下的帽子。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Religion",
+      "url": "https://pressbooks.pub/perspectives/chapter/religion/",
+      "locator": "Glossary · Rite of passage and Rite of intensification",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000092",
+      "relation": "contrast",
+      "reason": "学习新角色需要时间，仪式可以标出身份转变的时刻。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000140",
+  "revision": 1,
+  "title": "集体欢腾",
+  "originalTitle": "Collective Effervescence",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "文化人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "概念用于解释共享的集体体验，个体感受可能不同。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "散场的灯已经亮了，音响也关了。看台上有人起了个头，几千人接着喊出一位老球员的名字。小美平常连球队名单都认不齐，那一刻却跟着掉了眼泪。为什么第二天重看录像，只觉得手机收音有点破？"
+  },
+  "sections": [
+    {
+      "heading": "那阵激动从人群中间冒出来",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "涂尔干用集体欢腾描述人们分享想法和情绪时涌起的强烈感受。群体共同参与一件有意义的事，可能放大其中的情感分量，带来平时少有的激动甚至敬畏。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "那是球员退役前最后一次绕场。小美刚进场时还在回消息，等前一排老人把褪色的围巾高高举起，她也腾出双手，跟着身旁的人一拍一拍地鼓掌。"
+        }
+      ]
+    },
+    {
+      "heading": "录像里少了一个正在回应的人",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种解释重视参与者共享的注意和情绪。身处其中时，每个人的反应也是旁人正在经历的一部分。把现场声音录下来，可以保存喊了什么，却很难原样留下彼此响应的过程。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "拥挤、音量大也会使人激动。有的观众忙着找出口，有的人只想赶最后一班车，共处一地不等于每个人都体验到了同一种心情。"
+        },
+        {
+          "type": "example",
+          "text": "回程地铁上，隔壁车厢传来一声熟悉的呼喊。小美抬起头，对面一个陌生人已经把手举到半空，等着下一拍。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Religion",
+      "url": "https://pressbooks.pub/perspectives/chapter/religion/",
+      "locator": "Durkheim · collective effervescence",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000138",
+      "relation": "contrast",
+      "reason": "强化仪式关注群体联系，集体欢腾描述共同参与时涌起的情绪。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

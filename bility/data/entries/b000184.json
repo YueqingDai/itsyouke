@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000184",
+  "revision": 1,
+  "title": "聚合效度与区分效度",
+  "originalTitle": "Convergent and Discriminant Validity",
+  "aliases": [
+    "收敛效度"
+  ],
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "测量方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "两类效度证据都依赖预先说明的理论关系。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "社团做了一份“独处偏好”小测，发现得分高的同学往往也喜欢一个人旅行。出题的人挺高兴，直到有人把题目里的“独处”全换成“省钱”，念起来居然也很顺。为什么验证一份测验，有时还得找另一件事来划清界线？"
+  },
+  "sections": [
+    {
+      "heading": "该碰头的地方能不能碰头",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "聚合效度关心一种测量跟其他测量同一概念的方法是否表现出预期的联系。若两套方法确实都触到了相同的特征，结果理应在一定程度上相互呼应。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美翻出题目，“周末更喜欢在家看电影还是跟朋友出去聚餐”。选前一项可以是喜欢安静，也可以是月底刚交了房租。连独自旅行都可能只是为了搭上一班便宜的车。"
+        }
+      ]
+    },
+    {
+      "heading": "该分开的地方能不能分开",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "区分效度要求分数能够跟理论上不同的特征区分开。若原本预期关系很弱的两项测量却几乎分不出彼此，就有必要重新检查题目到底抓住了哪种差别。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "不同的特征在真实生活里也可能有关联，无须强求毫无关系。哪些结果该接近、哪些该分开，需要在看见分数以前就说出理由。"
+        },
+        {
+          "type": "example",
+          "text": "社团后来添了一道题。两张已经付过钱的展览票，可以约人同行，也可以分两天独自去。大家第一次认真讨论，票价究竟混进了多少道题。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Reliability and Validity of Measurement",
+      "url": "https://opentextbc.ca/researchmethods/chapter/reliability-and-validity-of-measurement/",
+      "locator": "Convergent and Discriminant Validity",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000182",
+      "relation": "contrast",
+      "reason": "要解释分数代表什么，既要看它跟谁接近，也要看能否跟别的特征分开。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

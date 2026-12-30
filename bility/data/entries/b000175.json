@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "b000175",
+  "revision": 1,
+  "title": "买方垄断",
+  "originalTitle": "Monopsony",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场结构与行为",
+  "evidence": {
+    "status": "contextual",
+    "note": "严格模型需要界定市场内的唯一买家，示例未判断真实行业。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "镇上每天都有十几辆车拉着鲜奶出门，路口热闹得像赶集。小美以为奶农能挨家问价，跟车走了一趟才发现，所有车最后排在同一座厂房门口。为什么卖东西的人这么多，谈价时还得看一家公司的脸色？"
+  },
+  "sections": [
+    {
+      "heading": "只有一方能买走",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "当一种投入品在相关市场里只有一个买家，经济学称为买方垄断。通常说的卖方垄断是一家向许多顾客供应，这里则是许多供货者面对同一个采购方。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "附近几家奶站各有招牌，收购合同落款却全是同一家工厂。更远的厂要多跑几小时，现有的冷藏车当天赶不回来。奶农一早问到的几个报价，最后都指向同一张表。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000175-ink.png",
+          "alt": "上排一家店向多人供货，下排多名供货者将商品送往同一家店。",
+          "caption": "箭头表示货物的去向。上排只有一个卖家，下排只有一个买家，人数仅作举例。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "先找得到别的去处吗",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "面对许多彼此竞争的买家，供货者可能把货卖给出价更高的一方。只剩一家采购时，买家改变收购量就有可能影响买到这些货所需支付的价格，谈判位置也随之改变。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "十几辆车今天开到同一个门口，也许只是这家当天开价最高。能否长期转供外地、改作别的产品，都会改变市场边界。买家很大跟买家唯一仍有距离。"
+        },
+        {
+          "type": "example",
+          "text": "小美回程时碰见一辆新冷藏车。奶农围着车主打听的第一件事，就是沿这条路再往前开，能不能赶上隔壁县的收奶时间。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Price-Setting Buyers: The Case of Monopsony",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s17-01-price-setting-buyers-the-case-.html",
+      "locator": "Monopsony in factor markets",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000170",
+      "relation": "contrast",
+      "reason": "自然垄断问一家供应是否更省成本，买方垄断把视线转到谁在收购。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

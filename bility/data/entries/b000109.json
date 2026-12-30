@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000109",
+  "revision": 1,
+  "title": "工作扩大化与丰富化",
+  "originalTitle": "Job Enlargement and Job Enrichment",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "工作设计与评价",
+  "evidence": {
+    "status": "contextual",
+    "note": "概念区分工作改变的方式，不能据此断定员工更满意。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "面包店给两名学徒升了级。小帅除了装袋，还得切片、贴签、盘点。小美仍只管装袋，遇上刚出炉的面包却可以自己决定晚点封口。为什么小帅看完两份新分工，觉得升上去的只有小美？"
+  },
+  "sections": [
+    {
+      "heading": "多做几样，还是多拿一个主意",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "工作设计里，扩大化指把更多种任务放进一个岗位，丰富化则增加员工对工作方式的控制。还有一种轮岗，隔一段时间换个位置，原来的活儿有人接走。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假如小帅这周切片，下周去前台收钱，刀交给下一位学徒，这就更接近轮岗。现在收摊前得把三样工具全洗了，碰上客人想切厚一点，仍要走到后厨问师傅。"
+        }
+      ]
+    },
+    {
+      "heading": "多出来的到底是什么",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "增加任务种类有机会减少重复感，但把几样同样简单的动作捆在一起，也可能让人觉得只是添了负担。丰富化的关键在于承担更多判断和安排工作的责任。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "两种变化可以一起发生。要是切片厚度、装袋顺序都能由小帅跟顾客商量，他的岗位既多了内容，也多了裁量空间。"
+        },
+        {
+          "type": "example",
+          "text": "星期天有人来买一整袋面包去野餐。小美按客人出发的时间给袋子留了口。小帅站在切片机前，手里举着样片，等师傅从楼上下来点头。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Motivating Employees Through Job Design",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s10-02-motivating-employees-through-j.html",
+      "locator": "Rotation, Job Enlargement, and Enrichment",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000104",
+      "relation": "contrast",
+      "reason": "同一份岗位说明里的变化，可能增加任务种类，也可能多给一点决定权。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

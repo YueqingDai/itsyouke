@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000198",
+  "revision": 1,
+  "title": "中断时间序列设计",
+  "originalTitle": "Interrupted Time-Series Design",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "研究设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "准实验设计有助于辨别原有趋势，不能自动排除同期变化。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小区在电梯口贴了取件提醒。月底一看，快递柜里的过夜包裹比上月少了一半。小帅正准备给海报设计师报喜，管理员却把三个月的交班本摊在桌上。为什么多翻了几页旧账，这张海报就没那么神了？"
+  },
+  "sections": [
+    {
+      "heading": "改变发生以前，数字往哪儿走",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "中断时间序列设计在一项措施实施前后，按一定间隔反复记录同一个结果。中断指原有过程遇到一个明确的变化点。记录反而要尽量连贯，才能比较前后的走向。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "交班本上每天夜里十二点都记着剩余件数。早在海报贴上前三周，过夜包裹就已经一周比一周少。原来小区对面的代收点重新开门，陆续有人改了收件地址。"
+        }
+      ]
+    },
+    {
+      "heading": "少了一半还要跟哪一天比",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "连续的记录有机会看出措施开始时是否突然跳到另一个水平，或者此后的变化速度是否不同。只拿前后各一次测量，原先就在延续的趋势和新出现的转折很容易混在一起。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若贴海报当天快递柜也换了收费规则，哪怕记录恰好从那天开始急降，仍难把两种改变分开。周末和节假日还可能让数字周期性起伏。"
+        },
+        {
+          "type": "example",
+          "text": "管理员在交班本上给贴海报的那天夹了一枚书签。现在大家翻到那里，先往前连读几页，再翻到后面。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Quasi-Experimental Research",
+      "url": "https://opentextbc.ca/researchmethods/chapter/quasi-experimental-research/",
+      "locator": "Interrupted Time-Series Designs",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000185",
+      "relation": "contrast",
+      "reason": "混淆可能来自同期事件，多看改变前后的走势能排查一部分替代解释。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

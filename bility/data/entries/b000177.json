@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000177",
+  "revision": 1,
+  "title": "公共品与搭便车",
+  "originalTitle": "Public Goods and Free Riding",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "经济学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "按纯公共品的理想条件分析，现实物品可能只部分符合。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "巷子里想给拐角装盏灯，挨户问起来，人人都说夜里太黑。等到凑钱，十几个人只转来三笔。为什么一盏每天都有人盼着亮起来的灯，放到一家一户单独买，反倒差点买不成？"
+  },
+  "sections": [
+    {
+      "heading": "很难只照亮付钱的脚步",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "经济学讨论纯公共品时，常看两点。把没付钱的人排除在外代价很高，已经提供以后，多一个人享用又几乎不增加成本，也不挤掉别人的那一份。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "拐角这盏灯装起来，十个人一起经过，灯泡用的电跟只有一个人时差不多。若要辨认每个过路人交没交钱，再决定亮不亮，光安排这件事就比灯贵。"
+        }
+      ]
+    },
+    {
+      "heading": "每家都可以再等一下",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "即便愿意享用，只要别人出了钱，没出钱的人也能受益。这给了人们搭便车的动机，结果可能是大家从中得到的好处合起来很大，自愿凑到的钱却不够。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "公共厕所的隔间有人在用，后来者就要等。名字里同样带个公字，使用条件却有区别。凑款少也可能是大家不信任报价，不能据此认定哪一户在占便宜。"
+        },
+        {
+          "type": "example",
+          "text": "后来三家先垫了钱。灯亮的第一晚，最早从下面走过的，恰好是每天去隔壁街送报、从没进过住户群的人。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Market Failure",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s09-03-market-failure.html",
+      "locator": "Public Goods and Free Riders",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000176",
+      "relation": "contrast",
+      "reason": "外部性关心旁人受什么影响，公共品还要看多一个人使用会不会挤掉别人。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

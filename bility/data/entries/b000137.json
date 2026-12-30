@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000137",
+  "revision": 1,
+  "title": "延迟回报型生计",
+  "originalTitle": "Delayed Return System",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "经济人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "概念用于比较食物获取方式，阳台种植只说明时间关系。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "阳台上的第一把豆角刚够炒半盘。小帅端着盘子给室友看，室友还惦记着三个月前搬上六楼的那袋土。为什么菜一顿就能吃完，一家人的周末却早在开花前就被它排好了？"
+  },
+  "sections": [
+    {
+      "heading": "饭还没影，活儿已经开始",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "生计研究里，延迟回报系统指需要在一段时间里持续投入劳动，过后才拿到食物的获取方式。种植是容易理解的例子，整地、播种和照看都发生在收成到手之前。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "播下种子那周，两个人还打算轮流出门旅行。等藤蔓爬过栏杆，谁去扶架、谁来浇水都得提前交接。菜还不能摘，倒是先跟邻居约了两次上门照料。"
+        }
+      ]
+    },
+    {
+      "heading": "把等待放回生产里",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种区分关注劳动安排跟获得食物之间的时间关系。今天就能买到一把豆角，描述的是顾客的经历。把视线移到种植的人那边，同一把菜对应的投入早就开始了。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "买来熟食放到第二天再吃也等了一晚，等待却发生在食物已经到手以后。用一盆菜作例子，也不足以给整户人家的生计方式定性。"
+        },
+        {
+          "type": "example",
+          "text": "第二次收豆角时，小帅把第一把送到了隔壁。邻居接过来问的第一件事，是下个月两个人还打不打算同时出门。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Subsistence",
+      "url": "https://pressbooks.pub/perspectives/chapter/subsistence/",
+      "locator": "Glossary · Delayed Return System",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000135",
+      "relation": "contrast",
+      "reason": "商品链追踪食物经过的环节，生计研究还会看劳动与获得食物隔了多久。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

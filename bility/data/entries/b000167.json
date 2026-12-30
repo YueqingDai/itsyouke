@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000167",
+  "revision": 1,
+  "title": "固定成本与可变成本",
+  "originalTitle": "Fixed and Variable Costs",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "生产与成本概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "成本分类与时间范围、产量范围和约定有关。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美租了台照片打印机摆摊。下雨那天一张都没卖，月底租金照扣。隔壁摊主也租了同款机器，那天却一分钱都没花。为什么连机器型号都一样，两本账上“租金”放的位置却不同？"
+  },
+  "sections": [
+    {
+      "heading": "先看多打一张会不会多收钱",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在给定的一段时间和生产范围里，固定成本不随产量改变，可变成本则跟使用的可变投入有关，会随产量变化。判断一笔费用属于哪一类，得先知道它是按什么收的。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美签的是包月，打零张和两百张都付同一笔设备费。隔壁按出片数结算，每打出一张才计一次费。两人拿到的发票都只写着设备租赁。"
+        }
+      ]
+    },
+    {
+      "heading": "摊到每张上又是另一回事",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "固定总额不变，分到每件产品上的平均固定成本会随产量增加而下降。短期内锁定的费用，等到合约期满、可以换设备时，也可能重新成为能调整的项目。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "套餐若包含保底月费，超过一百张又另收费，一张账单就同时装进两种成分。固定还不等于永远拿不回来，提前退租能退多少另看约定。"
+        },
+        {
+          "type": "example",
+          "text": "下个集市开始前，隔壁摊主来打听包月的价钱。他接了个班级合照订单，这次最关心的是印到第三百张时还会不会加钱。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Production Choices and Costs: The Short Run",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s11-01-production-choices-and-costs-t.html",
+      "locator": "Fixed and Variable Costs",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000019",
+      "relation": "contrast",
+      "reason": "固定成本看费用随产量怎样变，沉没成本看一笔付出还能否收回。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

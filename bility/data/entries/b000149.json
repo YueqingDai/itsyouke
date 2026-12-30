@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "b000149",
+  "revision": 1,
+  "title": "倒金字塔写作",
+  "originalTitle": "Inverted Pyramid Style",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "常用于消息写作，重要性取决于报道目的和必要限定。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美替社区报写停水通知，从十年前埋下的旧水管讲起。编辑看完，把最后一段整块搬到了开头。临印刷时又说版面只够一半，直接从底下删。为什么一篇稿子挨了两刀，反倒少了好几个问时间的电话？"
+  },
+  "sections": [
+    {
+      "heading": "把最不能丢的先交出去",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "新闻写作里的倒金字塔结构，把最重要的事实放进开头的导语，再按重要程度递减安排其余信息。谁受到影响、发生了什么、何时何地发生，都可能需要优先交代。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "原稿第一句是水管铺设的年份。改完以后，第一句写清周五晚上八点到十点，三号楼和四号楼停水。住在隔壁的读者扫一眼，就知道不用再接着往下找楼号。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000149-ink.png",
+          "alt": "三层倒三角从上往下分别标出核心事实、细节和背景。",
+          "caption": "示例按重要程度从上到下排。宽度表示优先次序，跟各部分字数无关。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "版面从底下变短",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "要闻放在前面，读者可以提早抓到重点，编辑临时缩短篇幅时也比较容易从末尾删去次要材料。倒过来的形状强调信息的优先次序，各段的实际长度可以很不一样。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "有些背景会直接改变读者对事实的理解。譬如只有高层停水，这个限制一旦被剪掉，楼号写得再醒目也会误导。写故事时还可能故意把答案留在结尾。"
+        },
+        {
+          "type": "example",
+          "text": "最后被删掉的是旧水管当年怎么运进小区。编辑把那段留下，约小美下期单写一篇老街故事。这一回开头还可以从十年前写起。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Different Styles and Models of Journalism",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s07-02-different-styles-and-models-of.html",
+      "locator": "The Inverted Pyramid Style",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000144",
+      "relation": "contrast",
+      "reason": "议程设置看许多报道把什么推到前面，倒金字塔安排一篇报道内部的先后。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

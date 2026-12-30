@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000171",
+  "revision": 1,
+  "title": "垄断竞争",
+  "originalTitle": "Monopolistic Competition",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场结构与行为",
+  "evidence": {
+    "status": "contextual",
+    "note": "垄断竞争是有明确前提的市场模型，门店数量只是线索。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "车站附近有七家理发店，团购价从二十多元排到六十多元。小帅偏要过两个红绿灯去最贵的那家，原因只有一句，坐下以后不用说话。为什么明明隔几步就有竞争对手，理发店还能各收各的价？"
+  },
+  "sections": [
+    {
+      "heading": "看着差不多，换一家却有点麻烦",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "垄断竞争模型描述许多商家出售相似又有差别的产品，进入和退出相对容易的市场。差别可以来自质量、地点、口碑和服务体验，让一家店拥有一定的定价空间。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "原来的理发师知道小帅戴眼镜，鬓角留多长不会扎到镜腿。换一家店就要重新比画，剪完还得戴上眼镜试一试。小帅愿意多花的钱里，有一部分买的是省掉这几句话。"
+        }
+      ]
+    },
+    {
+      "heading": "价格也不能随便开",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "产品差异能减弱顾客立刻换店的意愿，附近的替代选项却仍然存在。若经营这类服务能持续带来可观收益，新店也可能加入，分走原来属于老店的顾客。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "街上招牌多，不代表背后有很多独立商家。若七家都由同一个人定价，或能开店的名额极难拿到，模型的前提就得重新检查。"
+        },
+        {
+          "type": "example",
+          "text": "后来理发师换了工作地点。小帅对着新地址看了很久，多走两条街可以，换两趟公交就得重新算算了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Monopolistic Competition: Competition Among Many",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s14-01-monopolistic-competition-compe.html",
+      "locator": "Monopolistic competition and product differentiation",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000169",
+      "relation": "contrast",
+      "reason": "进出一个市场可以相对容易，店家仍可能靠差异留住一部分顾客。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

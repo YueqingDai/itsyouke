@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "b000118",
+  "revision": 1,
+  "title": "任务相互依赖",
+  "originalTitle": "Task Interdependence",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "类型按工作依赖方式划分，示意只比较其中两种。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "三个人做一本毕业纪念册。小帅写好文字，交给小美排版，最后请班长校对。班长只改了一个地名，文件却在群里来回传了十几趟。为什么一条排得好好的流水线忽然跑起了回头路？"
+  },
+  "sections": [
+    {
+      "heading": "稿子交出去以后还回不回来",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "任务相互依赖看成员完成手头工作时需要怎样用到别人的成果。各人写一篇再合订，属于汇总式。上一位的成品交给下一位继续做，就有了顺序上的依赖。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "原计划每个版面留四百字，照片贴在右下角，终校只核名字。班长发现老校区已经改名，担心学弟学妹找不到地方，提议把新旧地名都印上去。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000118-ink.png",
+          "alt": "同样三份稿件，上排箭头只朝后，下排箭头可以来回。",
+          "caption": "按顺序交稿时，上一步完成后轮到下一位。需要往返协作时，排好的版面还会送回去改稿。",
+          "sourceId": "s1",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。"
+        }
+      ]
+    },
+    {
+      "heading": "多出来的一行把稿子送回原处",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在相互往返的协作里，一个人的修改会让同伴重新调整，同伴的新成果又反过来改变前一个人的任务。团队需要在进行中协调，光定好一次交件时间可能不够。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "文件传了很多次也可能只是有人打不开附件。要看往返的内容有没有改变彼此接下来做的事。一份纪念册里，不同页面还可以各用各的办法。"
+        },
+        {
+          "type": "example",
+          "text": "新地名挤掉一行，照片下的人名被推到下一页。小美请小帅删句子，小帅舍不得那句校歌，又把问题送了回来，照片能不能往上裁一点？"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Understanding Team Design Characteristics",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s13-03-understanding-team-design-char.html",
+      "locator": "Team Tasks · task interdependence",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000100",
+      "relation": "contrast",
+      "reason": "任务怎样接在一起，影响带队的人需要协调哪些交接。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

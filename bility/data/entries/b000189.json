@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000189",
+  "revision": 1,
+  "title": "预试",
+  "originalTitle": "Pilot Testing",
+  "aliases": [
+    "预测试"
+  ],
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "实验设计",
+  "evidence": {
+    "status": "contextual",
+    "note": "预试用于排查程序问题，不能单凭小样本判定效果。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "听力小测正式开始前，老师先找三个人走了一遍流程。三个人全对，老师却把正式测试推迟了两天。为什么一次满分率百分之百的试跑，反而证明这套题还不能拿去用？"
+  },
+  "sections": [
+    {
+      "heading": "先让流程完整走一遍",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "预试是在正式研究之前进行的小规模试跑。它主要用来检查新程序能否按计划运行，说明听不听得懂、材料能不能正常呈现、设备有没有意外提示，都可以在这时暴露出来。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "每题播两段录音，参加者要判断哪段有门铃声。小美摘下耳机以后问，带铃声的文件为什么总比另一段长。老师一看屏幕，进度条旁边清清楚楚写着时长。"
+        }
+      ]
+    },
+    {
+      "heading": "做对了也要问怎么做的",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "预试可以让研究者从参与者的实际操作和反馈里发现问题，赶在正式收集资料前调整。能否顺利完成任务是一层，完成时用的究竟是不是预想的办法，又是一层。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "三个人碰巧全对未必说明有漏洞。若他们熟悉录音设备，也可能真听出了区别。小规模试跑同样很难估计以后所有参加者的正确率。"
+        },
+        {
+          "type": "example",
+          "text": "第二天老师关掉了时长显示，又请人把耳机音量调到零。那位只看一眼就敢点答案的同学，这回把鼠标在两个按钮之间挪了很久。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Conducting Experiments",
+      "url": "https://opentextbc.ca/researchmethods/chapter/conducting-experiments/",
+      "locator": "Pilot Testing",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000188",
+      "relation": "contrast",
+      "reason": "控制实验者的提示之外，预演还会暴露流程本身的麻烦。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

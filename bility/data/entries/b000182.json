@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000182",
+  "revision": 1,
+  "title": "信度与效度",
+  "originalTitle": "Reliability and Validity",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "测量方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "信度和效度涉及不同证据，要结合测量对象与用途判断。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "培训班想找出最擅长跟客人解释问题的店员，考核办法是五分钟内打完一段说明书。连考三周，前三名纹丝不动。为什么榜单稳得让人放心，真要派人去接投诉时，店长还是把它扣在了桌上？"
+  },
+  "sections": [
+    {
+      "heading": "每次都差不多说明什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "信度关心测量结果的一致性。对于预期短时间内相对稳定的特征，可以让同一批人隔一段时间再测，观察两回结果是否一致。效度则关心分数在多大程度上代表原本想测的东西。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "前三名都很熟悉键盘。换一段长度接近的文字，几位店员仍然能抢先打完。可客人问起说明书里的那句“视情况处理”，接待的人还得弄清对方究竟碰到了什么情况。"
+        }
+      ]
+    },
+    {
+      "heading": "稳定地测到另一件事",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "较好的一致性无法单独证明测量有效。判断一种分数能否代表目标能力，还可以检查任务有没有覆盖关键内容，或者跟理论上该有关的外部表现是否相符。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若岗位专门负责把录音快速转成文字，打字表现就更贴近任务。另一方面，同一个人刚接受过训练，复测成绩变了，也可能是能力真有变化。"
+        },
+        {
+          "type": "example",
+          "text": "店长翻过榜单，在背面写下了投诉电话里最常出现的三个问题。下一轮试岗，第一题连键盘都没用上。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Reliability and Validity of Measurement",
+      "url": "https://opentextbc.ca/researchmethods/chapter/reliability-and-validity-of-measurement/",
+      "locator": "Reliability and Validity",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000181",
+      "relation": "contrast",
+      "reason": "先把测法说清，才能再问同样测稳不稳、结果到底代表什么。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000145",
+  "revision": 1,
+  "title": "使用与满足理论",
+  "originalTitle": "Uses and Gratifications Theory",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介研究概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "理论强调主动使用的一面，不能假定每次播放都有明确意图。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "一档两小时的闲聊节目，小美每期从头听到尾。朋友约她去参加节目问答，她连两位主持人的姓都说反了。为什么一个从不跳过片头、连广告都听完的老听众，答题还比不过刚听了十分钟的人？"
+  },
+  "sections": [
+    {
+      "heading": "打开节目的那一刻在找什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "使用与满足理论从受众的需要出发，研究人们怎样选择和使用媒介来满足某些愿望。获得消息只是可能的用途之一，消磨时间、找谈资或感到有人陪伴，也能让人打开同一档节目。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美一个人住，回家先开音箱，然后去淘米、切菜、收衣服。主持人聊到一半大笑，她才发现锅里的水开了。要是那天朋友过来吃饭，音箱多半一晚都没开。"
+        }
+      ]
+    },
+    {
+      "heading": "听完只是一个动作",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在这条研究思路里，同样的内容可以服务不同需要，同一种需要也可能通过不同媒介得到满足。比较人们为什么选择以及怎样使用，有时比单看收听时长更接近问题。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "自动连播也能留下整晚的播放记录。一个人事后说出的理由未必完整，动机还可能在中途改变。起初为了学菜，后来只想听熟悉的声音，也说得通。"
+        },
+        {
+          "type": "example",
+          "text": "节目停更那周，小美试了几档讲菜谱的短节目，最后留下的是一段很长的茶馆闲谈。开头足足两分钟，只有人拖椅子倒茶。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Media Effects Theories",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s05-02-media-effects-theories.html",
+      "locator": "Uses and Gratifications Theory",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000144",
+      "relation": "contrast",
+      "reason": "议程设置从报道的突出程度切入，这里先问受众带着什么需要打开节目。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

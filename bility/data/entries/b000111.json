@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000111",
+  "revision": 1,
+  "title": "多源反馈",
+  "originalTitle": "360-Degree Feedback",
+  "aliases": [
+    "三百六十度反馈"
+  ],
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "工作设计与评价",
+  "evidence": {
+    "status": "contextual",
+    "note": "多方评价提供视角，不能保证消除偏差。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "同一个领班，老板评价他遇事冷静，带的新人却写“出事时总找不到人”。两份评语指的甚至是同一场婚宴。为什么把当天的通话记录翻出来，双方反而更确信各自写得没错？"
+  },
+  "sections": [
+    {
+      "heading": "一场婚宴有几个观察位置",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "多源反馈把来自上级、同事、下属，有时还有客户的评价放在一起。常见的三百六十度反馈借用一圈的说法，强调从多个工作关系里收集信息。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "主桌临时加了六个座位。领班在走廊里跟厨房通了十二分钟电话，把菜量和过敏备注逐一核完。老板就在身边，听见他从头到尾都没提高嗓门。"
+        }
+      ]
+    },
+    {
+      "heading": "同一段时间也有背面",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "不同评价者接触到的行为不一样，多方反馈能为了解工作表现提供不同材料。这类反馈也常用于发现改进方向，与直接决定奖金和晋升的评分用途有所区别。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "人多未必看得全。十位新人都在同一个厅里，他们可以反复证实手台没人应答，却仍无法判断电话那头发生了什么。把两种评价取个平均还会抹平线索。"
+        },
+        {
+          "type": "example",
+          "text": "新人把当天的手台记录也带来了。十二分钟里呼叫了四次，最后一条只有五个字，“椅子放哪儿”。老板这才知道，座位加了，椅子还在库房。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Motivating Employees Through Performance Appraisals",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s10-04-motivating-employees-through-p.html",
+      "locator": "Who Is the Rater? · 360-degree feedback",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000107",
+      "relation": "contrast",
+      "reason": "多请几方评价可以补足视角，怎样采用意见还涉及程序是否公正。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

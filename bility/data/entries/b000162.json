@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000162",
+  "revision": 1,
+  "title": "替代品与互补品",
+  "originalTitle": "Substitutes and Complements",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场机制",
+  "evidence": {
+    "status": "contextual",
+    "note": "以其他条件相近时的交叉价格反应为准，场景不代表市场估计。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小区门口的现磨咖啡涨价，隔壁超市的挂耳咖啡卖得快了，面包柜里的小可颂却总要留到晚上打折。两样东西都没改价，为什么一杯咖啡贵了两块，能把隔壁两个货架推向相反的方向？"
+  },
+  "sections": [
+    {
+      "heading": "换着用的和搭着用的",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一种商品涨价，其他条件相近时，另一种商品的需求随之增加，两者有替代关系。要是另一种的需求跟着减少，两者就表现出互补关系。判断时要认清是哪件商品先变了价。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小美以前出地铁先买咖啡，等店员打奶泡时顺路抓个可颂。涨价以后她开始在工位上冲挂耳。早上从另一个出口直接去公司，连面包柜也不再经过。"
+        }
+      ]
+    },
+    {
+      "heading": "搭配可以长在习惯里",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "替代品能在某种用途上接手原来商品的工作，互补品则常常一起被消费。用途和搭配跟着场合走。只看两样东西的原料，很难判断消费者实际会怎样换。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "可颂也能配挂耳。要是大家改在超市一次买齐早餐，面包需求未必会少。货架空了还可能因为当天到货晚，销量变化需要跟库存一起看。"
+        },
+        {
+          "type": "example",
+          "text": "周末小美重新走回那条街，买了两只小可颂带回家。她放水壶的那格柜子里，恰好还剩两包挂耳。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Demand",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s06-01-demand.html",
+      "locator": "Prices of Related Goods · substitutes and complements",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000161",
+      "relation": "contrast",
+      "reason": "收入变化能牵动需求，另一件商品改价也能让没改价的商品少卖。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000060",
+  "revision": 1,
+  "title": "帮助入口的一致性",
+  "originalTitle": "Consistent Help",
+  "disciplines": [
+    "人机交互",
+    "无障碍设计"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "适用于同一组页面反复提供的帮助机制，讨论相对顺序，不保证客服一定解决问题。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "父亲在手机上申请补办公交卡，头一页找客服很顺，填到邮寄地址却找不到了。女儿在电话里说“还在最下面”，父亲翻到页底，只剩一排友情链接。为什么每一步都配了客服，偏偏到卡住那步最难求助？"
+  },
+  "sections": [
+    {
+      "heading": "记住的是前后邻居",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "求助入口包括电话、人工联络、常见问题和自动问答。它们在同一组网页反复出现时，如果与其他内容保持相同的先后关系，人就能沿着熟悉的路线找回来。网页无障碍指南把这叫一致的帮助。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "父亲头一次是先听完办卡须知，再往下一个位置找到服务热线。到了邮寄页，设计人员怕热线占地方，把它收进了顶上那行个人资料。号码没换，先前那条路线却带着父亲直奔页尾。"
+        }
+      ]
+    },
+    {
+      "heading": "长页面不必把号码钉死",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这里比较的是同一种页面布局下的相对顺序。多填几项内容，号码被推到更靠下的地方，仍然可以紧跟在说明之后。使用者主动放大页面或横过手机，引发布局切换，还得放在相应的显示条件里比较。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这个要求不意味着每个网站都得开一条热线。只在某个输入框旁解释邮编怎么填的提示，跟贯穿整个流程的求助入口也有区别。"
+        },
+        {
+          "type": "example",
+          "text": "父亲第二次办卡，女儿换了个说法，“听完这一页的办理说明，下一项就是电话”。父亲开着大字模式，比她多翻了两屏，果然找到了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 3.2.6: Consistent Help",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/consistent-help.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000053",
+      "relation": "contrast",
+      "reason": "重复导航可以跳过，反复要找的求助入口则需要稳定的相对次序。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

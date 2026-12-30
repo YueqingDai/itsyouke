@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000053",
+  "revision": 1,
+  "title": "跳过重复区块",
+  "originalTitle": "Bypass Blocks",
+  "aliases": [
+    "跳到正文"
+  ],
+  "disciplines": [
+    "无障碍设计",
+    "影视传播"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论多页反复出现的内容块。单个重复词语不构成同类导航障碍。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "鼠标没电那天，小帅靠键盘查校车。每打开一个新站点，都得把校长信箱、招生简章、校园新闻挨个走一遍。首页最上面忽然冒出一行“跳到正文”。这行平时看不见的字，怎么一下省了二十多次按键？"
+  },
+  "sections": [
+    {
+      "heading": "每一页都得重新排队",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "眼睛可以越过熟悉的页眉，直接落在当天的班次上。依次移动键盘焦点时，下一站却由页面排列的顺序决定。许多网页共用导航栏，进入另一页，排在前面的同一批链接又出现了。无障碍设计把这样的成组内容叫重复区块。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "第一次查车，小帅用导航找到交通服务，菜单确实帮了大忙。进了交通服务，从东校区换到西校区，他只想看下一班发车时间。那排入口还在尽职地等着他逐个经过。"
+        }
+      ]
+    },
+    {
+      "heading": "捷径的落点也算数",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一种做法是在页面前面放一条直达主要内容的链接，键盘焦点到达时让它清楚地显现。激活之后，后续操作也应从目标区域继续。某些辅助工具还能根据标题和页面区域在大段内容间跳转。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果只让窗口滚到班次表，键盘的位置仍停在页头，下一次按键又会把窗口拉回去。另一头，偶尔重复一个校名，并不会产生整排菜单那样的操作负担。"
+        },
+        {
+          "type": "example",
+          "text": "小帅第二天换上新电池，没再看见那行字。晚上他又用键盘打开同一页，第一下叫出了捷径。再往前走一格，停在了选择校区的按钮上。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 2.4.1: Bypass Blocks",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000059",
+      "relation": "contrast",
+      "reason": "跳过导航缩短抵达正文的路，链接名称帮助判断该走哪条路。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

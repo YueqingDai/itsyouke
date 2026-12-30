@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000117",
+  "revision": 1,
+  "title": "团队发展的间断平衡模型",
+  "originalTitle": "Punctuated Equilibrium in Group Development",
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "模型描述可能的过程，不预设每组都在固定日期转折。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "校友会筹备了一个月，前二十天每晚开会，活动表始终是那十六个节目换位置。一次散会前，有人问礼堂坐得下多少轮椅。为什么第二天只聊了半小时，整张表就被扔掉了？"
+  },
+  "sections": [
+    {
+      "heading": "忙碌也可以很稳定",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "团队发展的间断平衡模型描述一种变化节奏。群体先沿用既有做法，较长时间里基本框架很少变动，随后在一段短时间里集中调整，又进入相对稳定的阶段。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "前二十天大家确实做了不少事，订乐器、借服装、核名单。只是从头一天起，所有人都默认台上轮流表演，台下坐满观众。每次争论都绕着谁先上台打转。"
+        }
+      ]
+    },
+    {
+      "heading": "变的是那条默认的规矩",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这种模型把目光放在群体处理工作的方式怎样发生转折。原有安排受到挑战时，一次重新考虑就可能牵动分工、节奏和目标，之后成员再沿着新的安排继续往前做。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "有的团队会一路小步修改。一次大吵或一次通宵赶工也未必构成转折，如果第二天大家仍按原来的办法做，变的可能只有工作量。"
+        },
+        {
+          "type": "example",
+          "text": "那次会后，演出改成几间教室同时开放的小聚。此后两周桌椅调了七八遍，却再没人把“开场第一个节目”写进议程。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Group Dynamics",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s13-02-group-dynamics.html",
+      "locator": "The Punctuated-Equilibrium Model",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000100",
+      "relation": "contrast",
+      "reason": "带头人决定怎样推进工作，团队也可能长时间沿用一套做法后突然换轨。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000074",
+  "revision": 1,
+  "title": "断言与话语承诺",
+  "originalTitle": "Assertion and Discourse Commitment",
+  "disciplines": [
+    "语言学",
+    "语用学"
+  ],
+  "kind": "理论框架",
+  "evidence": {
+    "status": "contextual",
+    "note": "限于认真断言的通常解释。句子的真假和说话行为是否协调是两个问题。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "房东在群里打包票，说电梯今晚准能修好。不到半分钟，又补了一句“这话说出来连自己都不信”。小美看完更糊涂了。电梯完全可能今晚就修好，房东也完全可能不信。为什么这两句话从同一个人口中说出来，就这么别扭？"
+  },
+  "sections": [
+    {
+      "heading": "说出来以后多了一层关系",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一个人认真断言某件事时，通常也公开表明自己相信这件事。会话分析的一种处理办法，是把发言者承担的主张单独记下来。这样即便听者不接受，也能分清是谁先站在了哪一边。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "电梯今晚修好，而房东白天对此毫无信心，这两件事完全可以同时发生。奇怪之处出在他一边亲口把修好当成确定消息发布，一边又当场撤去对它的信任。"
+        }
+      ]
+    },
+    {
+      "heading": "在前面添四个字",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "断言一条消息和断言某人说过一条消息，承担的内容不同。后者即使相信转述属实，也可以不认同里面的预测。对方接下来质疑什么，也随之改变。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "人会讽刺、背台词，也会故意报假消息。公开承担一个立场，不等于已经看见了发言者心里真实的信念。"
+        },
+        {
+          "type": "example",
+          "text": "房东重新编辑，“师傅说了，电梯今晚修好。不过按这个进度，怕是够呛。”楼上立刻有人问师傅几点到。原先惹人困惑的半句话，这回反倒成了提醒。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 8.12 Assertion",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/8-12-assertion/",
+      "locator": "8.12 Assertion 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000073",
+      "relation": "contrast",
+      "reason": "共同基础需要各方认可，断言先改变发言者公开承担的立场。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

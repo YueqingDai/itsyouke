@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000159",
+  "revision": 1,
+  "title": "独家赞助与多家赞助",
+  "originalTitle": "Single and Multiple Sponsorship",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介产业概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "主要说明美国电视网特定时期的赞助模式，不能照搬到当代冠名。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "老电视剧片头，一家肥皂公司的名字比剧名还早出现。小美快进到片尾，又看见同一个名字。换到另一档节目，一场球还没打完，广告里的牌子已经换了好几轮。为什么有的商家能跟节目绑得那么紧？"
+  },
+  "sections": [
+    {
+      "heading": "谁把整档节目做出来",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "美国早期商业电视有过一种独家赞助安排，由一家广告主承担整个节目的费用并参与制作。后来多家赞助逐渐发展，广告主可以只购买节目里一小段时间，几家分担开支。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "想象一档每周播出的家庭喜剧。原来一家公司每星期都要为整台戏张罗经费。改成分段出售广告时间后，一家卖家电的公司也能买下几分钟，无需单独养着整支剧组。"
+        }
+      ]
+    },
+    {
+      "heading": "一段广告背后能说多少话",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "二十世纪五十年代，美国电视节目时长和制作成本上升，推动了赞助方式的转变。多家出资削弱了单个广告主独揽节目的条件，商家对题材仍可能有发言权。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "今天片头只挂一个品牌，还可能是商家买了独家冠名。看见名字出现几次，分辨不出谁出了全部制作费，更看不出谁能要求重写某场戏。"
+        },
+        {
+          "type": "example",
+          "text": "小美把老剧的片头重新放了一遍。她这次听清了报幕里那句关于制作的话，才理解为什么那家卖肥皂的总在演员之前出场。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Issues and Trends in the Television Industry",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s12-03-issues-and-trends-in-the-telev.html",
+      "locator": "The Influence of Corporate Sponsorship · single and multiple sponsorship",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000153",
+      "relation": "contrast",
+      "reason": "报纸给广告留出版面，电视还可以把一整个节目或几段时间交给赞助商。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000094",
+  "revision": 1,
+  "title": "角色冲突与角色紧张",
+  "originalTitle": "Role Conflict and Role Strain",
+  "disciplines": [
+    "社会学"
+  ],
+  "kind": "社会学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "采用按身份来源区分的常见用法。现实里的两类困难可以重叠。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "班主任的女儿第一次登台演出，偏偏赶上毕业班开家长会。好不容易调开时间，班里家长又分成了两派，一边希望多留作业，一边要求少留。明明都是左右为难，为什么调班只能解决头一件？"
+  },
+  "sections": [
+    {
+      "heading": "先问谁在等她出现",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一个人身兼几种角色，一种角色的要求妨碍她履行另一种，常称角色冲突。若围绕同一个身份就有好几种难以兼顾的要求，社会学里常用角色紧张来描述。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "演出那晚，女儿等的是妈妈，学生家长等的是班主任。两件事各自都能做好，只是原来的日程把她同时安排到了礼堂和教室。家长会往后移一天，这次冲突就有了出口。"
+        }
+      ]
+    },
+    {
+      "heading": "把一天空出来也不够",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "第二次为难仍留在教室里。两组家长找的都是同一位班主任，一个担心孩子练得不够，一个担心睡得太晚。两套期待都落在同一份工作上。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "换一名没有孩子的老师接班，作业量的分歧还在。反过来，若某位家长恰好也是她的亲戚，又托她在班里格外照应，几种角色就可能重新绞在一起。"
+        },
+        {
+          "type": "example",
+          "text": "她在备课本上记了两行。第一行是和音乐老师换场地的日期，已经划掉。第二行写着“哪几道题值得全班都做”，下面还空着。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Sociology: Understanding and Changing the Social World · Social Interaction in Everyday Life",
+      "url": "https://saylordotorg.github.io/text_sociology-understanding-and-changing-the-social-world-comprehensive-edition/s08-03-social-interaction-in-everyday.html",
+      "locator": "Role Problems",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000093",
+      "relation": "contrast",
+      "reason": "一种身份可能压过其他身份，也可能有两份职责同时等着兑现。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

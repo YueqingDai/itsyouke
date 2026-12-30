@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000173",
+  "revision": 1,
+  "title": "广告的信号作用",
+  "originalTitle": "Advertising as a Signal",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "市场结构与行为",
+  "evidence": {
+    "status": "contextual",
+    "note": "属于依赖复购条件的理论解释，广告投入无法担保质量。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "车站里新换了一排酸奶广告，三块大屏连着播，除了瓶子和名字，几乎没讲口味。小美嫌它浪费钱，同行的表姐却说，舍得连投几个月，倒想买一瓶试试。为什么广告越没说什么，那笔花出去的钱反而像条消息？"
+  },
+  "sections": [
+    {
+      "heading": "第一瓶可能还没挣回广告费",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "有一种经济学解释认为，即便广告没提供多少产品细节，大笔推广投入本身也可能传递信息。关键条件是商家需要顾客在试过以后反复购买，才有机会收回这笔开支。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设第一次卖出一瓶只能赚很少一点。要是所有人尝完就走，租下整排屏幕很难划算。商家如果相信顾客以后还会顺手带上一瓶，就更有理由先把牌子送到大家眼前。"
+        }
+      ]
+    },
+    {
+      "heading": "推理里藏着下一次购买",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在这套解释下，体验很差、难以留住回头客的商品，模仿同样昂贵的做法可能更吃亏。消费者由此有机会从推广行为里推测商家对后续销售的信心。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若卖一单就足够覆盖获客费用，或者买过的人很难判断品质，这条线索就弱了。广告费究竟多少、商家是否判断失误，站台上的乘客同样看不到。"
+        },
+        {
+          "type": "example",
+          "text": "表姐最后只买了一瓶。几天后再经过那排屏幕，她没抬头看广告，先问小卖部还有没有上次那个味道。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Extensions of Imperfect Competition: Advertising and Price Discrimination",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s14-03-extensions-of-imperfect-compet.html",
+      "locator": "Advertising and information · repeat purchase",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000002",
+      "relation": "contrast",
+      "reason": "质量在买前难判断时，商家愿意承担的推广费用可能成为一条间接线索。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

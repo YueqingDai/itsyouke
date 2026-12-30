@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "b000121",
+  "revision": 1,
+  "title": "满意化决策",
+  "originalTitle": "Satisficing",
+  "aliases": [
+    "满意化原则"
+  ],
+  "disciplines": [
+    "组织行为学"
+  ],
+  "kind": "组织行为概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "有限理性框架下的一种策略，选择结果不能唯一识别策略。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "中介约了八套房。小帅看完第二套就交了定金，电梯里才点开第三套的照片，发现阳台大了一倍。他看了半天也没打算上楼。为什么有更漂亮的房子就在头顶，找房这件事却已经结束了？"
+  },
+  "sections": [
+    {
+      "heading": "出门前写好的四行字",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "赫伯特·西蒙提出的满意化，描述人在时间、信息和精力有限时的一种选择办法。先有一组最低要求，依次寻找，遇到第一个达到要求的候选就可以停下来。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅列的是月租上限、步行到车站的时间、能养猫、卧室关窗后听不到电梯声。第一套每一条都好，唯独房东怕猫。第二套开门时，一只橘猫先跑了出来。"
+        }
+      ]
+    },
+    {
+      "heading": "先看哪套就可能住进哪套",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "寻找更优的方案本身要付出代价。采用满意化的办法可以省去继续搜索和比较的工夫，也意味着后来可能碰到的更优选项没有进入这次决定。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "要是八套都看过，最后把通勤、阳台和价格逐项权衡才挑第二套，选出的地址一样，过程却不同。门槛也完全可以定得很高。"
+        },
+        {
+          "type": "example",
+          "text": "中介后来翻到预约表，原本约在第一位的正是楼上那套，房东临时迟到半小时。小帅这才意识到，家门牌号也许是从那通迟到电话开始变的。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Organizational Behavior · Understanding Decision Making",
+      "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s15-02-understanding-decision-making.html",
+      "locator": "Making “Good Enough” Decisions",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000019",
+      "relation": "contrast",
+      "reason": "沉没成本让过去的投入拖住选择，满意化关注什么时候停止找新选项。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000157",
+  "revision": 1,
+  "title": "行业刊物",
+  "originalTitle": "Trade Publications",
+  "disciplines": [
+    "传播学"
+  ],
+  "kind": "媒介产业概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "按主要服务对象区分刊物，实际读者可以重叠。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "家里订了两本讲花的杂志。小美翻开一本，读到怎么让一枝玫瑰多开几天。另一本用了足足六页，讨论纸箱里该塞多少枝。为什么都把玫瑰放上封面，两本杂志却几乎找不到一篇能互换的文章？"
+  },
+  "sections": [
+    {
+      "heading": "先认读者再认题材",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "杂志专业化的一条路是服务特定行业。行业刊物面向在这一行工作的人，围绕共同业务和职业信息组织内容。兴趣杂志则可以把喜爱同一种活动、却未必靠它谋生的人聚在一起。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "妈妈在家养花，最常翻的是剪枝和换水那几页。姐姐给花店进货，圈起来的是新纸箱运到以后，底下那层花头被压坏了多少。两个人都盼着玫瑰能多开几天。"
+        }
+      ]
+    },
+    {
+      "heading": "问题停在哪一步",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "职业读者往往有一段共同的工作背景，编辑能把有限篇幅留给更细的业务问题。兴趣读者也可能钻研得很深，专业化的分界首先在于刊物设想自己给哪群人使用。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "偶尔刊登一篇运输报道，未必就成了行业刊物。看它长期向谁征稿、替谁解释变化、默认哪些知识不用再说，会比只看某期封面更有用。"
+        },
+        {
+          "type": "example",
+          "text": "那晚姐姐第一次借走了妈妈的杂志。店里要给顾客印养护卡，那六页纸箱数据正好一行也用不上。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Understanding Media and Culture · Specialization of Magazines",
+      "url": "https://saylordotorg.github.io/text_understanding-media-and-culture-an-introduction-to-mass-communication/s08-05-specialization-of-magazines.html",
+      "locator": "Professional Trade Publications and Hobby Magazines",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000123",
+      "relation": "contrast",
+      "reason": "行话划出理解门槛，行业刊物则从一开始就把圈内人当成主要读者。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

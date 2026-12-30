@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "b000052",
+  "revision": 1,
+  "title": "口述影像",
+  "originalTitle": "Audio Description",
+  "aliases": [
+    "音频描述"
+  ],
+  "disciplines": [
+    "无障碍设计",
+    "影视传播"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "常规口述依靠原声间隙，画面已由对白交代时不必重复。人物动机是示例中的推断。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "爸爸边包饺子边听电视剧。电话里儿子刚说“车票买好了”，下一场全家就忙着退席。小帅倒回去看，发现中间有七秒钟谁也没说话。那七秒该补上一句什么，才能让只听声音的人也跟得上？"
+  },
+  "sections": [
+    {
+      "heading": "屏幕亮了一下",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "口述影像是在原有声音之外，用语言补足理解剧情所需的视觉信息。动作、人物出入、场景切换和画面上的文字，都可能承担这个任务。常规口述会找对白之间的空隙插进去，给原来的声音留位置。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "七秒里，儿子的手机亮了。屏幕上是“订单已取消”，他把箱子又推回床下。屋里光线偏黄，床头有面奖牌，箱子还掉了一个轮子。爸爸漏掉的恰恰是那行小字和箱子的去向。"
+        }
+      ]
+    },
+    {
+      "heading": "谁来解释那个表情",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "原声已经说清的内容通常不用再说一遍。要是儿子念出了短信，新增的一句就能留给箱子。反过来，两个人一直在说话，画面里同时发生一连串变化，普通对白间隙可能根本装不下，另一种做法是在描述时延长画面的停留。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "“他后悔回家了”也很短，却替人物定了动机。退票可能是临时加班，也可能是车次取消。说清屏幕上写了什么，听众就有机会跟看画面的人一样，等下一场戏来解这个疑问。"
+        },
+        {
+          "type": "example",
+          "text": "爸爸听完那句“手机上显示订单已取消，他把箱子推回床下”，接着问的已经是另一件事。儿子明明看见了，怎么还没告诉家里？"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 1.2.5: Audio Description (Prerecorded)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000051",
+      "relation": "contrast",
+      "reason": "字幕补回听觉信息，口述影像利用声音传递关键画面。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

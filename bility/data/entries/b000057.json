@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000057",
+  "revision": 1,
+  "title": "重复录入",
+  "originalTitle": "Redundant Entry",
+  "disciplines": [
+    "无障碍设计",
+    "人机交互"
+  ],
+  "kind": "设计原则",
+  "evidence": {
+    "status": "contextual",
+    "note": "适用于同一流程中仍有效的资料。安全、必要重输和信息失效各有例外。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "搬家公司让小美先填旧地址、再填新地址。到了预约电梯那一步，又冒出两个空白地址框。她来回切了几次，差点把旧楼的门牌安到新小区。为什么有的表单宁可多问一句“用刚填过的哪个地址”，也不直接留下两个空格？"
+  },
+  "sections": [
+    {
+      "heading": "第二次打字多了什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一件事分几页办，之前交过的资料容易从屏幕上消失。重新填写时，人得先记起上一页到底怎么写，再认出这一次需要哪一份。网页无障碍指南把同一流程中重复索取已有信息的情形称为重复录入。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "两个小区偏巧都有七号楼。小美背得出旧家的单元号，新家的门牌还得翻租约。她把数字抄到便签里，回来又得分辨哪个框是搬出，哪个框是搬入。打字只占了最后几秒。"
+        }
+      ]
+    },
+    {
+      "heading": "把回忆换成确认",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "已有而且仍有效的信息，可以直接带到下一步，也可以列出来供人选择。页面把两条地址连同“搬出地”“搬入地”摆在一起，人便能看着原文辨认。先前由网站发给使用者、后来还要再填的信息也可能在这个范围内。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "到了第二年又搬一次家，上次的地址已经失效。为了确保安全而确实需要重新输入，或者重输本身就是任务的一部分，也有另外的处理条件。"
+        },
+        {
+          "type": "example",
+          "text": "预约当天，小美发现新家只允许从北门进车。她选中先前填好的搬入地址，另加一句“货车走北门”。这一行才是电梯管理员还不知道的事。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "W3C WAI · WCAG 2.2 · Understanding Success Criterion 3.3.7: Redundant Entry",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html",
+      "locator": "Success Criterion 与 Intent 段落",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000012",
+      "relation": "contrast",
+      "reason": "练习回忆可以服务于学习，同一份申请里的回忆负担却可能挡住办事。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

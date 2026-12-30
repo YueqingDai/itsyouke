@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000191",
+  "revision": 1,
+  "title": "问卷的情境效应",
+  "originalTitle": "Context Effects in Surveys",
+  "disciplines": [
+    "研究方法"
+  ],
+  "kind": "问卷与调查方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "题序可能影响解释和回忆，个案未分离现场变化。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "看完电影，小美给影院打了九分。走到停车场又收到一份问卷，先问车位好不好找、出口堵不堵，最后才问整体体验。她盯着同样的五个字，手指停在了六分。为什么走了几步路，刚才那场电影好像也没那么值了？"
+  },
+  "sections": [
+    {
+      "heading": "上一题还留在脑子里",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "问卷里的情境效应，是题目周围的安排影响了回答。先前的问题可能改变受访者怎样理解后面的词，也可能让某些记忆更容易被提取出来，参与接下来的判断。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "散场时小美想起的是座椅很宽，旁边没人讲话，最后一幕也看得过瘾。第二份问卷让她回忆进场绕了几圈，这才想起自己差点因为找不到车位错过开头。"
+        }
+      ]
+    },
+    {
+      "heading": "整体有时忽然变宽了",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一道很笼统的题允许回答者从许多经历中挑材料。如果前面先点名某个细节，那个细节可能成为理解题意的线索。后面的题干即便一字未改，作答时考虑的内容也可能不同。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "走到停车场本身也改变了现场感受。想分清题序的作用，可以让处境相近的人随机拿到不同顺序的问卷，比较回答，而非只盯着小美改动的三分。"
+        },
+        {
+          "type": "example",
+          "text": "回家路上同伴问电影好不好看，她还是给了九分。至于下次还来不来这家影院，她先低头查了一眼地铁末班车。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Research Methods in Psychology · 2nd Canadian ed. · Constructing Survey Questionnaires",
+      "url": "https://opentextbc.ca/researchmethods/chapter/constructing-survey-questionnaires/",
+      "locator": "Context Effects on Questionnaire Responses",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000187",
+      "relation": "contrast",
+      "reason": "试喝次序可能改变味觉体验，前一道题则可能改变答下一题时想起的事。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000128",
+  "revision": 1,
+  "title": "亲属称谓系统",
+  "originalTitle": "Kinship Terminology",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "亲属制度",
+  "evidence": {
+    "status": "contextual",
+    "note": "称谓分类与实际交往相关，具体用法随语言和家庭而异。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小美给外地朋友介绍婚礼照片，一连指了三个人，说这是大舅、二舅和小叔。英文字幕三次都只打了 uncle。朋友倒是听懂了，小美妈妈却说漏掉了最要紧的事。为什么人数没少，关系反倒说不清了？"
+  },
+  "sections": [
+    {
+      "heading": "称呼里装进了几条消息",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "亲属称谓系统指一种语言里用来指称各种亲属的一套词。哪些关系共用一个叫法，哪些需要另设一个名字，能让人看见当地习惯在哪些地方把亲属区分开。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "在小美家，喊舅舅就把人指到了妈妈那边。改喊叔叔，家里人先想到爸爸的弟弟。大舅和二舅还顺带排了个次序。只留下一个英文词，这些线索就得另外补。"
+        }
+      ]
+    },
+    {
+      "heading": "词少的地方可以加一句",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "亲属关系有时还连着具体的责任和期待。研究称谓时，除了列出翻译，还会关心一个称呼平常用在谁身上，以及这个人被期待在家庭中承担什么。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "一个词覆盖得宽，照样能在需要时补出父亲的弟弟。反过来，街坊小孩也可能喊隔壁邻居叔叔。只听一个称呼，还不能确定两个人有亲缘。"
+        },
+        {
+          "type": "example",
+          "text": "妈妈惦记的是婚礼上谁替外公那边送了礼。小美给两个 uncle 前面各补上“母亲的哥哥”，这回连没到场的亲戚也看懂了那一桌。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Family and Marriage",
+      "url": "https://pressbooks.pub/perspectives/chapter/family-and-marriage/",
+      "locator": "Kinship Terminology",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000124",
+      "relation": "contrast",
+      "reason": "本地人用什么词给亲属分类，是进入主位视角的一条线索。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

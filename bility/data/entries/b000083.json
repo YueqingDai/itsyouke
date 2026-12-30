@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "b000083",
+  "revision": 1,
+  "title": "陈述性知识与程序性知识",
+  "originalTitle": "Declarative and Procedural Knowledge",
+  "disciplines": [
+    "语言学",
+    "认知科学"
+  ],
+  "kind": "语言现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "两类知识可共同参与一项任务。骑车是类比，不是语言训练效果的实验证明。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小帅骑车从没摔过跟头，可侄女问车往左歪时车把要往哪边拧，他跨上车试了三次才敢回答。英语课上刚好相反，他能把时态规则讲得头头是道，开口聊天却又忘了。会讲和会做之间隔着什么？"
+  },
+  "sections": [
+    {
+      "heading": "一边知道，一边来不及想",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "能明确说出或有意识提取的知识，常被叫作陈述性知识。另一些知识体现在熟练活动里，动作已经能顺利展开，人却未必能说清每个环节怎样完成。研究者用程序性知识描述后一面。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "小帅给侄女演示时，车身稍微一偏，手臂已经动了。停下来复述，他得回想刚刚发生的事。英语课堂上老师给足时间，他可以一句话从头检查到尾，可对方问完周末干了什么，不会等他把整张表翻一遍。"
+        }
+      ]
+    },
+    {
+      "heading": "一项本领里可以有两种",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "语言学习研究借这一区别讨论，人能明说多少规则，又有哪些模式已经在理解和表达时直接起作用。明确讲授与不经意习得各自怎样参与，仍有不同解释。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "不能由一次说错就判定没学会，也不能凭一段流利的固定问候断定整套语法都已熟练。题目熟悉程度和临场紧张也能改变表现。"
+        },
+        {
+          "type": "example",
+          "text": "侄女后来给他看了一段慢放录像。小帅第一次看清刚才那几秒手上发生了什么。看完能讲清楚了，骑回家时倒也没多念一句口诀。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 12.4 Cognitive processes in language learning",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/12-4-cognitive-processes-in-language-learning/",
+      "locator": "12.4 Cognitive processes in language learning 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000012",
+      "relation": "contrast",
+      "reason": "测试效应比较学习方式，两类知识区分能说清的规则和自动执行的本领。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

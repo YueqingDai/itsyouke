@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000134",
+  "revision": 1,
+  "title": "再分配",
+  "originalTitle": "Redistribution",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "经济人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "描述物资组织方式，无法仅凭名称判断公平程度。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "社区年夜饭，楼上送来一袋米，楼下拿来两桶油。饭做好以后，送米的人分到一盒鱼，独居的老伯什么都没送，却收到三份热菜。为什么账本上每一样都记得清清楚楚，最后却没按出力多少分饭？"
+  },
+  "sections": [
+    {
+      "heading": "先交到一个地方",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在人类学研究的交换方式里，再分配指物资或劳务先集中到某个人或机构那里，再由这个中心往外分派。这里的中心可以很小，小到只是一位负责掌勺和分餐的邻居。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "楼上没跟楼下约好用米换油，两家都把东西送到厨房。还有人没带菜，挽起袖子洗了两小时的碗。到开饭时，分餐的人手里拿的是另一份名单。"
+        }
+      ]
+    },
+    {
+      "heading": "谁来定第二张名单",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "集中起来再分出去，跟各人直接向对方回报，是两种不同的组织方式。确认了物资走过的路径，还需要另看分配依据，以及谁有资格决定哪些人能领到。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "按人数、按需要或按贡献都能安排这顿饭。再分配这个词本身并没有保证每一份都一样多，也没有保证大家认为这套安排公平。"
+        },
+        {
+          "type": "example",
+          "text": "老伯的三份菜，原来有两份是让他顺路捎给同楼的老朋友。晚上厨房收齐空盒，才第一次把备料清单和送餐路线摆在一起。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Economics",
+      "url": "https://pressbooks.pub/perspectives/chapter/economics/",
+      "locator": "Glossary · Redistribution",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000133",
+      "relation": "contrast",
+      "reason": "互惠可以发生在两家之间，再分配还要经过一个集中和转送的环节。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000168",
+  "revision": 1,
+  "title": "规模不经济",
+  "originalTitle": "Diseconomies of Scale",
+  "disciplines": [
+    "经济学"
+  ],
+  "kind": "生产与成本概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "长期平均成本概念，单家店短期账目不能直接证实。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "一家改衣店从两个裁缝扩到二十个，机器按工位配足，店面也搬大了。月底一算，改一条裤脚的平均花费比以前高。为什么连熨斗都配到了人手一把，摊到每条裤子上的成本还会往上走？"
+  },
+  "sections": [
+    {
+      "heading": "把整个摊子都放大",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "经济学里的规模不经济，指各种投入都可以调整时，扩大产量反而使长期平均成本上升。这里比较的是每件产品的成本随规模怎样变化，单看每月总支出还不够。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "两个人时，量裤长的裁缝顺手把粉线画好，另一位转身就能问清要不要留边。扩店后量体、裁剪、缝纫分在三层楼，少写一个字，衣架就得坐一趟电梯回来。"
+        }
+      ]
+    },
+    {
+      "heading": "协调也会消耗工夫",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一种常见解释是规模扩大后，协调不同环节变得更困难。多出来的传话、等待和返工如果超过扩大生产省下的部分，每件的平均成本就可能抬头。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "搬家头一个月还在培训，成本暂时升高并不意外。若换一种排班便能省掉往返，就不能把眼前一套低效分工直接当成长期成本的下限。"
+        },
+        {
+          "type": "example",
+          "text": "老板后来拿着一条裤子，从接单走到出货。裤子在机器上只停了几分钟，挂着它的衣架却比老板还早坐过两次电梯。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Saylor · Principles of Economics · Production Choices and Costs: The Long Run",
+      "url": "https://saylordotorg.github.io/text_principles-of-economics-v2.0/s11-02-production-choices-and-costs-t.html",
+      "locator": "Diseconomies of Scale",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000166",
+      "relation": "contrast",
+      "reason": "边际报酬递减固定一部分投入，规模不经济考察各种投入都能调整时的平均成本。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

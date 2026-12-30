@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000141",
+  "revision": 1,
+  "title": "惯习",
+  "originalTitle": "Habitus",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "文化人类学概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "理论关注社会经验与倾向的关系，个体经历不能由单一动作反推。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "朋友请小帅去一家没菜单的小馆。老板问今天想怎么吃，朋友顺口报了做法和分量，小帅却一直在等对方拿出价目表。为什么朋友说“随便点最自在”，偏偏是最随便的那一刻让人坐立不安？"
+  },
+  "sections": [
+    {
+      "heading": "自然的动作也有来历",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "布迪厄讨论的惯习，指人在长期生活中逐渐习得的倾向。怎样评价一件东西、什么姿势让人舒服、面对某类场合会自然想到哪种做法，都可能带着过去生活的痕迹。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "朋友小时候常在家里的小饭馆帮忙，听熟客隔着灶台问今天有什么鱼。小帅家人多，每次聚餐都先对着菜单算好几个大菜。两边都习惯把各自那套叫作随便。"
+        }
+      ]
+    },
+    {
+      "heading": "换个地方，顺手的人也会变",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "惯习把个人品味和长期所处的社会环境联系起来。某种场合反复出现的选择，可能慢慢变成用不着解释的偏好。换到另一种场合，原先的熟练就不一定派得上用场。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "等价目表也可能只是当天预算紧。一次点菜没法还原一个人的成长经历，更不能给谁贴上固定的出身标签。"
+        },
+        {
+          "type": "example",
+          "text": "月底大家一起订十六人的年饭，老板发来五页套餐。朋友翻到第三页就犯难。小帅把手机横过来，几分钟圈出了两桌都能吃的菜。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Globalization",
+      "url": "https://pressbooks.pub/perspectives/chapter/globalization/",
+      "locator": "Glossary · Habitus",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000091",
+      "relation": "contrast",
+      "reason": "隐性课程关注学校没明说的规矩，惯习追问长期经验如何进入偏好和动作。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

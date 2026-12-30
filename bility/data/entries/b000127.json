@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000127",
+  "revision": 1,
+  "title": "关键知情人",
+  "originalTitle": "Key Informants",
+  "disciplines": [
+    "文化人类学"
+  ],
+  "kind": "田野研究方法",
+  "evidence": {
+    "status": "contextual",
+    "note": "熟悉某个领域不等于具有统计代表性。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "老菜场搬迁前，小美想记录摊主的生活。管理处给了她一本通讯录，十位摊主却有八位让她去找修秤的阿姨。为什么一个连固定摊位都没有的人，能把这本通讯录从头到尾改一遍？"
+  },
+  "sections": [
+    {
+      "heading": "有些知识跟着人走",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "田野工作中的关键知情人，通常对某一领域的生活、习俗和关系特别熟悉，能给研究者提供重要帮助。这个位置跟正式头衔、讲话次数或能否代表整个群体并不等同。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "修秤阿姨隔几天就要沿着过道走一圈。她知道卖鱼的两兄弟分开做了，豆腐摊早晚是两家人，通讯录上那个一直打不通的号码，得赶在凌晨四点以前拨。"
+        }
+      ]
+    },
+    {
+      "heading": "一份好名单也有边角",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "关键知情人的价值还在于帮助理解当地的分类和关系。知道谁跟谁合伙、哪种叫法才找得到人，可能直接改变接下来能问到谁，以及哪些问题值得重新提。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "修秤的人跟常用秤的摊主更熟。卖花盆的、修拉链的、每天来门口摆半小时旧书的，未必都在她那圈来往里。消息灵通也有范围。"
+        },
+        {
+          "type": "example",
+          "text": "小美按新名单走完一趟，发现入口处还有个空白。阿姨听说是修拉链那一家，当即把她领到另一个人跟前，市场里收摊最晚的配钥匙师傅。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Perspectives: An Open Introduction to Cultural Anthropology · 2nd ed. · Doing Fieldwork: Methods in Cultural Anthropology",
+      "url": "https://pressbooks.pub/perspectives/chapter/doing-fieldwork-methods-in-cultural-anthropology/",
+      "locator": "Glossary · Key Informants",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000126",
+      "relation": "contrast",
+      "reason": "参与活动能看见一部分日常，熟悉内情的人还能指出应该去哪里找遗漏。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

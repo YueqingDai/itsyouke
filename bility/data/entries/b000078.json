@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "b000078",
+  "revision": 1,
+  "title": "语言变体的社会分层",
+  "originalTitle": "Social Stratification of Linguistic Variables",
+  "disciplines": [
+    "社会语言学"
+  ],
+  "kind": "研究方法与概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "具体例子来自纽约的一项研究，群体关联不能用作个人身份诊断。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "播客剪辑师想给受访者做一份口音档案。剪第一段时，他把一个词尾记成甲种读法。再听十分钟，同一个人又用了乙种。既然每个人都可能换来换去，研究者为什么还能从发音里看出群体差别？"
+  },
+  "sections": [
+    {
+      "heading": "统计一次选择有多少机会",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一个词尾有几种常见读法时，研究者可以先找出每位说话者有机会使用它的地方，再看各自用了哪一种。群体差异可以表现为比例上的倾向，完全不需要某一群人从头到尾只发一种音。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "一位嘉宾谈跑步时频繁用到这个词尾，另一位只用了两回。单看录音里某种读法出现几次，爱谈跑步的那位可能两种都更多。把可选择的机会算进去，问题才对得上。"
+        }
+      ]
+    },
+    {
+      "heading": "分组也要有来历",
+      "covers": [
+        "mechanism",
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "拉博夫研究纽约曼哈顿下东区英语时，用职业、教育和收入来划分社会阶层。教材介绍的例子里，英语词尾 ing 的一种读法在不同组中出现的频率有系统差异。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这些指标只是特定调查对社会位置的处理。谈话对象、录音场合也可能影响发音。某组用得多，不能倒过来听见一个词就猜定说话人的收入。"
+        },
+        {
+          "type": "example",
+          "text": "剪辑师最终保留了两段读法，还把主持人刚问过的话也留了下来。嘉宾前一次在照稿念名字，后一次已经跟朋友聊起了比赛。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Anderson et al. (2022). Essentials of Linguistics, 2nd ed. · 10.7 Sociolinguistic correlations: Social status",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/10-7-sociolinguistic-correlations-social-status/",
+      "locator": "10.7 Sociolinguistic correlations: Social status 正文及例句",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000076",
+      "relation": "contrast",
+      "reason": "语体看场合内的切换，分层研究比较不同群体选择变体的频率。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}
