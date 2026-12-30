@@ -231,7 +231,7 @@ mark { color: var(--gold); background: #f0c6811c; }
   .brand { font-size: 1.57rem; }
 }
 
-/* Each page snaps independently. Extra-large text can extend a page naturally. */
+/* Only the current card can move inside this viewport. */
 main.deck {
   height: calc(100vh - var(--top));
   height: calc(100dvh - var(--top));
@@ -244,9 +244,11 @@ main.deck {
   position: relative;
   flex: 1;
   min-height: 0;
-  overflow-y: auto;
+  overflow: hidden auto;
   overscroll-behavior-y: contain;
-  scroll-snap-type: y mandatory;
+  touch-action: pan-x pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
   scrollbar-width: none;
 }
 .deck #list::-webkit-scrollbar { display: none; }
@@ -254,8 +256,7 @@ main.deck {
   min-height: 100%;
   display: grid;
   padding: clamp(9px, 2vh, 22px) 1px 3px;
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
+  transform-origin: 50% 65%;
 }
 .sheet {
   --inset: clamp(16px, 5.3vw, 32px);

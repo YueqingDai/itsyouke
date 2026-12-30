@@ -13,10 +13,10 @@
   const titles = { feed: "漫游", deck: "卡片", gallery: "图集", recent: "最近读过", saved: "我的收藏", search: "搜索", related: "换个视角" };
   const pager = $("#pager");
   const viewer = $("#viewer"), canvas = $("#canvas"), photo = $("#photo");
-  const galleryIds = () => allIds.filter(id => cards.get(id).preview);
+  const galleryIds = () => feed.ids.filter(id => cards.get(id).preview);
   const key = "itsyouke.bility.v1";
   const cache = new Map(), stack = [];
-  let cards, catalog, local, index, view, feed, lastTab = "recent", allIds, state = {};
+  let cards, catalog, local, index, view, feed, deckView, lastTab = "recent", allIds, state = {};
   let top = 0, frame, timer, toastTimer, ticket = 0, painted = false, blocked = false;
   const makeView = (mode, props = {}) => ({
     mode, open: new Set(), refs: new Set(), notes: new Set(), ids: [], anchor: null, limit: 14, ...props
@@ -73,37 +73,21 @@
     return cache.get(id);
   }
 
-  function shuffled(ids, previous) {
-    const pool = [...ids];
+  function nextRound(previous) {
+    const pool = [...allIds];
     for (let i = pool.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [pool[i], pool[j]] = [pool[j], pool[i]];
     }
-    const field = id => cards.get(id)?.disciplines[0];
-    for (let i = 0; i < pool.length; i++) {
-      const prev = i ? pool[i - 1] : previous;
-      if (field(pool[i]) !== field(prev)) continue;
-      let j = i + 1;
-      while (j < pool.length && field(pool[j]) === field(prev)) j++;
-      if (j < pool.length) [pool[i], pool[j]] = [pool[j], pool[i]];
+    if (previous && pool.length > 1 && pool[0] === previous) {
+      const j = 1 + Math.floor(Math.random() * (pool.length - 1));
+      [pool[0], pool[j]] = [pool[j], pool[0]];
     }
     return pool;
   }
 
-  function nextRound(previous) {
-    const seen = allIds.filter(id => state.recent[id]);
-    const first = shuffled(allIds.filter(id => !state.recent[id]), previous);
-    const ids = first.concat(shuffled(seen, first.at(-1) || previous));
-    // Open the very first visit on a landscape. Keep existing reading order on return.
-    if (!previous && !seen.length && ids.includes("b000029")) {
-      ids.unshift(...ids.splice(ids.indexOf("b000029"), 1));
-    }
-    return ids;
-  }
-
   function save() {
     if (!feed || blocked) return;
-    state.feed = { ids: feed.ids, open: [...feed.open], refs: [...feed.refs], notes: [...feed.notes], anchor: feed.anchor };
     try { localStorage.setItem(key, JSON.stringify(state)); }
     catch {
       blocked = true;
@@ -114,7 +98,7 @@
   // Anchor the current article, not a page pixel count that changes when other articles expand.
   function remember() {
     if (!painted || !list.children.length) return;
-    if (view.mode === "deck") { updatePosition(); return; }
+    if (view.mode === "deck") return;
     const current = list.children[0].getBoundingClientRect().top >= top
       ? list.firstElementChild : [...list.children].find(el => el.getBoundingClientRect().bottom > top + 1);
     if (!current) return;
@@ -254,45 +238,122 @@
     </section>`;
   }
 
-  function updatePosition() {
-    if (view?.mode !== "deck" || !list.childElementCount) return;
-    const midpoint = list.scrollTop + list.clientHeight / 2;
-    let n = view.position ?? 0;
-    while (n > 0 && list.children[n].offsetTop > midpoint) n--;
-    while (n + 1 < list.childElementCount && list.children[n + 1].offsetTop <= midpoint) n++;
-    if (view.position === n) return;
-    view.position = n;
-    const last = n === view.ids.length - 1;
-    $("#position").textContent = String(n + 1).padStart(2, "0") + " / " + view.ids.length;
-    $(".track span").style.width = (n + 1) / view.ids.length * 100 + "%";
+  // Keep just one card mounted. The next card is created only after release and exit.
+  let drag, turning = false, wheelTime = 0, wheelDistance = 0, wheelUsed = false;
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  function renderDeck(v) {
+    const n = v.position, last = n === v.ids.length - 1;
+    list.innerHTML = slide(v.ids[n], n);
+    list.scrollTop = 0;
+    $("#position").textContent = String(n + 1).padStart(2, "0") + " / " + v.ids.length;
+    $(".track span").style.width = (n + 1) / v.ids.length * 100 + "%";
     $("#swipe-hint").hidden = n !== 0 || last;
     pager.querySelector('[data-action="prev"]').disabled = !n;
     pager.querySelector('[data-action="next"]').hidden = last;
     pager.querySelector('[data-action="again"]').hidden = !last;
-    state.deckId = view.ids[n];
-    save();
-  }
-
-  function turn(direction) {
-    const target = list.children[view.position + direction];
-    if (!target) return;
-    const smooth = matchMedia("(prefers-reduced-motion: no-preference)").matches;
-    list.scrollTo({ top: target.offsetTop, behavior: smooth ? "smooth" : "instant" });
-  }
-
-  function renderDeck(v) {
-    const previous = new Set((state.deckIds || []).filter(id => cards.has(id)));
-    v.ids = previous.size ? [...previous, ...feed.ids.filter(id => !previous.has(id))] : feed.ids;
-    state.deckIds = v.ids;
-    v.position = null;
-    list.innerHTML = v.ids.map(slide).join("");
-    const current = document.getElementById(state.deckId) || list.firstElementChild;
     window.scrollTo(0, 0);
-    list.scrollTop = current.offsetTop;
-    updatePosition();
     painted = true;
   }
-  list.addEventListener("scroll", updatePosition, { passive: true });
+
+  async function animatePage(page, frames, duration, easing) {
+    if (!reduced.matches && page.animate) {
+      const motion = page.animate(frames, { duration, easing, fill: "forwards" });
+      await motion.finished.catch(() => {});
+      motion.cancel();
+    }
+  }
+
+  async function turn(direction, again = false) {
+    if (view !== deckView || turning || drag || !list.firstElementChild) return;
+    const page = list.firstElementChild, serial = ticket;
+    const next = view.position + direction;
+    const start = page.style.transform || "none";
+    turning = true;
+    try {
+      if (!direction || (!again && !view.ids[next])) {
+        if (start !== "none") {
+          await animatePage(page, [{transform: start}, {transform: "none"}], 270, "cubic-bezier(.18,1.38,.32,1)");
+          page.style.transform = "";
+        }
+        return;
+      }
+      await animatePage(page, [
+        { transform: start, opacity: 1 },
+        { transform: `translate3d(8%,${-104 * direction}%,0) rotate(${direction * 10}deg) scale(.9)`, opacity: 0 }
+      ], 185, "cubic-bezier(.38,.02,.74,.48)");
+      if (ticket !== serial) return;
+      if (again) view.ids = nextRound(view.ids.at(-1));
+      view.position = again ? 0 : next;
+      renderDeck(view);
+      await animatePage(list.firstElementChild, [
+        { transform: `translateY(${direction * 9}%) scale(.83) rotate(${-direction * 4}deg)`, opacity: 0 },
+        { transform: `translateY(${-direction * .7}%) scale(1.012) rotate(${direction * .35}deg)`, opacity: 1, offset: .76 },
+        { transform: "none", opacity: 1 }
+      ], 310, "cubic-bezier(.18,.72,.32,1)");
+    } finally {
+      if (ticket === serial) turning = false;
+    }
+  }
+
+  list.addEventListener("dragstart", e => { if (view === deckView) e.preventDefault(); });
+  list.addEventListener("pointerdown", e => {
+    if (!deckView || view !== deckView || turning || !allIds.length) return;
+    if (!e.isPrimary) { cancelDrag(); return; }
+    if (e.button !== 0) return;
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, time: e.timeStamp, scroll: list.scrollTop };
+  });
+  list.addEventListener("pointermove", e => {
+    if (drag?.id !== e.pointerId) return;
+    const dy = e.clientY - drag.y;
+    if (!drag.moved) {
+      if (Math.hypot(e.clientX - drag.x, dy) < 8) return;
+      if (Math.abs(e.clientX - drag.x) > Math.abs(dy)) { drag = null; return; }
+      drag.moved = true;
+      list.setPointerCapture(e.pointerId);
+      // Allow large fonts to scroll inside an oversized card before turning it.
+      drag.scrolling = dy > 0 ? drag.scroll > 1 : drag.scroll + list.clientHeight < list.scrollHeight - 1;
+    }
+    if (drag.scrolling) { list.scrollTop = drag.scroll - dy; return; }
+    const canTurn = view.ids[view.position - Math.sign(dy)];
+    const distance = dy / (1 + Math.abs(dy) / (list.clientHeight * (canTurn ? .62 : .07)));
+    const t = distance / list.clientHeight;
+    if (!reduced.matches) list.firstElementChild.style.transform =
+      `translateY(${distance}px) rotate(${-t * 9}deg) scale(${1 - .19 * Math.abs(t)})`;
+  });
+  function cancelDrag() {
+    const moved = drag?.moved;
+    drag = null;
+    if (moved) turn(0);
+  }
+  list.addEventListener("pointercancel", cancelDrag);
+  // A touch starting on a child releases its implicit capture when the list takes over.
+  list.addEventListener("lostpointercapture", e => {
+    if (e.target === list && drag?.id === e.pointerId) cancelDrag();
+  });
+  list.addEventListener("pointerup", e => {
+    if (drag?.id !== e.pointerId) return;
+    const start = drag;
+    drag = null;
+    if (!start.moved || start.scrolling) return;
+    const dy = start.y - e.clientY, distance = Math.abs(dy);
+    const flick = distance >= 40 && distance / Math.max(1, e.timeStamp - start.time) > .65;
+    const committed = distance >= Math.min(100, list.clientHeight * .16) || flick;
+    turn(committed ? Math.sign(dy) : 0);
+  });
+  list.addEventListener("wheel", e => {
+    if (view !== deckView || e.ctrlKey || !e.deltaY || !allIds.length) return;
+    if (e.deltaY > 0 ? list.scrollTop + list.clientHeight < list.scrollHeight - 1 : list.scrollTop > 1) return;
+    e.preventDefault();
+    if (e.timeStamp - wheelTime > 180 || wheelDistance * e.deltaY < 0) {
+      wheelDistance = 0;
+      wheelUsed = false;
+    }
+    wheelTime = e.timeStamp;
+    wheelDistance += e.deltaY * (e.deltaMode ? 32 : 1);
+    if (wheelUsed || Math.abs(wheelDistance) < 35) return;
+    wheelUsed = true;
+    turn(Math.sign(wheelDistance));
+  }, { passive: false });
 
   function card(id) {
     const c = cards.get(id), open = view.open.has(id);
@@ -427,6 +488,8 @@
 
   async function render() {
     const serial = ++ticket, v = view;
+    drag = null;
+    turning = false;
     painted = false;
     observer.disconnect();
     list.replaceChildren();
@@ -584,7 +647,7 @@
 
   document.addEventListener("click", event => {
     const button = event.target.closest("[data-action]");
-    if (!button || !view) return;
+    if (!button || !view || (turning && button.closest(".deck"))) return;
     const act = button.dataset.action;
     const id = button.closest("[data-id]")?.dataset.id;
     const el = id && document.getElementById(id);
@@ -592,16 +655,10 @@
       case "picture": showPicture(id, button.dataset.file).catch(() => toast("图片未能打开，请重试")); break;
       case "zoom": zoom(); break;
       case "dismiss": dismiss(); break;
-      case "deck": if (view.mode !== "deck") go(makeView("deck")); break;
+      case "deck": if (view !== deckView) go(deckView); break;
       case "prev": turn(-1); break;
       case "next": turn(1); break;
-      case "again": {
-        const ids = nextRound(state.deckId);
-        state.deckIds = ids;
-        state.deckId = ids[0];
-        render();
-        break;
-      }
+      case "again": turn(1, true); break;
       case "gallery":
         if (view.mode !== "gallery") go(makeView("gallery"));
         else window.scrollTo(0, 0);
@@ -689,7 +746,7 @@
   });
   addEventListener("hashchange", () => {
     if (!view || stack.length || viewer.open) return;
-    if (location.hash === "#cards" && view.mode !== "deck") go(makeView("deck"));
+    if (location.hash === "#cards" && view !== deckView) go(deckView);
     else if (!location.hash && view.mode === "deck") go(feed);
   });
   addEventListener("scroll", scrollUpdate, { passive: true });
@@ -706,16 +763,14 @@
     try { state = JSON.parse(localStorage.getItem(key)) || {}; } catch { state = {}; }
     state.saved ||= {};
     state.recent ||= {};
-    const prev = state.feed || {};
-    const previous = new Set((prev.ids || []).filter(id => cards.has(id)));
-    const ids = previous.size ? [...previous, ...shuffled(allIds.filter(id => !previous.has(id)))] : nextRound();
-    feed = makeView("feed", { ids, open: new Set(prev.open), refs: new Set(prev.refs), notes: new Set(prev.notes), anchor: prev.anchor });
-    view = location.hash === "#cards" ? makeView("deck") : feed;
+    const ids = nextRound(state.first || state.feed?.ids?.[0]);
+    // Order and reading positions belong to this visit, including returns from articles.
+    state = { saved: state.saved, recent: state.recent, first: ids[0] };
+    feed = makeView("feed", { ids });
+    deckView = makeView("deck", { ids, position: 0 });
+    view = location.hash === "#cards" ? deckView : feed;
     await render();
     save();
-    document.fonts.ready.then(() => {
-      if (view === feed && prev.anchor && feed.anchor === prev.anchor) restore(feed);
-    });
   }
   start().catch(error => {
     console.error(error);
