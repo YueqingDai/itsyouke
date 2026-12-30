@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "b000038",
+  "revision": 3,
+  "title": "现成品艺术",
+  "originalTitle": "Readymade",
+  "aliases": [
+    "现成品",
+    "杜尚现成品",
+    "Ready-made"
+  ],
+  "disciplines": [
+    "艺术史",
+    "美学"
+  ],
+  "tags": [
+    "选择",
+    "展陈",
+    "自行车轮"
+  ],
+  "people": [
+    {
+      "name": "马塞尔·杜尚",
+      "role": "提出并实践这一观念的艺术家",
+      "aliases": [
+        "Marcel Duchamp"
+      ]
+    }
+  ],
+  "kind": "艺术观念",
+  "evidence": {
+    "status": "contextual",
+    "note": "依据现代艺术博物馆对杜尚作品的归类，讨论选择和指定物件的创作方式。作品价值的判断属于美学讨论。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "修车铺里，一只前轮倒立在凳子上，来人会问师傅什么时候能装好。把这件东西端到空白展厅里，给它挂上作者、年份和作品名，大家开始沿着凳子慢慢绕圈。"
+  },
+  "sections": [
+    {
+      "heading": "轮子和凳子都已经做好了",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "杜尚回忆，一九一三年他把一个自行车轮固定在厨房凳上，看着它转动。纽约现代艺术博物馆收藏的《自行车轮》是后来的一九五一年版本，最早那件已经遗失。区分这两个年份很重要，我们今天对着照片看到的实物，和那次最初的尝试隔了近四十年。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "现成品艺术把创作中的一个动作单独推到了前台，选择。艺术家可以挑出一件已经制成的日用品，改变摆放方式、签名，或者指定它作为作品。《自行车轮》还把两件有实际用途的东西组合到一起，属于杜尚所说的辅助现成品。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "从能不能骑到为什么转",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "在自行车上，轮子的好坏可以看它滚得顺不顺、能不能把人带去别处。固定到凳子上以后，它仍然能转，却一步也走不了。凳子支撑起轮子，同时也让人没法照常坐下。两个熟悉的用途在这里互相挡住了。同样是转了一圈，在路上可以量出走了多远，在这里却只剩下辐条掠过眼前的节奏。"
+        },
+        {
+          "type": "view",
+          "text": "杜尚谈起这个组合时，还提到自己喜欢看轮子转动，那种安定的感受让他联想到炉火。把作品理解成一个关于艺术定义的提问，很容易漏掉这份具体的观看乐趣。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000038-wheel-ink.png",
+          "alt": "车轮支架与凳面相接，轮心固定，环形箭头表示轮子原地转动。此图不复原馆藏版本。",
+          "caption": "轮与凳的功能关系示意。仅说明旋转和支撑，作品实物请见文末馆藏资料。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "展厅里还有一把折叠椅",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "假设看守员离开座位，临时把折叠椅留在《自行车轮》旁。它也出自工厂，也在展厅里，却未必有人把它登记成另一件藏品。"
+        },
+        {
+          "type": "editorial",
+          "text": "同样的地点和材料并不能替我们回答，谁作出了选择，这件物品以什么身份被展示，又希望别人怎样看它。现成品把这些原本躲在制作工艺后面的问题露了出来。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "MoMA | Marcel Duchamp. Bicycle Wheel. New York, 1951 (third version, after lost original of 1913)",
+      "url": "https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/marcel-duchamp-bicycle-wheel-new-york-1951-third-version-after-lost-original-of-1913/",
+      "locator": "纽约现代艺术博物馆教学页，作品版本、现成品和辅助现成品的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

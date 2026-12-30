@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "b000008",
+  "revision": 1,
+  "title": "外适应",
+  "originalTitle": "Exaptation",
+  "aliases": [
+    "扩展适应",
+    "转用适应",
+    "异功能适应"
+  ],
+  "disciplines": [
+    "演化生物学",
+    "科学哲学"
+  ],
+  "tags": [
+    "自然选择",
+    "性状转用",
+    "羽毛",
+    "功能起源"
+  ],
+  "people": [
+    {
+      "name": "斯蒂芬·杰伊·古尔德",
+      "role": "术语共同提出者",
+      "aliases": [
+        "Stephen Jay Gould"
+      ]
+    },
+    {
+      "name": "伊丽莎白·弗尔巴",
+      "role": "术语共同提出者",
+      "aliases": [
+        "Elisabeth S. Vrba"
+      ]
+    }
+  ],
+  "kind": "学术概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "外适应区分性状的当前作用与演化起源。羽毛的早期用途在原文中是说明概念的假设情境。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "analogy",
+    "text": "旧厂房改成了画廊。屋顶朝北的一排高窗给画布铺上柔和的光，连最挑剔的策展人也很满意。翻到旧照片才知道，这片光最早照着的是一排需要辨认细线的织机。"
+  },
+  "sections": [
+    {
+      "heading": "好用的东西有两段历史",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "古尔德和弗尔巴注意到，生物学家说一个性状很适合做某件事时，可能在谈两件不同的事。一件是它今天确实有用，能让具有这种性状的个体留下更多后代。另一件是它的祖先当初之所以逐渐具有这个性状，正是因为当时做这件事有利。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "两位作者把一种容易被漏掉的情况称为外适应。某个已有的性状后来派上了新用场，提高了生物的适合度，但最初塑造它的自然选择针对的是别的用途。还有一种可能，它起先只是别的变化顺带产生的结果。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "先有覆盖物，再有飞行用途",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "论文用羽毛提出一个假设。设想某种祖先身上的覆盖物有助于保温，保温更好的个体较容易留下后代。经过许多代，这种覆盖物已经相当发达。后来，一些个体在运动中又能借助它与空气相互作用，从中得到新的好处。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "照这个设想，前一阶段就能解释一只还不能飞的动物为什么会长出这些结构。等到羽毛开始协助空中运动，影响飞行表现的差异又可能受到选择。于是，原有结构的转用和后来更有利于飞行的改造，可以先后发生在同一片羽毛上。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "今天的用途不能替昨天作证",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "作者在讲羽毛之前特意交代，他们借这套情境厘清词义，并没有在文中认定这就是羽毛的真实起源。要判断具体历史，仍需独立证据来排列结构和行为出现的先后。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "analogy",
+          "text": "高窗的旧照片能给厂房的历史定年。生物没有替后代预留用途的建筑师。看到一片羽毛在风里表现得多么出色，也还缺少那张能告诉我们它最初用来做什么的“旧照片”。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "original",
+      "citation": "Stephen Jay Gould & Elisabeth S. Vrba (1982). Exaptation—a Missing Term in the Science of Form. Paleobiology, 8(1), 4–15.",
+      "url": "https://inters.org/files/gouldvrba1982_1.pdf",
+      "locator": "摘要、表 1 及 Feathers and flight—sequential exaptation in the evolution of birds 段落。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

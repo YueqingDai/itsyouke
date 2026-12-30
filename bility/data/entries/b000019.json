@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "b000019",
+  "revision": 1,
+  "title": "沉没成本效应",
+  "originalTitle": "Sunk Cost Effect",
+  "aliases": [
+    "沉没成本谬误",
+    "沉没成本偏误"
+  ],
+  "disciplines": [
+    "行为经济学",
+    "心理学"
+  ],
+  "tags": [
+    "决策",
+    "时间投入",
+    "剧院季票"
+  ],
+  "people": [
+    {
+      "name": "哈尔·阿克斯",
+      "role": "研究者",
+      "aliases": [
+        "Hal R. Arkes"
+      ]
+    },
+    {
+      "name": "凯瑟琳·布卢默",
+      "role": "研究者",
+      "aliases": [
+        "Catherine Blumer"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "季票观察和决策实验支持既往投入影响后续选择。继续投入也可能有独立的未来收益。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "晚上九点，电影还剩一个小时。你已经第三次打开手机看时间了。朋友说楼下那家面店快打烊了，你指指票根，“花了八十块呢，怎么也得看完。”"
+  },
+  "sections": [
+    {
+      "heading": "退不了的票和还没花掉的时间",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "做决定的这一刻，过去投入的钱、时间和力气里，已经无法通过改变选择收回的部分，叫沉没成本。过去投入得越多，人有时越愿意把一件事继续做下去，哪怕将来能得到的东西并没有跟着增加。这种倾向叫沉没成本效应。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "现在离场，票钱花了八十元。留下来，票钱也花了八十元。两张账单上真正有差别的地方，是接下来的一个小时可以用来吃碗面，还是留在座位上等一个也许会让人改观的结尾。"
+        }
+      ]
+    },
+    {
+      "heading": "同一季演出，不同的票价",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "阿克斯和布卢默研究过购买剧院季票的观众。在接下来的六个月里，起初为整季演出支付较高票价的人，实际到场看了更多场戏。到了某一场开演前，他们手里都已经有了入场资格。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "研究者讨论了一种解释。空着一个已经付过钱的座位，容易让人觉得自己白花了钱。进场坐下，至少可以把这张票从“浪费了”改记成“用过了”。这份避免浪费的愿望，可能把行动推向继续的一边。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "明天还用得上的东西",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "假设你画一幅插画花了十天。草稿留下的图层能让你再用半天就完成交付，换个方案却要重画五天。此时选择画完有个很具体的理由，手边这些成果能节省接下来的工时。昨天画过的十个小时已经要不回来，今天打开文件仍能继续编辑的线稿，却是此刻可以使用的资源。"
+        },
+        {
+          "type": "editorial",
+          "text": "试着设想今天早上有人免费把同样的半成品交给你。你还愿意花半天画完吗？这个设想保留了现有成果，只拿掉“我已经在它身上花了十天”的那份不甘心。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "H. R. Arkes & C. Blumer (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes, 35, 124–140.",
+      "url": "https://doi.org/10.1016/0749-5978(85)90049-4",
+      "locator": "摘要，剧院季票头六个月的出席情况和避免浪费的解释。",
+      "access": "abstract"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

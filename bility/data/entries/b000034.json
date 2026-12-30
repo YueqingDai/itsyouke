@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "b000034",
+  "revision": 3,
+  "title": "地下水降落漏斗",
+  "originalTitle": "Cone of Depression",
+  "aliases": [
+    "降深漏斗",
+    "地下水位降落漏斗"
+  ],
+  "disciplines": [
+    "水文地质学"
+  ],
+  "tags": [
+    "地下水位",
+    "含水层",
+    "抽水井"
+  ],
+  "people": [],
+  "kind": "水文现象",
+  "evidence": {
+    "status": "supported",
+    "note": "文中以潜水含水层为例，漏斗表示抽水井附近水位降低形成的空间分布，形状受补给和地层影响。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "村口新井启用后，隔壁菜园的老井先是要把吊桶的绳子加长，到了夏末，桶底偶尔已经碰到井底。顺着田埂往外走一公里，另一口差不多深的井却还能打上水。"
+  },
+  "sections": [
+    {
+      "heading": "漏斗画在水位线上",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "许多地下水储存在砂砾之间的孔隙或岩石裂隙里。以没有封闭顶盖的含水层为例，往下到孔隙基本被水填满的地带，它的上边界就是地下水位面。井在抽水时，周围的水位面会向井口所在的位置低下去，形成一个叫降落漏斗的形状。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "可以把它想象成一张用水位读数拼起来的地形图。图上那块凹陷并没有把砂石一起挖走。你在地面上走过这片田，鞋底下面依旧可能平平整整。"
+        }
+      ]
+    },
+    {
+      "heading": "最近的井先感受到变化",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "抽水开始，井内的水位先降低。附近较高水位处的水向井里流，补上抽走的部分。水穿过砂砾需要时间，井旁补进来的量一时赶不上抽出的量，水位差就会建立起来。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "在一块原本水位平缓、土层比较均匀的地里，从抽水井向外隔一段距离设一个观察孔。把各孔水位和抽水前的读数相减，靠井的孔通常降得更多。把这些读数画成一条剖面线，就能看到漏斗的一边。如果地里横穿着一条容易透水的砂带，同样远的两个孔，还可能因为地下水流过的路径不同而出现不同的读数。地图上那只漏斗不一定是个规整的圆。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000034-well-ink.png",
+          "alt": "平坦地面下水位在抽水井处下降，近处浅井井底高于新水位，远处井仍深入水层。",
+          "caption": "均匀潜水层的理想剖面。虚线为原水位，实线为抽水后水位，地表没有塌陷。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "同样一根短绳也有别的解释",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "浅井底部原本只伸到水面以下一点，水位稍降就会见底。旁边较深的井可能仍然有水。另一种可能是整个地区这个季节降雨偏少，地下水补给减弱，许多井都在一起下降。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "若想把两种变化分开，可以对照新井启停的时间和远近观察孔的连续读数。只有一次吊桶见底的经历，很难复原那张看不见的水位地图。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Aquifers and Groundwater | U.S. Geological Survey",
+      "url": "https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater",
+      "locator": "美国地质调查局关于抽水井附近水位图、地下水补给和承压含水层的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "b000035",
+  "revision": 3,
+  "title": "一点透视",
+  "originalTitle": "One-Point Perspective",
+  "aliases": [
+    "单点透视",
+    "平行透视"
+  ],
+  "disciplines": [
+    "绘画",
+    "建筑表现"
+  ],
+  "tags": [
+    "视平线",
+    "灭点",
+    "线性透视"
+  ],
+  "people": [],
+  "kind": "表现技法",
+  "evidence": {
+    "status": "contextual",
+    "note": "平视且正对一组平行于画面的立面时，向纵深延伸的一组平行线共用一个灭点。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "租房照片里的走廊长得像通道尽头还有另一栋楼。你拿尺子贴着屏幕，把地砖两侧的缝往远处延长，又沿天花板两边的线条描了一遍。四支笔迹都挤到了尽头那盏壁灯旁边。"
+  },
+  "sections": [
+    {
+      "heading": "在玻璃上描一条走廊",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "画家想在平纸上留住这种深度感，可以先画一条代表眼睛高度的视平线，在上面标一个灭点。正对走廊尽头站好，沿走廊向前伸展的平行边在画面里越走越近，延长后汇到同一点。这是线性透视中常用的一点透视。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "在眼睛与走廊之间想象一块竖直玻璃。闭上一只眼，固定头的位置，隔着玻璃点出每扇门的四个角。近门占去好大一片，远处同样大的门，四个点却挤在一起。"
+        }
+      ]
+    },
+    {
+      "heading": "越来越窄的那几块地砖",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "从眼睛向远处地砖的左右两端各拉一根细线，在玻璃上截出两点。砖往远处挪，两根线张开的角度就变小，玻璃上的两个点也会靠近。等宽的走廊就是这样在纸上收窄的。"
+        },
+        {
+          "type": "example",
+          "text": "试着在画好的两条墙脚线之间添一排正方形地砖。如果从下往上每隔一厘米就画一条横缝，尽头的砖会像被拉长了一样。想画出地面等距的节奏，越远的横缝在纸上就得挨得越紧。还可以把相机从眼睛的高度降到膝盖的位置，保持镜头朝向水平。视平线也会跟着降低。刚才看得见顶面的矮柜，这会儿可能只剩下正面的两扇柜门。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000035-perspective-ink.png",
+          "alt": "走廊的四条纵深边延伸后交于视平线上的一点，地砖横缝越远间距越小。",
+          "caption": "看走廊两侧和地砖的纵深方向。金色辅助线指向同一个灭点，横向砖缝越远，间隔越小。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "墙角转过来以后",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "现在走到楼外，斜着看建筑的一个墙角。左右两面墙各自向远处退去，水平边的实际方向也分成了两组。若仍逼着它们都奔向同一个点，房子看上去就会歪。"
+        },
+        {
+          "type": "editorial",
+          "text": "原来那幅走廊图里也有许多线从来不需要经过灭点，比如正对你的门框上沿。动笔前先分清哪些边在现实里同向延伸，才能知道哪些线该在纸上相遇。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Smarthistory – A-level: Glossary",
+      "url": "https://smarthistory.org/glossary-2/",
+      "locator": "Smarthistory 词汇表中 Linear Perspective 关于地平线、灭点与纵深线的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000036",
+      "relation": "contrast",
+      "reason": "当画面里没有地砖或墙角，远近还可以借明暗对比和颜色表现。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

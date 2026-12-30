@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "b000022",
+  "revision": 3,
+  "title": "孔多塞悖论",
+  "originalTitle": "Condorcet Paradox",
+  "aliases": [
+    "投票悖论",
+    "循环多数",
+    "康多塞悖论"
+  ],
+  "disciplines": [
+    "社会选择理论",
+    "政治学"
+  ],
+  "tags": [
+    "多数决",
+    "议程",
+    "传递性"
+  ],
+  "people": [
+    {
+      "name": "孔多塞侯爵",
+      "role": "提出经典观察",
+      "aliases": [
+        "Marquis de Condorcet"
+      ]
+    }
+  ],
+  "kind": "数学现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "三个以上备选项进行两两多数比较时，群体排序可能出现循环。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "三个合租室友要给客厅添一件家具。沙发赢了书柜，书柜赢了长桌。房东以为可以直接去订沙发了，最后问了一句沙发和长桌更喜欢哪个，长桌居然赢了。"
+  },
+  "sections": [
+    {
+      "heading": "每个人都排得很清楚",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "甲最爱沙发，其次书柜，最后长桌。乙最爱书柜，其次长桌，最后沙发。丙最爱长桌，其次沙发，最后书柜。三个人各自把最想要的写在前面，谁也没有在半路改口。"
+        },
+        {
+          "type": "view",
+          "text": "一个人把沙发排在书柜前，又把书柜排在长桌前，那么他也把沙发排在长桌前。这种前后连得起来的性质叫传递性。孔多塞发现，哪怕每个人的排序都符合这个条件，把个人意见按多数票合起来以后，这条性质仍然可能消失。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "每一轮都是二比一",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "单挑沙发和书柜，甲和丙都选沙发。只摆出书柜和长桌，甲和乙都选书柜。到了长桌和沙发这一轮，乙和丙站到了一边。把记录里的姓名擦掉，只留下“多数人喜欢”，就很容易忘记这三次的多数人每回都换了一位成员。"
+        },
+        {
+          "type": "editorial",
+          "text": "这也让安排比赛顺序的人有了影响结果的机会。如果规定先比两件，胜者再和第三件比，先让沙发淘汰书柜，长桌就能最后胜出。先让书柜淘汰长桌，最后胜出的却会是沙发。三份原始排序甚至可以在会议开始前就封进信封。只要改一下开票的顺序，最后搬回家的家具就会变。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000022-cycle-ink.png",
+          "alt": "甲丙支持沙发胜书柜，甲乙支持书柜胜长桌，乙丙支持长桌胜沙发，三轮都是二比一。",
+          "caption": "箭头由胜者指向败者，旁边是投给胜者的两个人。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "从循环里找不到擂主",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "能在两两比较中击败其余每一项的选择，叫孔多塞赢家。在这间客厅里，无论选定哪一件，都能马上找到另一件把它比下去。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这并不预言所有三人会议都会兜圈子。只要甲和乙都把书柜改列第一，任何一件家具单独来挑战，书柜都能拿到至少两票。原来的故事说明的是一种可能性，个人排序各有条理，也无法保证多数票会自动给出一张同样有条理的总榜。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Stanford Encyclopedia of Philosophy. Voting Methods",
+      "url": "https://plato.stanford.edu/entries/voting-methods/",
+      "locator": "Condorcet Paradox 段落，三种排序与多数循环的例子。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

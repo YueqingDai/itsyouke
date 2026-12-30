@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "b000016",
+  "revision": 3,
+  "title": "橡胶手错觉",
+  "originalTitle": "Rubber Hand Illusion",
+  "aliases": [
+    "橡皮手错觉",
+    "假手错觉",
+    "RHI"
+  ],
+  "disciplines": [
+    "实验心理学",
+    "认知科学"
+  ],
+  "tags": [
+    "身体所有感",
+    "本体感觉漂移",
+    "多感官整合"
+  ],
+  "people": [
+    {
+      "name": "杰米·沃德",
+      "role": "研究者",
+      "aliases": [
+        "Jamie Ward"
+      ]
+    },
+    {
+      "name": "玛丽克·罗德",
+      "role": "研究者",
+      "aliases": [
+        "Marieke Rohde"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "看见和感到的触摸相符时，更容易出现假手属于自己的体验。只靠手指位置误差无法判定体验强度。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "桌上有只橡胶做的左手。刷子沿着它的食指慢慢扫过，你藏在挡板后的左手也在同一刻有了毛茸茸的触感。过了一阵，那阵痒仿佛出现在了你看得见的指尖上。"
+  },
+  "sections": [
+    {
+      "heading": "身体边界的一次小小移动",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "有些参加者明知道桌上的手是假的，却逐渐产生它属于自己的感觉。研究者把这类体验称为橡胶手错觉。这里说的身体所有感，是一种直接的“这是我身体的一部分”的感受。一个人完全可以一边感到惊讶，一边清楚地说出道具是用什么做的。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "眼睛给出触摸发生的位置，皮肤传来触摸的时间和质感。两边越能对上，把它们理解为同一件事就越说得通。于是有个值得拆开检验的细节，时间对得上，质感却对不上，会发生什么？"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000016-hand-ink.png",
+          "alt": "挡板左侧是被遮住的左手，右侧是可见的橡胶左手，两支刷子同时触碰食指。",
+          "caption": "两只左手同步受触的布局示意，虚线表示观察者看不见的真手。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "铅笔尖和画笔的差别",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "沃德等人在实验中换了触碰两只手的工具。比如眼前接触假手的是铅笔，真手感受到的却是画笔。与看见的工具和触感相符时相比，工具看着不一样、预期的触感也不一样时，错觉减弱了。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "戴着头显时，看见虚拟指尖碰到一张硬桌面，手里却恰好捏到软海绵，可以体会这种线索彼此打架的感觉。至于虚拟手会不会因此显得陌生，还需要另外测试。也可以让人分别评价两件事，一件是触碰的时刻有多准确，另一件是触碰的东西像不像自己看见的那件。"
+        }
+      ]
+    },
+    {
+      "heading": "指偏了，也可能没认领",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "另一组研究让参加者用光点判断真手手指的位置。研究人员频繁测量时，即便两只手受到的触摸不同步，甚至只看着假手，真手的主观位置也可能向假手偏移。",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "“我觉得手指靠左两厘米”和“我觉得那只手是我的”是两份不同的报告。一个装置即使能稳定地让人指偏，也还需要问问体验者，那只手在感觉上究竟属于谁。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "J. Ward, A. Mensah & K. Jünemann (2015). The rubber hand illusion depends on the tactile congruency of the observed and felt touch. JEP: Human Perception and Performance, 41, 1203–1208.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26191614/",
+      "locator": "摘要，触摸工具相符与不相符的比较。",
+      "access": "abstract"
+    },
+    {
+      "id": "s2",
+      "role": "study",
+      "citation": "M. Rohde et al. (2011). The Rubber Hand Illusion: Feeling of Ownership and Proprioceptive Drift Do Not Go Hand in Hand. PLOS ONE, 6, e21659.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21738756/",
+      "locator": "摘要，实验一和二的位置判断及对照条件。",
+      "access": "abstract"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

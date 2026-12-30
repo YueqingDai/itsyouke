@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "b000033",
+  "revision": 1,
+  "title": "城市热岛",
+  "originalTitle": "Urban Heat Island",
+  "aliases": [
+    "热岛效应",
+    "城市热岛效应",
+    "UHI"
+  ],
+  "disciplines": [
+    "城市气候学",
+    "城市设计"
+  ],
+  "tags": [
+    "地表温度",
+    "蓄热",
+    "蒸腾"
+  ],
+  "people": [],
+  "kind": "观测现象",
+  "evidence": {
+    "status": "supported",
+    "note": "建成区与郊外的温差随时段、天气和测量对象改变。地表温度与近地空气温度需分别比较。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "夏夜十点，骑车从河边的苗圃回家。过了高架，进入两侧都是楼房的老商业街，迎面吹来的风像刚关火的烤箱。明明太阳已经落下去好几个钟头了。"
+  },
+  "sections": [
+    {
+      "heading": "给夜晚画一张等温图",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在同一时段，把城市建成区和周围郊野的温度标在地图上，有些较热的区域会像岛屿一样浮出来。城市热岛描述的就是这种相对偏暖的现象。岛的轮廓跟建筑、植被、道路和水面怎样分布有关，未必沿着行政区划的边界走。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "要让骑车人沿路的感受变成可以比较的数字，可以在苗圃和商业街各放一支同样的温度计，离地一样高，避开直射阳光和空调排风口，同时记录一个昼夜。这样能把地点的差异和骑车路上时间流逝的影响拆开一些。"
+        }
+      ]
+    },
+    {
+      "heading": "同一场日照的几种去向",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "树冠给地面投下阴影。叶片蒸腾、湿润地面的水分蒸发，都要消耗能量。大面积铺装替代植被之后，能用来蒸发的水往往少了，暴露在太阳下的路面和墙体则会吸收并储存热量。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "傍晚以后，石材和铺装里存下的热量慢慢向外释放。密集的建筑相互遮挡，热量也不容易散开。于是郊野已经明显凉下来时，白天晒过的街区还能继续给附近的空气供热。两个街区在午后两点测到相同气温，也可能到了晚上九点才把差距拉开。只看白天的最高温就会错过这一段。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "红色屋顶和行人的高度",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "假设一张卫星热图显示，厂房的深色屋顶比附近草地高出十几度。行人看到的气温预报却只有一两度的差距。两幅图完全可能都测得很准。一幅看的是材料表面，一幅关心人在地面附近呼吸的空气。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "因此，想知道街角新种的树有没有改善候车体验，除了观察屋顶和路面的颜色，还要走到站牌旁边，看看乘客等车时能不能真正站进阴影里。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Urban Heat Islands - Earth Observatory Kids",
+      "url": "https://earthobservatory.nasa.gov/blogs/eokids/wp-content/uploads/sites/6/2018/08/EOKids_201701_UHI.pdf#page=4",
+      "locator": "NASA Earth Observatory Kids 文章中石材和路面蓄热、地面与空气温度的段落。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "reference",
+      "citation": "What Are Heat Islands?",
+      "url": "https://www.epa.gov/heatislands/what-are-heat-islands",
+      "locator": "美国环保署关于植被蒸腾、建筑蓄热、地表与大气热岛的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000032",
+      "relation": "contrast",
+      "reason": "地表反射多少日照也影响能量分配，海冰提供了另一种能改变反射比例的情形。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

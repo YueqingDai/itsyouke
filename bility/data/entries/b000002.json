@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "b000002",
+  "revision": 1,
+  "title": "柠檬市场",
+  "originalTitle": "The Market for Lemons",
+  "aliases": [
+    "旧车市场模型",
+    "柠檬市场理论",
+    "次品市场"
+  ],
+  "disciplines": [
+    "经济学",
+    "信息经济学"
+  ],
+  "tags": [
+    "信息不对称",
+    "逆向选择",
+    "质量不确定性"
+  ],
+  "people": [
+    {
+      "name": "乔治·阿克洛夫",
+      "role": "模型提出者",
+      "aliases": [
+        "George A. Akerlof"
+      ]
+    }
+  ],
+  "kind": "经济模型",
+  "evidence": {
+    "status": "contextual",
+    "note": "模型推论依赖买卖双方掌握的质量信息不同，且买家的报价会改变哪些卖家愿意留下。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "二手镜头挂了一个月，买家都在问有没有摔过。你拍了十张外观照，最高出价还是只有一千五。你决定留着自己用。隔天，另一支外观差不多、对焦偶尔失灵的镜头卖出去了。"
+  },
+  "sections": [
+    {
+      "heading": "买家只能给一批货估价",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在美国英语里，有毛病的车有个绰号，叫“柠檬”。经济学家阿克洛夫用二手车设想了一个市场。车主开过一段时间，逐渐摸清车况。买家在成交前却难以分辨好坏，只好参考在售车辆的整体质量出价。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "这时，一辆保养极好的车能卖多少钱，也受旁边那些差车的影响。好车车主知道自己的车值钱，却很难让一个陌生人在付钱之前也相信这一点。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一千五的报价改变了货架",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "假设有十支镜头，一半对焦可靠，买家愿付两千元，另一半有故障，只值一千元。买家分不出哪支是哪支，暂且照平均数出一千五。好镜头的卖家至少要一千八才肯卖，故障镜头的卖家九百就肯出手。"
+        },
+        {
+          "type": "example",
+          "text": "第一轮报价过后，五支好镜头全部撤下。下一位了解这个过程的买家面对的已经是五支故障镜头。再花一千五就不合算了，他只愿出一千元。即使买卖双方都没说谎，这笔原本双方都能接受的好镜头交易也没能发生。"
+        },
+        {
+          "type": "editorial",
+          "text": "有意思的地方在于，好镜头从来没有坏过。报价筛掉了一批卖家，留下来的商品才显得越来越差。这是逆向选择的一种情形。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一张保修单能改变什么",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "阿克洛夫讨论过担保的作用。商品交付后如果出了问题，卖方也要承担一部分代价，买方就不用独自背负买错的风险。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "如果镜头能带到维修店当场检测，或者卖家提供确实能兑现的故障包退，买家便有理由重新估价。反过来，所有型号同时跌价也可能只是新款上市。要用这个模型解释跌价，还得查一件事，先撤下来的是否恰好是那些难以证明自己质量好的货。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "original",
+      "citation": "George A. Akerlof (1970). The Market for “Lemons”: Quality Uncertainty and the Market Mechanism. Quarterly Journal of Economics, 84(3), 488–500.",
+      "url": "https://pims.math.ca/files/Akerlof1970.pdf",
+      "locator": "第 I 节、第 II 节汽车例子及第 IV 节关于担保的讨论。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000004",
+      "relation": "contrast",
+      "reason": "平均价格下滑可能源于货品构成变化。辛普森悖论展示了构成变化怎样把分组趋势整个翻转。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

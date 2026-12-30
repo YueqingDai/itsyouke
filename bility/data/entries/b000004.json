@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "b000004",
+  "revision": 3,
+  "title": "辛普森悖论",
+  "originalTitle": "Simpson’s Paradox",
+  "aliases": [
+    "辛普森反转",
+    "辛普森佯谬",
+    "Simpson's paradox"
+  ],
+  "disciplines": [
+    "统计学",
+    "因果推断"
+  ],
+  "tags": [
+    "加权平均",
+    "混杂因素",
+    "分组"
+  ],
+  "people": [
+    {
+      "name": "爱德华·辛普森",
+      "role": "1951 年讨论这种反转的统计学家",
+      "aliases": [
+        "Edward H. Simpson",
+        "E. H. Simpson"
+      ]
+    }
+  ],
+  "kind": "统计现象",
+  "evidence": {
+    "status": "contextual",
+    "note": "比例反转可由加权平均直接验证。选择总体或分组数据来解释原因，还需要了解分组变量的作用。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "两家修理店各接了一百单。单看换屏，甲店修得更好。单看救进水机，也是甲店更好。可把两种订单加起来，乙店修好的手机竟比甲店多了整整二十二台。"
+  },
+  "sections": [
+    {
+      "heading": "两张都没算错的成绩单",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "先翻甲店的账。十台换屏的手机修好了九台，成功率九成。九十台进水机救回四十五台，成功率五成。两栏加起来，一百台里修好五十四台。"
+        },
+        {
+          "type": "example",
+          "text": "乙店恰好反过来。九十台换屏的手机修好了七十二台，成功率八成。十台进水机救回四台，成功率四成。每一栏都比甲店低十个百分点，总数却是七十六台。"
+        },
+        {
+          "type": "view",
+          "text": "像这样，同一个比较在各个分组里方向一致，合并后却掉了个头，是辛普森悖论中最醒目的一种情形。统计学家辛普森在一九五一年讨论了这类表格该怎样解释。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000004-rates-ink-b.png",
+          "alt": "甲店换屏九成、进水五成，难单占九成，共成功54单。乙店分项各低十个百分点，因换屏占九成，共成功76单。",
+          "caption": "文中假设的维修记录。斜线左侧是修好的单数，右侧是接单数。甲店两类维修的成功率都更高，合计却只有 54%，低于乙店的 76%。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "藏在百分数背后的订单",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "总体成功率是两个成功率的加权平均。权重就是每类订单在这家店占了多少。甲店的成绩里，难修的进水机占了九成。乙店的成绩里，容易修的换屏订单占了九成。两家用来算总分的试卷，难题数量相差八十道。"
+        },
+        {
+          "type": "example",
+          "text": "现在让两家各接五十台换屏和五十台进水机。假定各自的分项表现不变，甲店预计修好七十台，乙店六十台。只换掉订单比例，结果就翻了回来。这两个预计数回答的是两家面对同样的客源时各会怎样。"
+        }
+      ]
+    },
+    {
+      "heading": "分组也有可能遮住重要的事",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "你拿着一台进水机上门，先看进水这一栏更切题。商场要数上个月一共交还了几台修好的手机，就得看总数。还有一种情况，店家本来就会婉拒难单。此时订单构成也反映了接单策略。"
+        },
+        {
+          "type": "view",
+          "text": "研究一个做法产生的总体影响时，如果分组依据恰好是这个做法引起的中间变化，固定它会遮掉一部分影响。表格能告诉你反转发生了，哪个数字回答了你的问题，要回到数字产生的过程里判断。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Stanford Encyclopedia of Philosophy. Simpson’s Paradox. 2026 年修订版。",
+      "url": "https://plato.stanford.edu/entries/paradox-simpson/",
+      "locator": "导论表 1、§2.2 的反转条件及第 3 节关于混杂和中介的讨论。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000002",
+      "relation": "contrast",
+      "reason": "修理店挑单与卖家撤回好货都会改变样本构成。柠檬市场进一步解释了信息不对称怎样引发这种选择。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

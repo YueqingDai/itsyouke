@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "b000024",
+  "revision": 3,
+  "title": "欧拉迹",
+  "originalTitle": "Eulerian Trail",
+  "aliases": [
+    "欧拉通路",
+    "一笔画",
+    "柯尼斯堡七桥问题"
+  ],
+  "disciplines": [
+    "图论",
+    "数学史"
+  ],
+  "tags": [
+    "奇点",
+    "路径",
+    "连通图"
+  ],
+  "people": [
+    {
+      "name": "莱昂哈德·欧拉",
+      "role": "七桥问题研究者",
+      "aliases": [
+        "Leonhard Euler"
+      ]
+    }
+  ],
+  "kind": "数学定理",
+  "evidence": {
+    "status": "contextual",
+    "note": "对有限连通无向图，每条边恰好经过一次的走法存在，当且仅当奇度顶点有零个或两个。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "你接手一辆给街道画线的小车。每条街都要走一遍，车可以反复经过同一路口，但新漆没干，一段街不能轧两次。邻居拿着地图试了一下午，你拿支笔开始数路口。"
+  },
+  "sections": [
+    {
+      "heading": "先把街道拉成线",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "十八世纪的柯尼斯堡有一道著名的散步题，能不能一次走过七座桥，每座只走一次，再回到原处？把每块陆地缩成一个点，每座桥画成一条连接两点的线，河道弯向哪里、哪座桥比较长，都可以暂时忘掉。沿线走遍所有的边，每条恰好一次，这样的走法叫欧拉迹。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "画线车也可以用同一张抽象地图。现在把路口连着的街道条数记在旁边。一个路口接三条街，就写三。这个数在图论中叫顶点的度。"
+        }
+      ]
+    },
+    {
+      "heading": "一进一出要花掉两条边",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "只要你在路口没有开始或结束旅程，每经过它一次，就得从一条街进，再从另一条街出。哪怕中途在这里绕回来五遍，用掉的街道仍然成双成对。接着奇数条街的路口，总有一次进或出找不到搭档。你甚至可以在地图上给每一次进出画一对小括号。最后没有配成对的那些线头，便是这趟行程必须设法安放起点或终点的地方。"
+        },
+        {
+          "type": "view",
+          "text": "起点可以多出一次，终点可以多进一次。有限连通的无向路网里，恰有两个奇度点时就能从一个走到另一个。一个奇度点都没有，便可以绕回原处。若有四个奇度点，再精彩的绕路也补不出四个端点。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000024-bridges-ink.png",
+          "alt": "中岛接北岸两桥、南岸两桥、东岛一桥。东岛另接南北各一桥，四处度数为5、3、3、3。",
+          "caption": "每条连线代表一座桥。金色弧线分开画出两对平行桥，圆内的数表示各块陆地连接的桥数。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "一个十字和一座高架桥",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "地图上两条线交叉，现场却可能是一座没有匝道的高架桥。把交叉处当成路口，纸上的车就能完成一次现实中根本做不到的转向。"
+        },
+        {
+          "type": "editorial",
+          "text": "此外，两块互不相通的环形街区，每个点都接两条街，车也没法凭空跨过去。开始数奇偶以前，还要确认这些街确实连在一起。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Wolfram MathWorld. Königsberg Bridge Problem",
+      "url": "https://mathworld.wolfram.com/KoenigsbergBridgeProblem.html",
+      "locator": "七桥问题的图模型及欧拉给出的否定结论。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "reference",
+      "citation": "Wolfram MathWorld. Eulerian Path.",
+      "url": "https://mathworld.wolfram.com/EulerianPath.html",
+      "locator": "定义及连通图的奇度顶点判据。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000027",
+      "relation": "contrast",
+      "reason": "同样把地图化成点和线，给区域配色时需要保留的是相邻关系。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

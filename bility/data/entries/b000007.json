@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "b000007",
+  "revision": 3,
+  "title": "拍频",
+  "originalTitle": "Beat Frequency",
+  "aliases": [
+    "声拍",
+    "拍音",
+    "Beats"
+  ],
+  "disciplines": [
+    "物理学",
+    "声学"
+  ],
+  "tags": [
+    "波的叠加",
+    "干涉",
+    "调音",
+    "频率差"
+  ],
+  "people": [],
+  "kind": "物理现象",
+  "evidence": {
+    "status": "supported",
+    "note": "在同一位置叠加两列频率接近的稳定纯音，响度起伏的频率等于两者的频率差的绝对值。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "两台小风扇并排开着，桌边传来一阵一阵的嗡鸣，像有只手在慢慢拧动音量旋钮。单独关掉任何一台，余下的那阵声音又变得很平稳。"
+  },
+  "sections": [
+    {
+      "heading": "两个稳定的音，一阵起伏",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "要把这种起伏单独听清楚，可以先想象两个持续发声的纯音。它们音高相近，各自的音量也保持稳定。传到耳边时，两列声波造成的空气压强变化会叠加。叠加后的声音有规律地一会儿响、一会儿轻，这个现象叫拍。每秒出现几次响度高峰，就是拍频。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "让第一个声源每秒振动四百次，第二个每秒振动四百零三次。假定一开始它们同时把耳边的空气压得更紧，这一刻两边的作用互相加强。"
+        }
+      ]
+    },
+    {
+      "heading": "快的一边多走了一圈",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "经过六分之一秒，快的一边已经多走了半个振动周期。现在，一边让空气变密时，另一边恰好让它变稀。两边传到这里的振幅如果相等，就能抵消。再过六分之一秒，快的一边刚好多走一整圈，两列波又合上了。两边到达耳朵的振幅如果不相等，较强的那一边还会剩下一些，最轻的时候也就听得见声音。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "这样每三分之一秒就会出现一次响度高峰。数出来是每秒三次，恰好等于四百零三和四百的差。耳朵听见的仍是四百赫兹附近的嗡声，三赫兹描述的是这个声音忽强忽弱的速度。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000007-beats-ink.png",
+          "alt": "400 和 403 赫兹纯音合成，包络在0、三分之一、三分之二、1秒达峰，峰间各有一次抵消。",
+          "caption": "等振幅纯音的归一化包络，横轴为秒。没有画出快速振动的声波。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "只知道差多少，还不知道往哪边调",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "拿四百赫兹的参照音去比较另一台发声器，听到每秒三次起伏，对方也可能只有三百九十七赫兹。试着把它略微调高，如果起伏变慢，就说明两者正在靠近。要是起伏变快，便朝反方向调。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "回到两台风扇。实际的嗡声里可能混有好几种频率，电机本身也可能忽快忽慢。想检验拍频这个解释，可以分别找出两台风扇各自最突出的音，再看它们相差的数值能不能对上合开时听到的起伏。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "OpenStax. College Physics, §16.10, Superposition and Interference. Physics LibreTexts 版。",
+      "url": "https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_%28OpenStax%29/16%3A_Oscillatory_Motion_and_Waves/16.10%3A_Superposition_and_Interference",
+      "locator": "相长和相消干涉示意图 2、3，Beats 一节的推导及调音例子。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

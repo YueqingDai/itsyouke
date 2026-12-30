@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "b000047",
+  "revision": 3,
+  "title": "引力透镜",
+  "originalTitle": "Gravitational Lensing",
+  "aliases": [
+    "重力透镜",
+    "引力透镜效应"
+  ],
+  "disciplines": [
+    "天体物理学",
+    "广义相对论"
+  ],
+  "tags": [
+    "多重像",
+    "星系团",
+    "时空弯曲"
+  ],
+  "people": [
+    {
+      "name": "阿尔伯特·爱因斯坦",
+      "role": "相关理论奠基者",
+      "aliases": [
+        "Albert Einstein"
+      ]
+    }
+  ],
+  "kind": "物理现象",
+  "evidence": {
+    "status": "supported",
+    "note": "前景质量可改变背景光的传播路径。多重像和显著弧形需要合适的几何位置与质量分布。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "在哈勃望远镜的一张照片里，大大小小的椭圆星系之间散着几段细长的弧，像有人趁照片没干，围着中心把墨迹轻轻抹了一圈。最奇怪的是，有些亮点还在别处出现了好几遍。"
+  },
+  "sections": [
+    {
+      "heading": "把远近两层天空拆开",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "在星系团 Abell 2813 的影像里，许多圆点和椭圆属于这个星系团，而那些显眼的月牙形光弧来自距离更远的星系。它们的光抵达我们之前，先经过了前景星系团附近的空间。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "按广义相对论，大质量物体会使周围的时空弯曲。光沿这样的时空传播，到达望远镜时的方向可能和没有前景物体时不同。由于它能改变像的位置、放大和扭曲远处的影像，人们借用了光学里“透镜”这个名称。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000047-abell2813-ink.png",
+          "alt": "几团椭圆形光斑左侧有一道金色的细长光弧。标注分别指出两种形状。",
+          "caption": "先比较细长光弧和椭圆星系的轮廓，再到下方的哈勃照片里找。示意图只作形状对照，位置和数量都经过简化。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        },
+        {
+          "src": "images/b000047-abell2813.jpg",
+          "alt": "星系团内有许多亮椭圆和光点，画面中央偏左可见弯曲细长的橙色光带。",
+          "caption": "哈勃观测的 Abell 2813。留意画面中央偏左的细长橙色弧线，它们来自更远的星系。",
+          "credit": "ESA/Hubble & NASA, D. Coe · CC BY 4.0",
+          "rights": "原图未改动。https://creativecommons.org/licenses/by/4.0/ 授权说明 https://esahubble.org/public/copyright/",
+          "sourceId": "img1"
+        }
+      ]
+    },
+    {
+      "heading": "一个光源，几条路",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "想象望远镜收到两束光，一束从偏左的方向来，另一束从偏右的方向来。相机按入射方向把它们记在两处。沿两条路倒着追过去，如果前方的引力场使这两条路都弯向同一个遥远目标，照片上就有了同一个天体的两个像。在这种情况下，望远镜分辨方向的能力越好，越有机会把几条路线送来的光分开记录。"
+        },
+        {
+          "type": "finding",
+          "text": "哈勃拍摄的另一个星系团 MACS J1149.6+2223 中，就有一座前景星系让后方一颗超新星显出多个影像。只按照片上的亮点数爆发次数，会把一件事算上好几遍。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "放大镜也会拉长图案",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "想从照片还原那座遥远星系原本长什么样，先得了解充当透镜的那团物质。光源不同部位受到的偏折不完全相同，原先很紧凑的一小块亮区，就可能被拉成一道细弧。"
+        },
+        {
+          "type": "editorial",
+          "text": "这也解释了为什么不能一看到弯弯的星系就断定有透镜。还得看前方有什么，周围其他像的方向、位置和形状能不能由同一套弯曲光路解释。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Hubble's Gravitational Lenses - NASA Science",
+      "url": "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubbles-gravitational-lenses/",
+      "locator": "NASA 哈勃资料中 Abell 2813 图注、光路和多重像说明，以及 MACS J1149.6+2223 超新星图注。",
+      "access": "excerpt"
+    },
+    {
+      "id": "img1",
+      "role": "image",
+      "citation": "ESA/Hubble & NASA, D. Coe. Light Bends from the Beyond. potw2115a. CC BY 4.0.",
+      "url": "https://esahubble.org/images/potw2115a/",
+      "locator": "Abell 2813，Screensize JPEG 原图，1280 × 1075。https://cdn.esahubble.org/archives/images/screen/potw2115a.jpg",
+      "access": "full"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

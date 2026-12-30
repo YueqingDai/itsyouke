@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "b000009",
+  "revision": 1,
+  "title": "燃素说",
+  "originalTitle": "Phlogiston Theory",
+  "aliases": [
+    "燃素学说",
+    "燃素论",
+    "Phlogiston"
+  ],
+  "disciplines": [
+    "化学史",
+    "科学史"
+  ],
+  "tags": [
+    "燃烧",
+    "煅烧",
+    "氧气",
+    "质量变化"
+  ],
+  "people": [
+    {
+      "name": "格奥尔格·恩斯特·施塔尔",
+      "role": "燃素说的主要发展者",
+      "aliases": [
+        "Georg Ernst Stahl",
+        "斯塔尔"
+      ]
+    },
+    {
+      "name": "约瑟夫·普里斯特利",
+      "role": "气体实验研究者",
+      "aliases": [
+        "Joseph Priestley"
+      ]
+    },
+    {
+      "name": "安托万·拉瓦锡",
+      "role": "提出氧参与燃烧的解释",
+      "aliases": [
+        "Antoine Laurent Lavoisier"
+      ]
+    }
+  ],
+  "kind": "历史学说",
+  "evidence": {
+    "status": "refuted",
+    "note": "燃烧时物质普遍释放燃素的说法已被淘汰。金属煅烧增重和气体参与反应是理解这场转变的关键。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "炭盆里原先沉甸甸的一堆木炭，烧到早晨只剩下一小撮灰。把灰倒在秤盘里，很容易想到一个解释。炭里有什么东西，趁着火光跑掉了。"
+  },
+  "sections": [
+    {
+      "heading": "从炭灰到金属",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "十八世纪初，施塔尔发展了燃素说。按照这套后来被淘汰的理论，各种可燃物里含有一种共同的成分，叫燃素。东西燃烧时，燃素逸入空气。木炭燃烧后留下的残渣很少，恰好符合木炭富含燃素的设想。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "这个解释还把炉子里的另一件事串了进来。有些金属在空气里强热后会生成粉末，当时叫金属灰。把金属灰和木炭一起加热，又能炼出金属。施塔尔认为，木炭把自己的燃素交给了金属灰，让它重新变成金属。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "秤盘往相反的方向沉下去",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "困难出现在第一步。按这套解释，金属变成灰时丢掉了燃素，理应轻一些。可把生成的金属灰收好称量，秤上读数反而更大。有些支持者甚至考虑过，燃素或许有负的重量。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "拉瓦锡把空气也纳入了考察。他发现磷和硫燃烧后与空气中的成分结合，产物会增重。普里斯特利则从红色的汞灰中得到一种气体，蜡烛在里面烧得格外旺盛。他把这种气体叫作“脱燃素空气”。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "同一瓶气体，两种解释",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在普里斯特利的解释里，这种空气几乎不含燃素，所以还能接纳更多燃素。拉瓦锡重复并拓展了相关实验，提出普通空气里有一种成分能参与燃烧，和金属结合。它后来有了我们熟悉的名字，氧。在同一次变化中，按燃素说是金属交出了东西，按新的解释却是金属从空气中接收了东西。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这样，金属灰多出来的重量有了去处。再看最初的炭盆，秤上只有留在盆里的灰，气体早已散去。倘若把留在秤上的部分当成了反应的全部产物，就会拿一张缺了好几项的清单，去猜究竟有什么东西消失了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "review",
+      "citation": "American Chemical Society. Antoine-Laurent Lavoisier: The Chemical Revolution. National Historic Chemical Landmarks.",
+      "url": "https://www.acs.org/education/whatischemistry/landmarks/lavoisier.html",
+      "locator": "Beliefs in Chemistry at Lavoisier’s Time、Combustion and the Attack on Phlogiston 及 A New Chemistry Emerges。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "b000021",
+  "revision": 1,
+  "title": "最后通牒博弈",
+  "originalTitle": "Ultimatum Game",
+  "aliases": [
+    "最后通牒游戏",
+    "最后通牒实验"
+  ],
+  "disciplines": [
+    "实验经济学",
+    "博弈论"
+  ],
+  "tags": [
+    "公平",
+    "拒绝权",
+    "分配"
+  ],
+  "people": [
+    {
+      "name": "弗农·史密斯",
+      "role": "实验综述者",
+      "aliases": [
+        "Vernon L. Smith"
+      ]
+    },
+    {
+      "name": "艾伦·桑菲",
+      "role": "后续实验研究者",
+      "aliases": [
+        "Alan G. Sanfey"
+      ]
+    }
+  ],
+  "kind": "实验范式",
+  "evidence": {
+    "status": "supported",
+    "note": "实验中有人愿意放弃正收益来拒绝不公平提议。行为会随具体规则和情境改变，拒绝也可能有多种动机。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "有人把一百元放在桌上，让对面那位陌生人决定怎么分。他留九十五元，推给你五元。你只需摇一下头，他的九十五元就会被收走。当然，你那五元也会跟着消失。"
+  },
+  "sections": [
+    {
+      "heading": "一句拒绝值多少钱",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "最后通牒博弈把讨价还价压缩到两个动作。第一人提出固定总额的分配方案，第二人只能接受或拒绝。接受就按提议分钱，拒绝两人都空手离开。基础版本只玩一轮，第二人连回一句“起码给我十块”的机会都没有。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "假如你唯一的目标是这次多带点现金回家，五元当然比零元多。再往前倒推一步，如果对方确信你会收下任何正数，而且钱只能按整元分，他甚至可以试着只分给你一元。"
+        }
+      ]
+    },
+    {
+      "heading": "留得越多，未必拿得越多",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "实验里确实有人面对不公平的正数报价选择了拒绝。这样一来，提议者要估量的就有两件事，接受时自己能分到多少，以及对方有多大可能让这次分配作废。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设留九十五元的提议只有一半机会通过，平均收益就是四十七元五角。如果改成留七十元，有九成机会通过，平均收益就到了六十三元。这两组概率是为演算设的，换一群人就得重新估计。这两笔账也能换个方向算。哪怕你不在乎自己那五元钱，你手里的一张否决票，对坐在桌子另一头的人也有很高的价值。"
+        }
+      ]
+    },
+    {
+      "heading": "五五分账也可能是精打细算",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "同样是把一半的钱推给对方，有人觉得这样才公平，有人只是不愿冒一分钱都拿不到的风险。反过来，拒绝五元的人可能厌恶差距，也可能恼火于陌生人有权替自己做决定。"
+        },
+        {
+          "type": "editorial",
+          "text": "想分辨这些动机，可以设想把拒绝键撤掉，再看同一个人会怎样分配。此时主动让出去的钱不再能用来降低被拒绝的风险。一个小小的规则变化，就改变了我们能从同一笔分账里读出什么。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "review",
+      "citation": "Vernon L. Smith (2002). Constructivist and Ecological Rationality in Economics. Nobel Lecture.",
+      "url": "https://www.nobelprize.org/uploads/2017/05/vernon-smith-lecture.pdf",
+      "locator": "The Context of Decision: The Ultimatum Game Example 一节的规则与情境比较。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "study",
+      "citation": "A. G. Sanfey et al. (2003). The neural basis of economic decision-making in the Ultimatum Game. Science, 300, 1755–1758.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12805551/",
+      "locator": "摘要，公平与不公平报价、拒绝行为。",
+      "access": "abstract"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "b000042",
+  "revision": 3,
+  "title": "堆垛悖论",
+  "originalTitle": "Sorites Paradox",
+  "aliases": [
+    "谷堆悖论",
+    "连锁悖论",
+    "沙堆悖论"
+  ],
+  "disciplines": [
+    "逻辑学",
+    "语言哲学"
+  ],
+  "tags": [
+    "模糊性",
+    "边界",
+    "容忍性"
+  ],
+  "people": [
+    {
+      "name": "欧布利德斯",
+      "role": "传统上归于他的早期表述",
+      "aliases": [
+        "Eubulides"
+      ]
+    }
+  ],
+  "kind": "哲学悖论",
+  "evidence": {
+    "status": "contextual",
+    "note": "悖论检验模糊谓词与逐步推理的关系。不同理论对精确边界是否存在有不同立场。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "你往桌面中央放了一粒米。没人愿意把它叫作一堆。再添一粒，还是没人点头。等一整袋米倒完，大家都说这是一堆，却谁也想不起是哪一粒让称呼变了。"
+  },
+  "sections": [
+    {
+      "heading": "一句耐得住微小变化的话",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "堆垛悖论的古老版本常用麦粒来讲。第一步承认，一粒麦子算不上一堆。第二步看来也很稳妥，假如面前这些还算不上一堆，多放一粒应该也无伤大雅。麻烦在于第二步里暗藏了一个极强的要求，无论眼前有多少粒，它都得成立。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "从一粒出发用一次，得到两粒算不上一堆。再用一次，三粒也算不上。只要愿意把同一句话反复用下去，就可以走到十万粒，甚至整座粮仓。每一步的差异都小得令人放心，终点却让人很难接受。"
+        }
+      ]
+    },
+    {
+      "heading": "把照片一张张排开",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "想象给一面墙刷漆。第一张色卡是纯黄，最后一张是纯红，中间摆上几千张渐变的色卡。每次你只看挨着的两张，总觉得既然左边可以叫黄，右边也不至于突然就不能叫黄了。"
+        },
+        {
+          "type": "editorial",
+          "text": "相邻两张难以区分，和整排每一张都该用同一个颜色词，分明是两件事。前一个判断依赖当下能分辨多小的差别。后一个判断一旦沿着整条队伍传递，就要为相距最远的两端负责。即便把一排色卡的数目加倍，令每次的颜色变化更难分辨，首尾两张之间的距离也丝毫没有缩小。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000042-gradient-ink.png",
+          "alt": "一条从黄到红的色带。下方左边是黄、红两端，右边的相邻两格都是近似的橙色。",
+          "caption": "先比较右侧相邻的两格橙色，再看左侧首尾两格。上方色带示意从黄到红的连续变化，没有指定分界。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "给仓库定一条规矩",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一种哲学立场认为，“一堆”这样的词其实有精确界线，只是我们不知道它在哪里。另一些理论则把边界模糊看成词义本身的特点，尝试调整我们处理边界情形的方式。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "仓库当然可以规定，装满一百袋就登记为一垛。第一百袋从此有了明确的行政作用。可这条新规定不会告诉你，在它颁布的前一天，人们口中的“一垛”究竟从第几袋开始。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Stanford Encyclopedia of Philosophy. Sorites Paradox",
+      "url": "https://plato.stanford.edu/entries/sorites-paradox/",
+      "locator": "导论、容忍性讨论和 §3.2 The Epistemic Theory。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

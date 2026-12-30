@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "b000030",
+  "revision": 3,
+  "title": "科里奥利效应",
+  "originalTitle": "Coriolis Effect",
+  "aliases": [
+    "科氏效应",
+    "科里奥利力",
+    "地转偏向力"
+  ],
+  "disciplines": [
+    "地球物理学",
+    "气象学"
+  ],
+  "tags": [
+    "旋转参考系",
+    "大气环流",
+    "偏转"
+  ],
+  "people": [
+    {
+      "name": "加斯帕尔·科里奥利",
+      "role": "效应冠名学者",
+      "aliases": [
+        "Gaspard-Gustave de Coriolis"
+      ]
+    }
+  ],
+  "kind": "物理现象",
+  "evidence": {
+    "status": "supported",
+    "note": "在随地球自转的参考系中，水平运动的科氏偏转在北半球向右，南半球向左。日常短程水流通常由局部条件主导。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "游乐场的转盘缓缓转起来。你朝正对面的朋友滚出一颗球，球却绕到了他旁边。站在栏杆外的人笑起来，从他的角度看，球明明一直沿着直线走。"
+  },
+  "sections": [
+    {
+      "heading": "在转动的地板上画轨迹",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "analogy",
+          "text": "把转盘想成一张正在旋转的纸。假定球离手后几乎不受横向摩擦，它会继续朝离手那一刻的方向前进。与此同时，朋友和地板上的格子都在转。每隔一小段时间就在球的正下方点一个点，停下来把点连起来，纸上留的是一条弯线。",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "从旋转的平台上观察运动，需要把坐标本身的转动也算进去。科里奥利效应描述的正是这种与物体相对平台的运动有关的偏转。地球上的人看风和洋流，脚下也有一座一直在转的平台。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000030-rotation-ink.png",
+          "alt": "固定视角下球向右直行。转盘上观察，同一批时刻的点逐渐向下弯，最后到达盘面下沿。",
+          "caption": "理想俯视模型。转盘逆时针旋转四分之一圈，小球从中心向右匀速滑出，圆点表示相同时刻。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s2"
+        }
+      ]
+    },
+    {
+      "heading": "右边要顺着风看",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在北半球，水平运动受这一效应影响，偏向前进方向的右侧。在南半球则偏向左侧。想象自己跟着一团空气往北走，右手指向东。掉头往南走，右手就指向西。地图上的东和西互换了，规则里的右边始终跟着前进方向走。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "所以看天气图时，先得找出空气原本往哪儿移动，才能说偏到了哪一边。给一张静止的地图画上几支朝右的箭头，并不能据此还原风向。空气还会因为气压分布而加速，也会受到地面的阻碍。同理，只听一个人说风往右偏了，也得问他当时面向哪里、站在地球的哪一侧。"
+        }
+      ]
+    },
+    {
+      "heading": "浴缸里的旋涡太小了",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "放掉一缸水时，地球也在转。只是这段运动路程短、速度低，科里奥利效应很难在普通浴缸里显出来。水刚才怎样被搅动，排水口附近怎样引导水流，都可能盖过它。",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "隔着赤道拍下两个转向相反的旋涡，画面很有说服力。要把转向归给地球，还得先证明换一个容器、改变进水方向之后，结果仍然跟着半球走。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "The Coriolis Effect - Currents: NOAA's National Ocean Service Education",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents1.html",
+      "locator": "NOAA 海洋课程中南北半球偏向与地球自转的说明。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "reference",
+      "citation": "The Coriolis Effect: Earth's Rotation and Its Effect on Weather",
+      "url": "https://education.nationalgeographic.org/resource/coriolis-effect/",
+      "locator": "转盘抛球的类比与浴缸排水的尺度限制。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

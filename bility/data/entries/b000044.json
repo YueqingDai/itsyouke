@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "b000044",
+  "revision": 1,
+  "title": "体验机器",
+  "originalTitle": "Experience Machine",
+  "aliases": [
+    "经验机器",
+    "诺齐克体验机"
+  ],
+  "disciplines": [
+    "伦理学",
+    "价值论"
+  ],
+  "tags": [
+    "幸福",
+    "享乐主义",
+    "真实性"
+  ],
+  "people": [
+    {
+      "name": "罗伯特·诺齐克",
+      "role": "思想实验提出者",
+      "aliases": [
+        "Robert Nozick"
+      ]
+    }
+  ],
+  "kind": "思想实验",
+  "evidence": {
+    "status": "contextual",
+    "note": "用假想选择检验关于个人福祉的享乐主义。是否愿意接入机器及其理由需要分开讨论。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "有台机器能让你度过写完第一部长篇小说的十年。你会记得每一次退稿、深夜改掉的结尾，还有第一位读者把书递过来请你签名时，手心突然冒出来的汗。现实中，那十年没有一个字被写下。"
+  },
+  "sections": [
+    {
+      "heading": "把故障和穿帮都拿掉",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "哲学家诺齐克请人设想一台可以提供所向往体验的机器。接入以后，你不知道自己正连着设备，机器也不会忽然宕机。设定这些条件，是为了尽量让我们只比较两种生活，一种真实发生，另一种从内部体验起来同样动人。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "这个设问指向关于个人福祉的一种观点。假如一种生活对我有多好，完全取决于其中愉快与痛苦的体验，那么一台能把这些体验安排得足够好的机器，理应是个极有吸引力的去处。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一本没有读者的小说",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "再给机器加点本领。它知道你喜欢费尽心思才写出一句好话的满足感，所以为你保留了枯燥的查资料、推倒重写和那些漫长的坏日子。它甚至让书中一个配角得到读者来信，信里说，这个人物让她想起了早逝的祖母。"
+        },
+        {
+          "type": "editorial",
+          "text": "这一下，嫌机器里的成功太容易，已经很难解释你为什么还在犹豫。也许你希望世上真有那位读者，希望一段你亲手写出的文字，确实改变了另一个人的某个下午。那封来信的每个字都能被体验到，写信人的那段人生却从未发生。"
+        }
+      ]
+    },
+    {
+      "heading": "一张拒绝票有几种含义",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "诺齐克强调，人可能在乎自己实际做成什么、成为什么样的人，以及自己同现实保持怎样的接触。机器提供的体验即便无可挑剔，这些愿望也可能落空。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "不过，有人拒绝接入，也可能只是舍不得眼下的生活，或者始终没法相信机器绝不会坏。想用这个回答讨论幸福，最有意思的部分往往在选择之后，那个人究竟担心会失去哪一样东西。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Stanford Encyclopedia of Philosophy. Well-Being",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/well-being/",
+      "locator": "Stanford Encyclopedia of Philosophy 2026 春季版关于享乐主义、体验机器与直觉反驳的讨论。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

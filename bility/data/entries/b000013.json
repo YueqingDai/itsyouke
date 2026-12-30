@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "b000013",
+  "revision": 1,
+  "title": "情境依赖记忆",
+  "originalTitle": "Context-Dependent Memory",
+  "aliases": [
+    "环境依赖记忆",
+    "情境依存记忆"
+  ],
+  "disciplines": [
+    "实验心理学"
+  ],
+  "tags": [
+    "潜水员",
+    "线索",
+    "自由回忆"
+  ],
+  "people": [
+    {
+      "name": "邓肯·戈登",
+      "role": "研究者",
+      "aliases": [
+        "D. R. Godden"
+      ]
+    },
+    {
+      "name": "艾伦·巴德利",
+      "role": "研究者",
+      "aliases": [
+        "Alan Baddeley"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "潜水员自由回忆词表时，学习与回忆环境相同有利于表现。该实验未分离具体是哪种感官线索起作用。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "回老家路过拆了一半的文具店，你突然想起小学时给老板起的绰号。就在前一天的同学聚会上，六个人凑在一桌，想了十分钟也没人说得出来。"
+  },
+  "sections": [
+    {
+      "heading": "记忆也会带上一点周围的环境",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一个人学到一件事时，身边的情境也可能成为日后回想这件事的线索。重回原来的地方，有些一时想不起的内容会变得容易提取。心理学家把记忆表现随学习和回忆情境的匹配而改变的现象，称为情境依赖记忆。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "戈登和巴德利挑了两个很难混淆的地方。他们请潜水员在陆地上或水下学习一串词，随后让他们凭记忆尽量说出学过的词。有时回忆在学习的地方进行，有时则要换到另一种环境。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "水下也可以占优势",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "在陆地上学的词，回到陆地上记起的更多。在水下学的词，反而在水下回忆得更好。假如只是其中一个地方比较安静、让人容易集中精神，那么无论词是在哪里学的，那个地方都应该在回忆时占优。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "两个方向对调，才让“相配”这件事显出来。对那个忘了的绰号，老店半扇绿色卷帘门、柜台的高度、从校门走过来拐的那道弯，都可能比一句直截了当的“还记得他叫什么吗”多给你一条路。把老店卷帘门的照片发进同学群，看看还有多少人会脱口叫出那个名字，就能把“回到原处”这个笼统的条件拆得更细一点。"
+        }
+      ]
+    },
+    {
+      "heading": "换地方本身也很折腾",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "潜水员从岸上转入水下，光是来回移动就足以打断思路。研究者又安排了一次实验，结果让他们认为，单靠移动带来的干扰很难解释先前的差异。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "即便如此，水下同时改变了视野、声音和身体感受。把这组实验讲成某一种气味最能唤回童年，或者只要坐回原位就能想起整篇讲稿，都把证据说过了头。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "D. R. Godden & A. D. Baddeley (1975). Context-dependent memory in two natural environments: On land and underwater. British Journal of Psychology, 66, 325–331.",
+      "url": "https://doi.org/10.1111/j.2044-8295.1975.tb01468.x",
+      "locator": "摘要，水下与陆地上的交叉比较及后续移动干扰实验。",
+      "access": "abstract"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

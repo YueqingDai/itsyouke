@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "b000003",
+  "revision": 3,
+  "title": "弱关系的力量",
+  "originalTitle": "The Strength of Weak Ties",
+  "aliases": [
+    "弱联系理论",
+    "弱连接",
+    "弱纽带"
+  ],
+  "disciplines": [
+    "社会学",
+    "网络科学"
+  ],
+  "tags": [
+    "社会网络",
+    "信息传播",
+    "求职"
+  ],
+  "people": [
+    {
+      "name": "马克·格兰诺维特",
+      "role": "理论提出者",
+      "aliases": [
+        "Mark Granovetter",
+        "格兰诺维特"
+      ]
+    },
+    {
+      "name": "卡尔蒂克·拉杰库马尔",
+      "role": "后续实验第一作者",
+      "aliases": [
+        "Karthik Rajkumar"
+      ]
+    }
+  ],
+  "kind": "理论框架",
+  "evidence": {
+    "status": "supported",
+    "note": "职业社交平台上的随机实验支持部分预测。效果随关系强度的测量方式和行业而变。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "发了条找工作的朋友圈，三个最好的朋友转来同一张招聘海报。第四条消息来自半年前拼过一次展位的摊主。他问，你愿不愿意去一家正在筹备、还没取好名字的工作室聊聊。"
+  },
+  "sections": [
+    {
+      "heading": "三条消息，只有一个消息源",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "格兰诺维特把两个人之间的亲疏，和他们各自认识谁放到了一起。他提出，关系越紧密，两个人的朋友圈往往也越重叠。你和室友天天一起吃饭，认识同一批同学，彼此还没来得及转发，消息就已经在共同的群里走了一圈。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "偶尔联系的摊主恰好常在另一个圈子里活动。他知道工作室缺人，你知道身边谁会做展陈。这条平日不太用的联系，可能是消息第一次跨过两个圈子的地方。它的价值在于带来了此前缺少的信息。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000003-ties-ink-b.png",
+          "alt": "左右两组人各有多条内部连线，中央只靠你与摊主之间的一条虚线相连。",
+          "caption": "虚构的人际网络。金色虚线连接你和摊主，消息可以从另一个圈子沿这条联系传来。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "把推荐好友的算法调一调",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "一项发表于《科学》的研究利用领英的多次随机实验，改变“你可能认识的人”里推荐的联系人组合，让不同用户形成弱关系的机会出现差异。研究涉及两千多万名用户，研究者追踪了新联系与工作流动之间的关系。这样一来，就能少受一种干扰，有些人本来就既爱结识新朋友，又爱换工作。",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "如果用共同联系人数量衡量亲疏，带来最多工作流动的是中等偏弱的联系。如果用互动频率和强度来衡量，效果最突出的是互动最弱的一组。连“弱”字怎么量，都会改变答案。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "陌生不保证新鲜",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "假如拼摊的那个人也在同一个招聘群里，他很可能发来第四张一模一样的海报。反过来，天天跟你打电话的姐姐转行去了剧院，倒可能是你认识的唯一一位剧场从业者。"
+        },
+        {
+          "type": "finding",
+          "text": "研究中还有行业差异。数字化程度较高的行业里，弱关系更有利于工作流动，数字化程度较低的行业里，强关系更有利。单靠通讯录里有多少点头之交，无法推算一个人能得到多少新机会。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "original",
+      "citation": "Mark S. Granovetter (1973). The Strength of Weak Ties. American Journal of Sociology, 78(6), 1360–1380.",
+      "url": "https://sociology.stanford.edu/publications/strength-weak-ties",
+      "locator": "斯坦福大学社会学系论文摘要，关于朋友圈重叠与信息传播的论点。",
+      "access": "abstract"
+    },
+    {
+      "id": "s2",
+      "role": "study",
+      "citation": "Karthik Rajkumar et al. (2022). A causal test of the strength of weak ties. Science, 377, 1304–1310.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/",
+      "locator": "PubMed 摘要，实验干预、两种测量方法和行业差异。",
+      "access": "abstract"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

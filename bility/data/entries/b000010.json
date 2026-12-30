@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "b000010",
+  "revision": 1,
+  "title": "莫扎特效应",
+  "originalTitle": "Mozart Effect",
+  "aliases": [
+    "莫扎特效应争议",
+    "莫札特效应",
+    "The Mozart Effect"
+  ],
+  "disciplines": [
+    "音乐心理学",
+    "认知心理学"
+  ],
+  "tags": [
+    "空间推理",
+    "对照组",
+    "情绪唤醒",
+    "元分析"
+  ],
+  "people": [
+    {
+      "name": "弗朗西丝·劳舍尔",
+      "role": "早期研究第一作者",
+      "aliases": [
+        "Frances H. Rauscher"
+      ]
+    },
+    {
+      "name": "威廉·福德·汤普森",
+      "role": "后续实验第一作者",
+      "aliases": [
+        "William Forde Thompson"
+      ]
+    },
+    {
+      "name": "雅各布·皮奇尼格",
+      "role": "元分析第一作者",
+      "aliases": [
+        "Jakob Pietschnig"
+      ]
+    }
+  ],
+  "kind": "实验效应",
+  "evidence": {
+    "status": "disputed",
+    "note": "部分对照中出现了短时空间任务成绩差异。对莫扎特作品独有作用的支持有限，这些研究也不能证明智力持久提高。",
+    "sourceIds": [
+      "s2",
+      "s3"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "午后你坐在教室里，听了一段轻快的音乐，接着做一套在脑中翻转图形的题。隔壁教室的人安静地坐了同样久，平均少答对两题。黑板上有人写下了曲作者的名字，莫扎特。"
+  },
+  "sections": [
+    {
+      "heading": "两间教室之间差了什么",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一九九三年的一项研究报告了听莫扎特作品后空间任务表现较好的结果。后来围绕“莫扎特效应”的争论里，有个很容易滑过去的细节。听完某首作品比安静坐着做题好，和听完这首比听完其他作品做题好，需要做两次不同的比较。",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "回看开头虚构的两间教室，听音乐的一组也许只是从午后的困倦中清醒了些。要分清究竟是曲作者、乐曲带来的感受，还是安静等待让人犯困，得再引入别的条件。"
+        }
+      ]
+    },
+    {
+      "heading": "加入一首慢曲",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "汤普森等人让参与者在听音乐或安静休息之后做空间测验。一部分人听的是轻快的莫扎特奏鸣曲，另一部分听的是舒缓忧伤的阿尔比诺尼柔板。研究者还记录了参与者有多喜欢音乐、心情如何，以及当时有多清醒和兴奋。",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "只有听莫扎特的那组在听音乐后比安静时表现更好。两首作品带来的情绪和兴奋程度也有差别。研究者用统计方法把这些差异考虑进去以后，原先的优势消失了。这个结果支持情绪和唤醒程度参与其中的解释。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把其他音乐也放进来",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "二〇一〇年的一项元分析汇总了近四十项研究。和无音乐的条件相比，听莫扎特与听其他音乐得到的平均优势幅度相近。直接拿两类音乐比较，差距就小得多。",
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "所以即使开头那两题的差距能够重复出现，结论也要停在测过的范围内。一次空间测验能记录一个人在那个下午的表现。要知道几个月后是否仍有变化，或者换成词汇和推理任务是否也有帮助，还得真的等上几个月，换一套题再测。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "original",
+      "citation": "F. H. Rauscher, G. L. Shaw & K. N. Ky (1993). Music and spatial task performance. Nature, 365, 611.",
+      "url": "https://doi.org/10.1038/365611a0",
+      "locator": "出版信息及题名。原始实验的结果依据下列元分析回顾。",
+      "access": "metadata"
+    },
+    {
+      "id": "s2",
+      "role": "study",
+      "citation": "W. F. Thompson, E. G. Schellenberg & G. Husain (2001). Arousal, mood, and the Mozart effect. Psychological Science, 12(3), 248–251.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11437309/",
+      "locator": "摘要中两种音乐与安静条件的比较、愉悦感和唤醒程度分析。",
+      "access": "abstract"
+    },
+    {
+      "id": "s3",
+      "role": "review",
+      "citation": "J. Pietschnig, M. Voracek & A. K. Formann (2010). Mozart effect–Shmozart effect: A meta-analysis. Intelligence, 38(3), 314–323.",
+      "url": "https://doi.org/10.1016/j.intell.2010.03.001",
+      "locator": "摘要中三组效应量与引言对 1993 年研究的回顾。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

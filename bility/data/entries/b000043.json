@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "b000043",
+  "revision": 1,
+  "title": "盖梯尔问题",
+  "originalTitle": "Gettier Problem",
+  "aliases": [
+    "葛梯尔问题",
+    "盖提尔问题",
+    "盖梯尔反例"
+  ],
+  "disciplines": [
+    "认识论"
+  ],
+  "tags": [
+    "知识",
+    "证成",
+    "认识运气",
+    "JTB"
+  ],
+  "people": [
+    {
+      "name": "埃德蒙·盖梯尔",
+      "role": "提出经典反例",
+      "aliases": [
+        "Edmund Gettier"
+      ]
+    }
+  ],
+  "kind": "哲学问题",
+  "evidence": {
+    "status": "contextual",
+    "note": "反例质疑有理由相信、实际为真与确实相信三项条件合起来是否足够。文中的剧团为自拟例子。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "演出开始前，导演发来一条消息，“小周已经在后台了。”你放心地对售票员说，两位替补演员里至少有一个到了。这句话千真万确，出问题的地方在于，赶到的是另一个人。"
+  },
+  "sections": [
+    {
+      "heading": "看似齐全的三个条件",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "怎样才算知道一件事？一种经典分析会核对三项。事情确实如此，你也相信它如此，并且手里有足够的理由支持这个信念。最后这一项在认识论里常叫证成。它能解释为什么随口猜中一个陌生人的生日，通常还算不上知道。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "盖梯尔提出的一类反例保留了这三个条件，却让相信一件事的理由与它碰巧成真的原因错开。原文有一个例子把某人拥有一辆福特车和另一位朋友身在某座城市用“或者”连接起来。剧团的故事沿用这条推理路线。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "正确的结论走了一条岔路",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "导演平常一向可靠，刚才也确实看见一个穿着小周戏服的人走过。他没发现，服装助理临时穿上它给裁缝看袖长。你手上没有任何迹象提醒你这次可能认错了。根据消息，你有充分理由相信小周到了，也就有理由相信至少一位替补到了。"
+        },
+        {
+          "type": "example",
+          "text": "真正的小周还在地铁上。与此同时，另一位替补小吴从侧门进来，没和任何人打招呼。你的判断确实为真，小吴的到来却在你掌握的全部线索之外。错的那条路提供了理由，对的那条路提供了事实。"
+        }
+      ]
+    },
+    {
+      "heading": "把侧门关上再想一次",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "现在只改一个细节，小吴在剧院门口多接了两分钟电话。导演的消息、你眼前的证据和整段推理一字不变，刚才那句话却变成了假的。这个微小改动让运气在原故事中扮演的角色露了出来。"
+        },
+        {
+          "type": "editorial",
+          "text": "盖梯尔问题的锋芒落在“足够”二字上。承认这次判断理由充分、结果也对，仍然可以追问，你凭借的那些理由和真正让它成立的事实之间，还缺了怎样的联系。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Stanford Encyclopedia of Philosophy. The Analysis of Knowledge",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/knowledge-analysis/",
+      "locator": "Stanford Encyclopedia of Philosophy 2026 春季版中三条件分析及 Smith、Jones、Brown 的析取反例。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

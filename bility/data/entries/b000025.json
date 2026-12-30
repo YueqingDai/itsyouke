@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "b000025",
+  "revision": 3,
+  "title": "莫比乌斯带",
+  "originalTitle": "Möbius Strip",
+  "aliases": [
+    "莫比乌斯环",
+    "梅比乌斯带",
+    "Mobius strip"
+  ],
+  "disciplines": [
+    "拓扑学",
+    "几何学"
+  ],
+  "tags": [
+    "单侧曲面",
+    "不可定向",
+    "边界"
+  ],
+  "people": [
+    {
+      "name": "奥古斯特·莫比乌斯",
+      "role": "独立发现者",
+      "aliases": [
+        "August Ferdinand Möbius"
+      ]
+    },
+    {
+      "name": "约翰·利斯廷",
+      "role": "独立发现者",
+      "aliases": [
+        "Johann Benedict Listing"
+      ]
+    }
+  ],
+  "kind": "数学对象",
+  "evidence": {
+    "status": "contextual",
+    "note": "讨论理想化的零厚度曲面。半圈扭转决定了粘合方式，实物纸张的厚度和接缝另当别论。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "裁一条长纸带，把一端翻半圈，再和另一端粘好。拿铅笔沿纸带正中央往前画，不抬笔也不跨过纸边。等笔尖撞上出发时留下的黑点，纸条原先的背面也有了一道线。"
+  },
+  "sections": [
+    {
+      "heading": "正面和背面接上了",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这条扭过半圈的纸带叫莫比乌斯带。要是两端直接粘起来，你会得到一截短短的圆筒。沿着筒的外壁一直走，走多少圈也到不了内壁。半圈扭转改变了接缝处的对应关系，纸带一端原先朝上的一侧，接到了另一端原先朝下的一侧。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "想象一只蚂蚁站在起点，脚踩纸面，头顶向上。它沿中线一直爬，一圈后回到起点所在的位置。隔着很薄的一层纸，你会发现它的脚底正对着出发时脚底的位置，头朝着原来的反方向。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000025-mobius-ink.png",
+          "alt": "纸带首尾在半圈扭转后闭合，表面一侧逐渐翻到另一侧，沿金色边走两圈才回到起点。",
+          "caption": "沿金线追踪。纸带扭过半圈再首尾相接，原来的两条长边就连成了同一条边界。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "在边缘夹一只回形针",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "换个办法检查。把回形针夹在长边上，沿边慢慢移动。绕完第一圈，它会来到原先以为属于另一条长边的位置。再走一圈，才回到标记处。把整条边描成红色，你只需要从一个起点出发。这条带只有一个连续的边界。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "从任意一个小地方看，仍然可以给纸面画个指向上方的箭头。麻烦出在要让所有箭头沿整圈都平顺地指向同一侧。沿路传递这个约定，回到原处时它会和起初的约定打架。数学上称这样的曲面不可定向。"
+        }
+      ]
+    },
+    {
+      "heading": "多翻半圈会怎样",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "再做一条，这次把一端转满一圈才粘好。成品看上去扭得更厉害，回形针却始终沿着原先那一条长边运行。决定结果的是接缝把哪两侧接在了一起。随手把做好的纸环压扁、拉长，都没有改掉这件事。还可以在粘合之前，分别给纸条的两条长边涂上红色和蓝色。只翻半圈，沿红线走就能直接走进蓝线。翻满一圈，红线在接缝处碰到的又是红线。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Wolfram MathWorld. Möbius Strip",
+      "url": "https://mathworld.wolfram.com/MoebiusStrip.html",
+      "locator": "开头的构造、两位发现者及边界走向的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

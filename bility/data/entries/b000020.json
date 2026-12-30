@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "b000020",
+  "revision": 3,
+  "title": "诱饵效应",
+  "originalTitle": "Decoy Effect",
+  "aliases": [
+    "非对称支配效应",
+    "吸引效应",
+    "Asymmetric Dominance Effect"
+  ],
+  "disciplines": [
+    "消费者行为",
+    "决策科学"
+  ],
+  "tags": [
+    "选择集",
+    "偏好",
+    "比较基准"
+  ],
+  "people": [
+    {
+      "name": "乔尔·休伯",
+      "role": "研究者",
+      "aliases": [
+        "Joel Huber"
+      ]
+    },
+    {
+      "name": "约翰·佩恩",
+      "role": "研究者",
+      "aliases": [
+        "John W. Payne"
+      ]
+    },
+    {
+      "name": "克里斯托弗·普托",
+      "role": "研究者",
+      "aliases": [
+        "Christopher Puto"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "一些选择实验中，加入被单方支配的选项能提高原有选项的选择概率。能否出现取决于属性和比较方式。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "冲印店里挂着两档相册报价。六十元做二十页，九十元做四十页。你还在翻手机数照片，店员递来另一张价目表，上面多了个九十五元做三十五页的选项。突然，九十元那档顺眼了很多。"
+  },
+  "sections": [
+    {
+      "heading": "第三个选项恰好输给谁",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "只考虑价格和页数，纸质装订全部相同。九十元那档比新来的便宜五元，还多五页，在两个方面都占优。六十元那档虽然便宜，页数却少。新来的选项被一个老选项全面压过，与另一个相比则有得有失。这种关系叫非对称支配。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "休伯、佩恩和普托研究的现象是，这样一个几乎没人想选的新选项，有时能提高压过它的那个老选项被选中的概率。它因此得名“诱饵”。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000020-decoy-ink.png",
+          "alt": "六十元二十页、九十元四十页和九十五元三十五页。只有九十元那档比诱饵便宜且页数更多。",
+          "caption": "文中虚拟相册报价。右方页数更多，上方价格更低。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "一眼就能说清的理由",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "只有两档的时候，要回答的是自己愿不愿意多花三十元买二十页。这个问题需要估量手里有多少值得印的照片。多了第三档，眼前忽然多出一道容易很多的比较题，少付五元还能多拿五页，哪一档划算一目了然。原来最难回答的那件事很可能就被挤到了后面。哪怕你手里恰好只有十九张照片，四十页也显得格外值得买。"
+        },
+        {
+          "type": "editorial",
+          "text": "这可以帮助理解为什么同样的九十元会变得吸引人。要看诱饵效应有没有真的出现，还要比较两份菜单各自交给一组顾客时，所有顾客中选九十元那档的比例。光看新增那档有没有卖出去并不够。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "那五元买了一次加急",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "如果九十五元包含当天交付，另外两档都要等一周，那么赶着参加毕业聚会的人完全可能乐意多付钱。原先被忽略的一项属性，足以让新选项重新有了优势。"
+        },
+        {
+          "type": "editorial",
+          "text": "在真实商店里，最贵那档卖得少，可能只是它专门服务少数着急取货的人。单凭一张看起来不太合理的价目表，也推不出店家有意设计了诱饵。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "J. Huber, J. W. Payne & C. Puto (1982). Adding Asymmetrically Dominated Alternatives: Violations of Regularity and the Similarity Hypothesis. Journal of Consumer Research, 9, 90–98.",
+      "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/Huber%20Payne%20Puto-1982-JCR.pdf",
+      "locator": "摘要及正文关于 regularity、target、competitor 和 decoy 的讨论。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

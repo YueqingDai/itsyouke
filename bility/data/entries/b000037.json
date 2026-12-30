@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "b000037",
+  "revision": 3,
+  "title": "图形与背景",
+  "originalTitle": "Figure–Ground Organization",
+  "aliases": [
+    "图底关系",
+    "图地关系",
+    "鲁宾花瓶",
+    "Rubin’s Vase"
+  ],
+  "disciplines": [
+    "知觉心理学",
+    "平面设计"
+  ],
+  "tags": [
+    "边界归属",
+    "负空间",
+    "双稳态知觉"
+  ],
+  "people": [
+    {
+      "name": "埃德加·鲁宾",
+      "role": "经典花瓶图的提出者",
+      "aliases": [
+        "Edgar Rubin"
+      ]
+    }
+  ],
+  "kind": "知觉现象",
+  "evidence": {
+    "status": "supported",
+    "note": "经典两可图形展示边界归属可以随知觉切换。这里依据论文图示讨论知觉，不从动物实验推断具体用户的反应。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "一张黑白海报中间摆着一只白色花瓶。朋友问你，“这两个人怎么鼻尖都快碰上了？”你再看一眼，花瓶往后退，两张黑色侧脸突然从纸边凑了过来。"
+  },
+  "sections": [
+    {
+      "heading": "轮廓究竟归谁",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "视觉系统把一片区域组织成有形状的对象，把另一片当作衬在后面的背景，这种组织方式叫图底关系。鲁宾花瓶最巧妙的地方在于，花瓶和两张脸共用同一对弯曲的边。纸上的黑白分界一毫米也没动，轮廓归谁却可以改变。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "看见白花瓶时，腰部向内收，瓶口向外张，黑色像是从瓶子后面一直铺过去的幕布。看见两张脸时，那些凹凸分别成了额头、鼻梁和嘴唇。中间的白色现在像两人之间隔着的一小段空气。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000037-vase-ink.png",
+          "alt": "中间米白色轮廓像花瓶，两边深色区域同时形成一对相对的额头、鼻尖、嘴唇和下巴。",
+          "caption": "先看中间，再看两侧。独立绘制的两可图，并非原论文刺激图。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "给空白也画一张草图",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "平面设计师做字标时会碰到类似的切换。两枚字母各自的笔画都很端正，并排放在一起，笔画之间的空隙却可能刚好围成一支箭头。一旦读者发现箭头，那片原来被当成空隙的地方就有了自己的方向和轮廓。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "把字标印成黑白两色，先用笔沿黑色笔画外侧描一遍，再把字母之间的白色单独剪下来。若那张白纸片单独放着也像一尾小鱼，你就找到了一个可能与文字争抢注意的形状。找另一位没看过草图的人，短暂展示整个字标，再请他画出记得的东西。先画鱼还是先写字，往往比直接问他“看见鱼了吗”更能说明问题。"
+        }
+      ]
+    },
+    {
+      "heading": "换个颜色不保证翻转",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "鲁宾花瓶刻意让两种读法都有机会成立。普通画面里，一小块被大片底色围住的区域往往更容易先被当作图形。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "所以给黑白海报反一次色，未必就能让所有人立刻看见另一层图案。倘若一个出口标志藏在只有反复端详才能读出的空白里，这个巧思在展览上能留住人，在匆忙的站台上却可能耽误辨认。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Coding of Border Ownership in Monkey Visual Cortex",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4784717/",
+      "locator": "Zhou、Friedman 与 von der Heydt（2000），图 1A 的鲁宾花瓶和图 1B 的孤立区域及图注。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000005",
+      "relation": "contrast",
+      "reason": "能从背景里看出一块形状，和能看懂它在提示什么动作，是两步不同的判断。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

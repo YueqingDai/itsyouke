@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "b000029",
+  "revision": 7,
+  "title": "雨影效应",
+  "originalTitle": "Rain Shadow Effect",
+  "aliases": [
+    "雨影区",
+    "地形雨影"
+  ],
+  "disciplines": [
+    "气候学",
+    "自然地理"
+  ],
+  "tags": [
+    "迎风坡",
+    "背风坡",
+    "地形抬升"
+  ],
+  "people": [],
+  "kind": "自然现象",
+  "evidence": {
+    "status": "supported",
+    "note": "湿润气流越过山脉时，迎风坡降水与背风坡下沉增温可形成明显的降水差异。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "沿海公路上，车窗外的树干满是湿漉漉的苔藓。过了山口，路边很快露出大块浅褐色的土。导航显示车程还不到一小时，雨刷却像已经跨过了一个季节。"
+  },
+  "sections": [
+    {
+      "heading": "风从哪一面上山",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "湿润的气流遇到山脉，迎着风的一侧往往得到较多降水。越过山脊，另一面却可能出现一片明显偏干的地带。气象学借用了影子的形象，称这片地带为雨影区。这里的方向要看携带水汽的风从哪里来，和太阳照在哪面山坡是两回事。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "想象一团从海上来的空气被地形迫使上升。高处气压较低，空气膨胀，温度随之下降。冷到一定程度，水汽开始凝结成小水滴。水滴继续长大，一部分水便以雨雪的形式留在了山的这一面。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "下山时，云在变薄",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "过了山顶，空气往较低的地方沉降，周围气压升高，空气受压而变暖。温度一升，要达到饱和就需要更多水汽。一些原本悬在空中的小水滴又蒸发了，沿山坡往下看，云也就渐渐散开。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这样看，山给背风坡带来的改变有两层。上坡时有一部分水已经降落，下坡时余下的水汽又更难凝成云。即使山脊上方一直有气流通过，背风坡也可以长期比另一面少雨。因此要在图上找出雨影，可以沿着风吹来的方向画一条穿过山脊的线，把各处雨量排在下面。降水较少的一段未必紧贴山顶，干燥的影响还可能延伸到山脚的平原。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000029-rain-ink.png",
+          "alt": "两支金色箭头指示海风从左往右越过山脊。左侧迎风坡，气流上升冷却，林地上方有云雨。右侧背风坡，气流下沉增温，岩石间只有零星草丛。",
+          "caption": "图中海风从左侧吹来。假如风从右侧吹来，迎风坡和背风坡也会对调。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s2"
+        }
+      ]
+    },
+    {
+      "heading": "影子会随风移动",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "有一年，常带来水汽的风从西边吹，山地西侧是迎风面。一次天气过程里，潮湿气流改从东边来，平日干燥的东坡也可能先下起雨。"
+        },
+        {
+          "type": "editorial",
+          "text": "因此，翻过山碰巧遇到一次放晴，充其量给出了一个线索。要判断沿途植被的差别和雨影有没有关系，还要对照山两侧多年的降水、海拔，以及主要降水季节的来风方向。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "NOAA's National Weather Service - Glossary",
+      "url": "https://forecast.weather.gov/glossary.php?word=rain+shadow",
+      "locator": "美国国家气象局术语表 Rain Shadow 条目。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "reference",
+      "citation": "Weather Patterns of the Pacific Coast - Teachers (U.S. National Park Service)",
+      "url": "https://www.nps.gov/teachers/classrooms/weather-patterns-of-the-pacific-coast.htm",
+      "locator": "美国国家公园管理局课程中地形抬升、下沉增温和雨影的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

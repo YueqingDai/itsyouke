@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "b000039",
+  "revision": 3,
+  "title": "库拉交换圈",
+  "originalTitle": "Kula Ring",
+  "aliases": [
+    "库拉圈",
+    "库拉交换",
+    "库拉环"
+  ],
+  "disciplines": [
+    "文化人类学",
+    "经济人类学"
+  ],
+  "tags": [
+    "礼物交换",
+    "互惠",
+    "田野调查"
+  ],
+  "people": [
+    {
+      "name": "布罗尼斯瓦夫·马林诺夫斯基",
+      "role": "经典民族志作者",
+      "aliases": [
+        "Bronisław Malinowski"
+      ]
+    }
+  ],
+  "kind": "民族志概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "着重介绍马林诺夫斯基早期民族志中的跨岛往来。岛屿社会、参与资格及实践会随地点和年代变化。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "想象乘独木舟到另一座岛赴约。伙伴郑重拿出一串红色贝壳项链，你带着它渡海回家。邻居们关心它上一次从谁手里传来，也好奇下一次你会把它交给谁。"
+  },
+  "sections": [
+    {
+      "heading": "两类贝饰走相反的方向",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在一九二二年出版的《西太平洋的航海者》里，马林诺夫斯基描述了新几内亚东北方岛屿之间的一套仪式性交换。人们乘舟跨海，把红色贝壳项链和白色贝壳臂环在不同岛群之间传递。这套跨岛往来的体系叫库拉交换圈。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "如果把各个交换地点排成一个大圈，一类贝饰沿圈朝一个方向传，另一类沿反方向传。站在某一位参与者身边看，他和一些伙伴往来时收到的是臂环，从另一些伙伴那里收到的是项链。物件前进的方向和伙伴所在的位置有关。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000039-kula-ink.png",
+          "alt": "红色项链沿外圈顺时针传递，白色臂环沿内圈逆时针传递。两个圈经过相同的交换节点。",
+          "caption": "金色外圈代表红贝项链，白色内圈代表白贝臂环。两种贝饰经过相同的交换地点，方向相反。地点和数量仅作示意。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s2"
+        }
+      ]
+    },
+    {
+      "heading": "只看一次交接会漏掉什么",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "假设甲从乙那里收到一串项链，后来把它交给丙。拍下一张甲把项链递出去的照片，只能看见一件东西离开了甲的手。把三个人经过多次航行的记录摊开，才会看到谁反复接待谁，哪些联系又把更远的岛屿接了进来。"
+        },
+        {
+          "type": "editorial",
+          "text": "这也改变了观察者要记的账。只写物件值多少、今天换回多少，原本用来辨认这套制度的方向、伙伴和先后顺序，就全从账本里消失了。若只跟着一件贝饰走，还会漏掉另一类贝饰沿相反方向抵达时建立的往来。"
+        }
+      ]
+    },
+    {
+      "heading": "一张航线图的限度",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "马林诺夫斯基在当地长期生活，沿着交换活动还记录了独木舟和工具的制作等日常实践。一场航行背后，需要许多在交接仪式上看不见的工作。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "单看环形路线，很容易想象每个人都在做相同的事。可谁能出海，谁与谁结成伙伴，一个家庭为此付出多少劳动，都得回到具体的社区与时代去问。早期民族志留下了一段历史，也给后来的观察者留下了这些问题。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "1.2 The Four-Field Approach: Four Approaches within the Guiding Narrative - Introduction to Anthropology | OpenStax",
+      "url": "https://openstax.org/books/introduction-anthropology/pages/1-2-the-four-field-approach-four-approaches-within-the-guiding-narrative",
+      "locator": "OpenStax《人类学导论》§1.2，马林诺夫斯基田野工作和库拉交换案例。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "original",
+      "citation": "Bronisław Malinowski (1922). Argonauts of the Western Pacific. 2002 年版。",
+      "url": "https://doubleoperative.com/wp-content/uploads/2009/12/malinowski_bronislaw_argonauts_of_the_western_pacific_2002.pdf",
+      "locator": "第三章对 Sinaketa 参与者、交换方向与伙伴的描述。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

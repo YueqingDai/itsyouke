@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "b000040",
+  "revision": 3,
+  "title": "地层叠覆律",
+  "originalTitle": "Principle of Superposition",
+  "aliases": [
+    "地层层序律",
+    "叠置律",
+    "地层叠置原理"
+  ],
+  "disciplines": [
+    "地质学",
+    "地球科学史"
+  ],
+  "tags": [
+    "沉积岩",
+    "相对年代",
+    "斯坦诺"
+  ],
+  "people": [
+    {
+      "name": "尼古拉斯·斯坦诺",
+      "role": "早期系统表述者",
+      "aliases": [
+        "Nicolaus Steno"
+      ]
+    }
+  ],
+  "kind": "地质原理",
+  "evidence": {
+    "status": "supported",
+    "note": "在保持原始上下关系的沉积层序中，下层先形成。叠覆关系给出相对先后，不能单独给出绝对年龄。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "修公路切开一道山坡，露出几层颜色不同的岩石。下面是灰白色，中间夹着一条很薄的黑线，上面是厚厚的黄褐色。即使还没有取走一块样品，地质学家也有机会先把几件事排出顺序。"
+  },
+  "sections": [
+    {
+      "heading": "给岩层翻页",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "斯坦诺在十七世纪提出了一个朴素的判断。沉积物一层接一层落下来，新的一层要铺在已经存在的东西上。在原始上下关系得到保留的地方，每一层都比上覆的岩层更老，比下伏的岩层更新。这条判断叫地层叠覆律。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "analogy",
+          "text": "想象你每天把收到的明信片平放进一个盒子，始终从上面添。到了月底，即使邮戳都被水洇掉，只要没有人翻乱这摞纸，你仍能看出哪两张在同一张之前到达。"
+        }
+      ]
+    },
+    {
+      "heading": "薄薄一层也能当分界",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "假设灰白层和黄褐层之间的黑线，经鉴定是一场火山喷发落下的原生火山灰。下方的沉积物在灰落下来之前已经铺好，上方那些则在之后才覆盖上去。即使暂时不知道火山在哪一年喷发，它也成了当地的一道时间分界。"
+        },
+        {
+          "type": "editorial",
+          "text": "这条分界并不告诉你上下两层差了多久。河流可以在短时间里搬来大量泥沙，也可能有很长一段时间几乎没有沉积物留下来。拿尺子量出上层有下层两倍厚，还不能说形成时间也刚好翻了一倍。两张明信片紧挨在一起，也许隔了一天才寄到，也许中间正好是半年没收到信的空白期。"
+        }
+      ]
+    },
+    {
+      "heading": "山后来动过",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "沉积物最初往往近于水平地铺开，后来地层却可能被抬起、倾斜和弯折。美国国会礁国家公园就能看见原先接近水平的岩层因褶皱而倾斜。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "analogy",
+          "text": "盒子斜靠在墙上，明信片的次序还在。要是把整个盒子翻了个面，最早到的那张就会跑到最上头。野外读岩层时，也要先弄清今天朝天的那一面，是否仍是沉积时的上方。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000040-strata-ink.png",
+          "alt": "左图三层水平，右图整体向右上倾斜，薄灰层始终夹在较老的底层与较新的上层之间。",
+          "caption": "同一套地层倾斜前后。金色薄层是文中假设的火山灰，没有发生倒转。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Geologic Principles—Superposition and Original Horizontality (U.S. National Park Service)",
+      "url": "https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm",
+      "locator": "美国国家公园管理局关于斯坦诺、相对定年、原始水平性和褶皱实例的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

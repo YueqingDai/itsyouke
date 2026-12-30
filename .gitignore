@@ -1,0 +1,7 @@
+/.bility-local/
+/bility/local-data.js
+/bility/local-images/
+# Keep local Bility editorial instructions out of the published site.
+/AGENTS.md
+/.agents/skills/bility-knowledge/
+/tools/bility/node_modules/

@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "b000001",
+  "revision": 3,
+  "title": "变化盲视",
+  "originalTitle": "Change Blindness",
+  "aliases": [
+    "变化盲",
+    "改变盲视",
+    "变化视盲"
+  ],
+  "disciplines": [
+    "认知心理学",
+    "视觉科学"
+  ],
+  "tags": [
+    "注意",
+    "视觉记忆",
+    "问路实验"
+  ],
+  "people": [
+    {
+      "name": "丹尼尔·西蒙斯",
+      "role": "现场实验研究者",
+      "aliases": [
+        "Daniel J. Simons"
+      ]
+    },
+    {
+      "name": "丹尼尔·莱文",
+      "role": "现场实验研究者",
+      "aliases": [
+        "Daniel T. Levin"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "在短暂遮挡打断视野的问路实验中，有人未报告换人。漏报的具体原因和人群比例无法由这一次实验确定。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "你正给陌生人指路，两个工人抬着一扇门从你们中间穿过。你侧身让路，抬起手继续指向图书馆。现在听你说话的，已经换了一个人。"
+  },
+  "sections": [
+    {
+      "heading": "一扇门，两张相同的地图",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "西蒙斯和莱文真的安排过这样一次换人。第一项实验里，研究人员在校园里请十五名路人指路。谈了十到十五秒，两个人抬着门经过，问路者趁遮挡接手抬门，原先抬门的一人则拿出一张相同的地图，留下来继续问路。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "两人的衣着、声音和长相都有差别。事后询问时，十五人中只有七人说自己察觉了换人。像这样，眼前场景的某个部分明明发生了变化，观察者却没能察觉，叫作变化盲视。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000001-door-ink-b.png",
+          "alt": "路人背着包站在原处。遮挡前戴金帽的甲拿地图问路，乙抬门。遮挡后乙拿着地图，甲抬门离开。",
+          "caption": "戴金色帽子的是甲。门经过时，甲和乙交换任务。按实验一简化，省略另一位抬门者。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "一直在看，仍要有东西可比",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "作者提出一种解释。一个人可以把注意力放在交谈对象身上，却只留住足够继续谈话的几个特征。遮挡前后，眼前都是拿地图问路的人。这个粗略的印象足以衔接谈话，辨认具体是哪一个人却需要更细的线索。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "想象你在校对一张请柬。来回切换两版图片，专心检查新人姓名有没有写错，读了三遍才发现地址从三楼变成了五楼。把两版地址并排放在一起，差别又显得格外醒目。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "并排查看让你随时可以回到旧版核对。先后查看则得从上一眼留下的信息里，找出恰好能和这一眼对上的细节。记得请柬上画着什么花，也未必有助于你发现楼层变了。"
+        }
+      ]
+    },
+    {
+      "heading": "继续说话的人也可能发现了",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "实验里有个容易忽略的细节。有些发现换人的路人，同样把方向讲完了。仅凭对方有没有停下来说一句“你是谁”，就会把一部分察觉误判为漏看。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "反过来，一个人事后说没发现，也没有告诉我们是哪一步出了岔子。旧面孔的细节可能没有留住，也可能留住了却没拿来比较。那八次漏报，不能直接换算成你明天认不出同事的概率。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "D. J. Simons & D. T. Levin (1998). Failure to detect changes to people during a real-world interaction. Psychonomic Bulletin & Review, 5, 644–649.",
+      "url": "https://doi.org/10.3758/BF03208840",
+      "locator": "实验一的程序、结果及总讨论，尤其图 1 和关于注意的讨论。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000005",
+      "relation": "contrast",
+      "reason": "界面更新后找不到原来的按钮，可以分别检查用户是否察觉了改变，以及新位置是否给出了操作线索。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

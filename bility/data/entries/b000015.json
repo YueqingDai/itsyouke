@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "b000015",
+  "revision": 3,
+  "title": "注意瞬脱",
+  "originalTitle": "Attentional Blink",
+  "aliases": [
+    "注意眨眼",
+    "注意瞬盲"
+  ],
+  "disciplines": [
+    "认知心理学",
+    "视觉科学"
+  ],
+  "tags": [
+    "时间注意",
+    "快速序列视觉呈现",
+    "RSVP"
+  ],
+  "people": [
+    {
+      "name": "J. E. 雷蒙德",
+      "role": "研究者",
+      "aliases": [
+        "J. E. Raymond"
+      ]
+    },
+    {
+      "name": "K. L. 夏皮罗",
+      "role": "研究者",
+      "aliases": [
+        "K. L. Shapiro"
+      ]
+    },
+    {
+      "name": "K. M. 阿内尔",
+      "role": "研究者",
+      "aliases": [
+        "K. M. Arnell"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "快速字母序列里，辨认第一个目标后短暂出现的第二个目标较容易漏报。具体时间窗取决于任务条件。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "相机在同一位置飞快地回放一串连拍。你盯着画面，想记住第一个冲线的人穿几号，又想看紧随其后的队伍里有没有红帽子。号码看清了，红帽子却得倒回去才找得到。"
+  },
+  "sections": [
+    {
+      "heading": "眼皮没动的那几百毫秒",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "注意瞬脱描述一个很短的时间窗口。许多东西在同一位置接连闪过，人成功辨认出第一个目标后，一小段时间内出现的第二个目标反而容易漏掉。“眨眼”在这里借的是短暂中断的意思，实验记录的指标是第二个目标有没有被报告出来。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "雷蒙德等人让一串字母快速地逐个出现。参加者要先认出一个符合指定条件的字母，再回答序列里有没有出现另一个事先指定好的字母。改变第二个字母插进来的时刻，就能画出它被发现的机会如何随时间变化。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "挨得最近的一个反而能过去",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "在这项实验中，第一个目标出现后约一百八十毫秒开始，接下来约二百七十毫秒是探测比较困难的时段。偏偏紧挨着第一个目标出现的字母，以及很靠后才出现的字母，都能被较准确地发现。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "研究者提出，辨认前一个字母还没结束，随后涌来的刺激就可能给识别过程带来干扰。他们在第一个目标后插入短暂空白，原来那段探测低谷便没有出现。取消辨认第一个目标的要求，也得到了类似结果。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000015-blink-ink.png",
+          "alt": "时间从首个目标出现起算，靠近零点的探测较好，180到450毫秒附近容易漏报，之后又改善。",
+          "caption": "按原实验摘要标出约 180 到 450 毫秒的区间，未绘制准确率曲线。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "别急着给漏看的瞬间掐表",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "如果回看冲线镜头时只找红帽子，你也许一下就能发现它。原先要完成的两件事，第二遍已经少了一件。但红帽子也可能被前排挡住，或者只占画面边缘几个像素。字母实验控制住了目标出现的地点和顺序，真正的赛场没有替你排除这些可能。要是想在剪辑台上继续追查，就可以保留画面内容，只在号码出现后多留几帧空白，再比较两遍的辨认情况。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "J. E. Raymond, K. L. Shapiro & K. M. Arnell (1992). Temporary suppression of visual processing in an RSVP task: An attentional blink? Journal of Experimental Psychology: Human Perception and Performance, 18, 849–860.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1500880/",
+      "locator": "摘要，探测字母的时间位置、空白间隔和无需辨认的条件。",
+      "access": "abstract"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000001",
+      "relation": "contrast",
+      "reason": "同样是没看见，这里追踪两个目标之间的时间，变化盲视则要比较前后场景。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

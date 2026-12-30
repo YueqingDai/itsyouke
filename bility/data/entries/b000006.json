@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "b000006",
+  "revision": 1,
+  "title": "会话含意",
+  "originalTitle": "Conversational Implicature",
+  "aliases": [
+    "会话含义",
+    "会话隐涵",
+    "会话隐含义"
+  ],
+  "disciplines": [
+    "语用学",
+    "语言哲学"
+  ],
+  "tags": [
+    "格赖斯",
+    "合作原则",
+    "可取消性",
+    "数量准则"
+  ],
+  "people": [
+    {
+      "name": "保罗·格赖斯",
+      "role": "提出经典分析框架",
+      "aliases": [
+        "H. P. Grice",
+        "Paul Grice",
+        "格莱斯"
+      ]
+    }
+  ],
+  "kind": "理论框架",
+  "evidence": {
+    "status": "contextual",
+    "note": "格赖斯式分析依赖交谈目的、共同背景和对说话人知识的判断。语境改变时，听者推断出的内容可以改变。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "你在群里问，今晚十个人的票都买到了吗？负责抢票的朋友回了一句，“买到了几张。”你已经开始盘算，谁愿意改坐明早那班车。"
+  },
+  "sections": [
+    {
+      "heading": "朋友没有说出口的半句话",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "格赖斯用会话含意来分析一种很普通的本领。说话人明面上说了一件事，借着这句话，又让对方领会了另一层意思。听者能走到那一层，靠的是双方知道这次谈话在解决什么问题，也对彼此会怎样提供信息有所期待。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "群里急着确认的是十个人能不能一起走。你相信朋友负责操作，知道出票数，也知道大家在等答案。如果十张全部到手，一句“齐了”就能让所有人放心。他偏偏只说买到了几张，你便猜，还有人没票。"
+        }
+      ]
+    },
+    {
+      "heading": "一句补充能让推断撤回来",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "这条推理借用了格赖斯所说的数量准则。谈话需要多少信息，合作的交谈者通常会尽量给到那个程度。听到一个较弱的说法，人便会琢磨，对方为什么没采用那个更明确、更有用的说法。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "接着朋友又发来一条，“我手机上只弹出了几张的通知，电脑还在转，可能全买到了。”你会把改签计划先放一放。前一句关于已经买到票的消息仍然有效，没买齐的判断却可以撤回。"
+        },
+        {
+          "type": "view",
+          "text": "语言学家把这种性质叫可取消性。有时说话人需要明说一句补充，有时只要听者知道他还看不到完整结果，那层意思从一开始就不会出现。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "同一句话换个问题",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "如果最早的问题是“这个网站到底能不能付款”，朋友回答“买到了几张”，你大概会接着问他用了哪张银行卡。票究竟够不够分，根本不在这轮对话的中心。"
+        },
+        {
+          "type": "editorial",
+          "text": "这也是转述聊天记录容易出错的地方。把“他只告诉我买到了几张”改写成“他确认没买齐”，就把听者凭背景补出的判断，安到了说话人头上。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Stanford Encyclopedia of Philosophy. Implicature.",
+      "url": "https://plato.stanford.edu/entries/implicature/",
+      "locator": "例（5）与（6）及其后的可取消性讨论，§6 Gricean Theory、§7 Theoretical Difficulties。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

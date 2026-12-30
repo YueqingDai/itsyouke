@@ -1,0 +1,1736 @@
+{
+  "schemaVersion": 1,
+  "count": 50,
+  "searchFiles": [
+    "search/b0000.json"
+  ],
+  "entries": [
+    {
+      "id": "b000001",
+      "revision": 3,
+      "file": "entries/b000001.json",
+      "title": "变化盲视",
+      "originalTitle": "Change Blindness",
+      "disciplines": [
+        "认知心理学",
+        "视觉科学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000001-door-ink-b.png",
+        "alt": "路人背着包站在原处。遮挡前戴金帽的甲拿地图问路，乙抬门。遮挡后乙拿着地图，甲抬门离开。",
+        "caption": "戴金色帽子的是甲。门经过时，甲和乙交换任务。按实验一简化，省略另一位抬门者。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "丹尼尔·西蒙斯",
+          "role": "现场实验研究者"
+        },
+        {
+          "name": "丹尼尔·莱文",
+          "role": "现场实验研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "你正给陌生人指路，两个工人抬着一扇门从你们中间穿过。你侧身让路，抬起手继续指向图书馆。现在听你说话的，已经换了一个人。"
+      }
+    },
+    {
+      "id": "b000002",
+      "revision": 1,
+      "file": "entries/b000002.json",
+      "title": "柠檬市场",
+      "originalTitle": "The Market for Lemons",
+      "disciplines": [
+        "经济学",
+        "信息经济学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "乔治·阿克洛夫",
+          "role": "模型提出者"
+        }
+      ],
+      "kind": "经济模型",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "二手镜头挂了一个月，买家都在问有没有摔过。你拍了十张外观照，最高出价还是只有一千五。你决定留着自己用。隔天，另一支外观差不多、对焦偶尔失灵的镜头卖出去了。"
+      }
+    },
+    {
+      "id": "b000003",
+      "revision": 3,
+      "file": "entries/b000003.json",
+      "title": "弱关系的力量",
+      "originalTitle": "The Strength of Weak Ties",
+      "disciplines": [
+        "社会学",
+        "网络科学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000003-ties-ink-b.png",
+        "alt": "左右两组人各有多条内部连线，中央只靠你与摊主之间的一条虚线相连。",
+        "caption": "虚构的人际网络。金色虚线连接你和摊主，消息可以从另一个圈子沿这条联系传来。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "马克·格兰诺维特",
+          "role": "理论提出者"
+        },
+        {
+          "name": "卡尔蒂克·拉杰库马尔",
+          "role": "后续实验第一作者"
+        }
+      ],
+      "kind": "理论框架",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "发了条找工作的朋友圈，三个最好的朋友转来同一张招聘海报。第四条消息来自半年前拼过一次展位的摊主。他问，你愿不愿意去一家正在筹备、还没取好名字的工作室聊聊。"
+      }
+    },
+    {
+      "id": "b000004",
+      "revision": 3,
+      "file": "entries/b000004.json",
+      "title": "辛普森悖论",
+      "originalTitle": "Simpson’s Paradox",
+      "disciplines": [
+        "统计学",
+        "因果推断"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000004-rates-ink-b.png",
+        "alt": "甲店换屏九成、进水五成，难单占九成，共成功54单。乙店分项各低十个百分点，因换屏占九成，共成功76单。",
+        "caption": "文中假设的维修记录。斜线左侧是修好的单数，右侧是接单数。甲店两类维修的成功率都更高，合计却只有 54%，低于乙店的 76%。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "爱德华·辛普森",
+          "role": "1951 年讨论这种反转的统计学家"
+        }
+      ],
+      "kind": "统计现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "两家修理店各接了一百单。单看换屏，甲店修得更好。单看救进水机，也是甲店更好。可把两种订单加起来，乙店修好的手机竟比甲店多了整整二十二台。"
+      }
+    },
+    {
+      "id": "b000005",
+      "revision": 1,
+      "file": "entries/b000005.json",
+      "title": "意符",
+      "originalTitle": "Signifiers",
+      "disciplines": [
+        "交互设计",
+        "设计心理学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "唐纳德·诺曼",
+          "role": "在交互设计中阐释这一概念"
+        },
+        {
+          "name": "詹姆斯·吉布森",
+          "role": "提出相关概念“可供性”"
+        }
+      ],
+      "kind": "设计概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "旅馆的床头柜上有一块齐平的木板。你找了半天插座，最后发现木板右下角的漆比别处亮了一点。顺手往那儿一按，盖板弹起来，露出两个插孔。"
+      }
+    },
+    {
+      "id": "b000006",
+      "revision": 1,
+      "file": "entries/b000006.json",
+      "title": "会话含意",
+      "originalTitle": "Conversational Implicature",
+      "disciplines": [
+        "语用学",
+        "语言哲学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "保罗·格赖斯",
+          "role": "提出经典分析框架"
+        }
+      ],
+      "kind": "理论框架",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "你在群里问，今晚十个人的票都买到了吗？负责抢票的朋友回了一句，“买到了几张。”你已经开始盘算，谁愿意改坐明早那班车。"
+      }
+    },
+    {
+      "id": "b000007",
+      "revision": 3,
+      "file": "entries/b000007.json",
+      "title": "拍频",
+      "originalTitle": "Beat Frequency",
+      "disciplines": [
+        "物理学",
+        "声学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000007-beats-ink.png",
+        "alt": "400 和 403 赫兹纯音合成，包络在0、三分之一、三分之二、1秒达峰，峰间各有一次抵消。",
+        "caption": "等振幅纯音的归一化包络，横轴为秒。没有画出快速振动的声波。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "物理现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "两台小风扇并排开着，桌边传来一阵一阵的嗡鸣，像有只手在慢慢拧动音量旋钮。单独关掉任何一台，余下的那阵声音又变得很平稳。"
+      }
+    },
+    {
+      "id": "b000008",
+      "revision": 1,
+      "file": "entries/b000008.json",
+      "title": "外适应",
+      "originalTitle": "Exaptation",
+      "disciplines": [
+        "演化生物学",
+        "科学哲学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "斯蒂芬·杰伊·古尔德",
+          "role": "术语共同提出者"
+        },
+        {
+          "name": "伊丽莎白·弗尔巴",
+          "role": "术语共同提出者"
+        }
+      ],
+      "kind": "学术概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "analogy",
+        "text": "旧厂房改成了画廊。屋顶朝北的一排高窗给画布铺上柔和的光，连最挑剔的策展人也很满意。翻到旧照片才知道，这片光最早照着的是一排需要辨认细线的织机。"
+      }
+    },
+    {
+      "id": "b000009",
+      "revision": 1,
+      "file": "entries/b000009.json",
+      "title": "燃素说",
+      "originalTitle": "Phlogiston Theory",
+      "disciplines": [
+        "化学史",
+        "科学史"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "格奥尔格·恩斯特·施塔尔",
+          "role": "燃素说的主要发展者"
+        },
+        {
+          "name": "约瑟夫·普里斯特利",
+          "role": "气体实验研究者"
+        },
+        {
+          "name": "安托万·拉瓦锡",
+          "role": "提出氧参与燃烧的解释"
+        }
+      ],
+      "kind": "历史学说",
+      "evidenceStatus": "refuted",
+      "caution": true,
+      "intro": {
+        "type": "example",
+        "text": "炭盆里原先沉甸甸的一堆木炭，烧到早晨只剩下一小撮灰。把灰倒在秤盘里，很容易想到一个解释。炭里有什么东西，趁着火光跑掉了。"
+      }
+    },
+    {
+      "id": "b000010",
+      "revision": 1,
+      "file": "entries/b000010.json",
+      "title": "莫扎特效应",
+      "originalTitle": "Mozart Effect",
+      "disciplines": [
+        "音乐心理学",
+        "认知心理学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "弗朗西丝·劳舍尔",
+          "role": "早期研究第一作者"
+        },
+        {
+          "name": "威廉·福德·汤普森",
+          "role": "后续实验第一作者"
+        },
+        {
+          "name": "雅各布·皮奇尼格",
+          "role": "元分析第一作者"
+        }
+      ],
+      "kind": "实验效应",
+      "evidenceStatus": "disputed",
+      "caution": true,
+      "intro": {
+        "type": "example",
+        "text": "午后你坐在教室里，听了一段轻快的音乐，接着做一套在脑中翻转图形的题。隔壁教室的人安静地坐了同样久，平均少答对两题。黑板上有人写下了曲作者的名字，莫扎特。"
+      }
+    },
+    {
+      "id": "b000011",
+      "revision": 1,
+      "file": "entries/b000011.json",
+      "title": "间隔效应",
+      "originalTitle": "Spacing Effect",
+      "disciplines": [
+        "认知心理学",
+        "教育学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "尼古拉斯·塞佩达",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "博物馆闭馆前，讲解员把一批陌生的器物名念了两遍。第二天志愿者们还认得大半。离下一次带团还有三个月，如果只能再练一回，大家开始犹豫要不要现在就把卡片拿出来。"
+      }
+    },
+    {
+      "id": "b000012",
+      "revision": 3,
+      "file": "entries/b000012.json",
+      "title": "测试效应",
+      "originalTitle": "Testing Effect",
+      "disciplines": [
+        "教育心理学",
+        "认知心理学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000012-recall-ink.png",
+        "alt": "五分钟后重读组较好，两天和一周后的测验则是回忆练习组较好。",
+        "caption": "短文实验中各时间点表现相对较好的一组。只标方向，不代表分差。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "亨利·罗迪格",
+          "role": "研究者"
+        },
+        {
+          "name": "杰弗里·卡皮克",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "你把相机说明书里关于多重曝光的那页看了四遍。看最后一遍时，连下一句在哪儿换行都很熟悉。周末站到桥上，朋友把相机递过来，你却不知道该从哪个菜单开始讲。"
+      }
+    },
+    {
+      "id": "b000013",
+      "revision": 1,
+      "file": "entries/b000013.json",
+      "title": "情境依赖记忆",
+      "originalTitle": "Context-Dependent Memory",
+      "disciplines": [
+        "实验心理学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "邓肯·戈登",
+          "role": "研究者"
+        },
+        {
+          "name": "艾伦·巴德利",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "回老家路过拆了一半的文具店，你突然想起小学时给老板起的绰号。就在前一天的同学聚会上，六个人凑在一桌，想了十分钟也没人说得出来。"
+      }
+    },
+    {
+      "id": "b000014",
+      "revision": 1,
+      "file": "entries/b000014.json",
+      "title": "误导信息效应",
+      "originalTitle": "Misinformation Effect",
+      "disciplines": [
+        "认知心理学",
+        "法心理学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "伊丽莎白·洛夫特斯",
+          "role": "研究者"
+        },
+        {
+          "name": "约翰·帕尔默",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "小区门口两辆车蹭了一下。你看完行车记录仪，群里有人追问，“撞得那么狠，当时车速有多快？”你把进度条往回拖，想找找自己刚才漏看的那一声巨响。"
+      }
+    },
+    {
+      "id": "b000015",
+      "revision": 3,
+      "file": "entries/b000015.json",
+      "title": "注意瞬脱",
+      "originalTitle": "Attentional Blink",
+      "disciplines": [
+        "认知心理学",
+        "视觉科学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000015-blink-ink.png",
+        "alt": "时间从首个目标出现起算，靠近零点的探测较好，180到450毫秒附近容易漏报，之后又改善。",
+        "caption": "按原实验摘要标出约 180 到 450 毫秒的区间，未绘制准确率曲线。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "J. E. 雷蒙德",
+          "role": "研究者"
+        },
+        {
+          "name": "K. L. 夏皮罗",
+          "role": "研究者"
+        },
+        {
+          "name": "K. M. 阿内尔",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "相机在同一位置飞快地回放一串连拍。你盯着画面，想记住第一个冲线的人穿几号，又想看紧随其后的队伍里有没有红帽子。号码看清了，红帽子却得倒回去才找得到。"
+      }
+    },
+    {
+      "id": "b000016",
+      "revision": 3,
+      "file": "entries/b000016.json",
+      "title": "橡胶手错觉",
+      "originalTitle": "Rubber Hand Illusion",
+      "disciplines": [
+        "实验心理学",
+        "认知科学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000016-hand-ink.png",
+        "alt": "挡板左侧是被遮住的左手，右侧是可见的橡胶左手，两支刷子同时触碰食指。",
+        "caption": "两只左手同步受触的布局示意，虚线表示观察者看不见的真手。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "杰米·沃德",
+          "role": "研究者"
+        },
+        {
+          "name": "玛丽克·罗德",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "桌上有只橡胶做的左手。刷子沿着它的食指慢慢扫过，你藏在挡板后的左手也在同一刻有了毛茸茸的触感。过了一阵，那阵痒仿佛出现在了你看得见的指尖上。"
+      }
+    },
+    {
+      "id": "b000017",
+      "revision": 1,
+      "file": "entries/b000017.json",
+      "title": "禀赋效应",
+      "originalTitle": "Endowment Effect",
+      "disciplines": [
+        "行为经济学",
+        "决策心理学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "丹尼尔·卡尼曼",
+          "role": "研究者"
+        },
+        {
+          "name": "杰克·克内奇",
+          "role": "研究者"
+        },
+        {
+          "name": "理查德·塞勒",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "展览出口有一只白瓷杯，标价四十元。你掂了掂，觉得二十五元最多了。抽奖抽到同款以后，有人当场递来三十元想买走，你把杯子往袋子里又塞深了一点。"
+      }
+    },
+    {
+      "id": "b000018",
+      "revision": 3,
+      "file": "entries/b000018.json",
+      "title": "框架效应",
+      "originalTitle": "Framing Effect",
+      "disciplines": [
+        "行为经济学",
+        "判断与决策"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000018-frame-ink.png",
+        "alt": "第一组152人，表述为救下200人，72%选择确定方案。第二组155人，表述为死亡400人，22%选择确定方案。",
+        "caption": "两个独立样本中选择确定方案的比例。条长表示选择比例，非生还率。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "阿莫斯·特沃斯基",
+          "role": "研究者"
+        },
+        {
+          "name": "丹尼尔·卡尼曼",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "硬盘里有六百张旧照片。维修师傅说，稳妥的办法能救回两百张。旁边的同事换了一种说法，“那就是要丢掉四百张。”你刚打算点头，手又停在了确认键上。"
+      }
+    },
+    {
+      "id": "b000019",
+      "revision": 1,
+      "file": "entries/b000019.json",
+      "title": "沉没成本效应",
+      "originalTitle": "Sunk Cost Effect",
+      "disciplines": [
+        "行为经济学",
+        "心理学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "哈尔·阿克斯",
+          "role": "研究者"
+        },
+        {
+          "name": "凯瑟琳·布卢默",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "晚上九点，电影还剩一个小时。你已经第三次打开手机看时间了。朋友说楼下那家面店快打烊了，你指指票根，“花了八十块呢，怎么也得看完。”"
+      }
+    },
+    {
+      "id": "b000020",
+      "revision": 3,
+      "file": "entries/b000020.json",
+      "title": "诱饵效应",
+      "originalTitle": "Decoy Effect",
+      "disciplines": [
+        "消费者行为",
+        "决策科学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000020-decoy-ink.png",
+        "alt": "六十元二十页、九十元四十页和九十五元三十五页。只有九十元那档比诱饵便宜且页数更多。",
+        "caption": "文中虚拟相册报价。右方页数更多，上方价格更低。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "乔尔·休伯",
+          "role": "研究者"
+        },
+        {
+          "name": "约翰·佩恩",
+          "role": "研究者"
+        },
+        {
+          "name": "克里斯托弗·普托",
+          "role": "研究者"
+        }
+      ],
+      "kind": "实验现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "冲印店里挂着两档相册报价。六十元做二十页，九十元做四十页。你还在翻手机数照片，店员递来另一张价目表，上面多了个九十五元做三十五页的选项。突然，九十元那档顺眼了很多。"
+      }
+    },
+    {
+      "id": "b000021",
+      "revision": 1,
+      "file": "entries/b000021.json",
+      "title": "最后通牒博弈",
+      "originalTitle": "Ultimatum Game",
+      "disciplines": [
+        "实验经济学",
+        "博弈论"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "弗农·史密斯",
+          "role": "实验综述者"
+        },
+        {
+          "name": "艾伦·桑菲",
+          "role": "后续实验研究者"
+        }
+      ],
+      "kind": "实验范式",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "有人把一百元放在桌上，让对面那位陌生人决定怎么分。他留九十五元，推给你五元。你只需摇一下头，他的九十五元就会被收走。当然，你那五元也会跟着消失。"
+      }
+    },
+    {
+      "id": "b000022",
+      "revision": 3,
+      "file": "entries/b000022.json",
+      "title": "孔多塞悖论",
+      "originalTitle": "Condorcet Paradox",
+      "disciplines": [
+        "社会选择理论",
+        "政治学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000022-cycle-ink.png",
+        "alt": "甲丙支持沙发胜书柜，甲乙支持书柜胜长桌，乙丙支持长桌胜沙发，三轮都是二比一。",
+        "caption": "箭头由胜者指向败者，旁边是投给胜者的两个人。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "孔多塞侯爵",
+          "role": "提出经典观察"
+        }
+      ],
+      "kind": "数学现象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "三个合租室友要给客厅添一件家具。沙发赢了书柜，书柜赢了长桌。房东以为可以直接去订沙发了，最后问了一句沙发和长桌更喜欢哪个，长桌居然赢了。"
+      }
+    },
+    {
+      "id": "b000023",
+      "revision": 3,
+      "file": "entries/b000023.json",
+      "title": "三门问题",
+      "originalTitle": "Monty Hall Problem",
+      "disciplines": [
+        "概率论"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000023-doors-ink-b.png",
+        "alt": "车分别在一、二、三号门后三种情况。坚持仅第一行能赢，换门在后两行能赢。",
+        "caption": "固定先选一号。第一行只演示一种开门法，开另一扇羊门同样会换输。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "蒙蒂·霍尔",
+          "role": "名称所指的节目主持人"
+        }
+      ],
+      "kind": "概率模型",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "三扇门后有一辆车和两只羊。你挑了一号门。主持人打开三号门，一只羊探出头来。台上只剩两扇关着的门，观众开始喊，让你把手里的钥匙换成二号。"
+      }
+    },
+    {
+      "id": "b000024",
+      "revision": 3,
+      "file": "entries/b000024.json",
+      "title": "欧拉迹",
+      "originalTitle": "Eulerian Trail",
+      "disciplines": [
+        "图论",
+        "数学史"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000024-bridges-ink.png",
+        "alt": "中岛接北岸两桥、南岸两桥、东岛一桥。东岛另接南北各一桥，四处度数为5、3、3、3。",
+        "caption": "每条连线代表一座桥。金色弧线分开画出两对平行桥，圆内的数表示各块陆地连接的桥数。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "莱昂哈德·欧拉",
+          "role": "七桥问题研究者"
+        }
+      ],
+      "kind": "数学定理",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "你接手一辆给街道画线的小车。每条街都要走一遍，车可以反复经过同一路口，但新漆没干，一段街不能轧两次。邻居拿着地图试了一下午，你拿支笔开始数路口。"
+      }
+    },
+    {
+      "id": "b000025",
+      "revision": 3,
+      "file": "entries/b000025.json",
+      "title": "莫比乌斯带",
+      "originalTitle": "Möbius Strip",
+      "disciplines": [
+        "拓扑学",
+        "几何学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000025-mobius-ink.png",
+        "alt": "纸带首尾在半圈扭转后闭合，表面一侧逐渐翻到另一侧，沿金色边走两圈才回到起点。",
+        "caption": "沿金线追踪。纸带扭过半圈再首尾相接，原来的两条长边就连成了同一条边界。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "奥古斯特·莫比乌斯",
+          "role": "独立发现者"
+        },
+        {
+          "name": "约翰·利斯廷",
+          "role": "独立发现者"
+        }
+      ],
+      "kind": "数学对象",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "裁一条长纸带，把一端翻半圈，再和另一端粘好。拿铅笔沿纸带正中央往前画，不抬笔也不跨过纸边。等笔尖撞上出发时留下的黑点，纸条原先的背面也有了一道线。"
+      }
+    },
+    {
+      "id": "b000026",
+      "revision": 3,
+      "file": "entries/b000026.json",
+      "title": "沃罗诺伊图",
+      "originalTitle": "Voronoi Diagram",
+      "disciplines": [
+        "计算几何",
+        "城市地理"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000026-voronoi-ink.png",
+        "alt": "三角形的三个顶点各有一个站点，三条垂直平分线中最近距离相等的部分汇聚在中心。",
+        "caption": "A、B、C 代表三台饮水机。金线划分最近站点，交点到三台饮水机的直线距离相等。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "格奥尔基·沃罗诺伊",
+          "role": "图的冠名学者"
+        }
+      ],
+      "kind": "数学模型",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "夜市里摆了三台饮水机。摊主们在平面图上给自己的摊位连线，约好以后谁离哪台最近就去哪台接水。没过多久，三片看起来像碎玻璃的区域出现在了纸上。"
+      }
+    },
+    {
+      "id": "b000027",
+      "revision": 3,
+      "file": "entries/b000027.json",
+      "title": "四色定理",
+      "originalTitle": "Four-Color Theorem",
+      "disciplines": [
+        "图论",
+        "地图学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000027-map-ink.png",
+        "alt": "左图外围十二块交替标为1和2，中心为3。右图外围三块互相共享边且都接中心，共需四种颜色。",
+        "caption": "用编号代替颜色，相同编号表示同色。左图外圈可交替用两色，右图外圈需三色。两图的中心都得再用一种颜色。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "数学定理",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "绘本编辑寄来一张有八十多个街区的城市地图，印厂却只让用四种专色。要求很简单，隔着一条街相望的两块地不能同色。你看了看中央那块挨着十几个邻居的地，觉得四支笔肯定不够。"
+      }
+    },
+    {
+      "id": "b000028",
+      "revision": 3,
+      "file": "entries/b000028.json",
+      "title": "多普勒效应",
+      "originalTitle": "Doppler Effect",
+      "disciplines": [
+        "物理学",
+        "声学",
+        "气象学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000028-doppler-ink.png",
+        "alt": "一组圆形波前的圆心逐次向右移动，右侧波前更密，左侧更疏。",
+        "caption": "同一时刻的波前截面。小点是声源先前等时隔的位置，声源向右移动。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "克里斯蒂安·多普勒",
+          "role": "效应冠名学者"
+        }
+      ],
+      "kind": "物理现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "火车还在站台远处时，汽笛又尖又亮。车头从你身旁驶过，原先吊在高处的声音忽然落了下来。坐在司机旁边的人，却没有听见那一下明显的变调。"
+      }
+    },
+    {
+      "id": "b000029",
+      "revision": 7,
+      "file": "entries/b000029.json",
+      "title": "雨影效应",
+      "originalTitle": "Rain Shadow Effect",
+      "disciplines": [
+        "气候学",
+        "自然地理"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000029-rain-ink.png",
+        "alt": "两支金色箭头指示海风从左往右越过山脊。左侧迎风坡，气流上升冷却，林地上方有云雨。右侧背风坡，气流下沉增温，岩石间只有零星草丛。",
+        "caption": "图中海风从左侧吹来。假如风从右侧吹来，迎风坡和背风坡也会对调。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s2"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "自然现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "沿海公路上，车窗外的树干满是湿漉漉的苔藓。过了山口，路边很快露出大块浅褐色的土。导航显示车程还不到一小时，雨刷却像已经跨过了一个季节。"
+      }
+    },
+    {
+      "id": "b000030",
+      "revision": 3,
+      "file": "entries/b000030.json",
+      "title": "科里奥利效应",
+      "originalTitle": "Coriolis Effect",
+      "disciplines": [
+        "地球物理学",
+        "气象学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000030-rotation-ink.png",
+        "alt": "固定视角下球向右直行。转盘上观察，同一批时刻的点逐渐向下弯，最后到达盘面下沿。",
+        "caption": "理想俯视模型。转盘逆时针旋转四分之一圈，小球从中心向右匀速滑出，圆点表示相同时刻。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s2"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "加斯帕尔·科里奥利",
+          "role": "效应冠名学者"
+        }
+      ],
+      "kind": "物理现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "游乐场的转盘缓缓转起来。你朝正对面的朋友滚出一颗球，球却绕到了他旁边。站在栏杆外的人笑起来，从他的角度看，球明明一直沿着直线走。"
+      }
+    },
+    {
+      "id": "b000031",
+      "revision": 3,
+      "file": "entries/b000031.json",
+      "title": "上升流",
+      "originalTitle": "Upwelling",
+      "disciplines": [
+        "海洋学",
+        "生态学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000031-upwell-ink.png",
+        "alt": "左侧是海岸，表水向右离岸，深处冷水沿斜坡上升，给岸边补充养分。",
+        "caption": "海岸在左，外海在右。表层水离岸后，深处的水上升，补充近岸流走的水。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "自然现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "海边连续刮了几天风。岸上的太阳依旧晒得人睁不开眼，码头旁的温度计却显示，海水一天比一天凉。渔民听完水温报告，想起去年附近海面上那大片盘旋的海鸟。"
+      }
+    },
+    {
+      "id": "b000032",
+      "revision": 1,
+      "file": "entries/b000032.json",
+      "title": "冰雪反照率反馈",
+      "originalTitle": "Ice–Albedo Feedback",
+      "disciplines": [
+        "气候学",
+        "冰冻圈科学"
+      ],
+      "minutes": 2,
+      "people": [],
+      "kind": "物理机制",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "极地的海冰裂开了一道深色的缝。正午，一束阳光落在裂缝左边的冰上，另一束落在水里。两束光走了差不多远的路，到达海面以后，留下来的能量却很不一样。"
+      }
+    },
+    {
+      "id": "b000033",
+      "revision": 1,
+      "file": "entries/b000033.json",
+      "title": "城市热岛",
+      "originalTitle": "Urban Heat Island",
+      "disciplines": [
+        "城市气候学",
+        "城市设计"
+      ],
+      "minutes": 2,
+      "people": [],
+      "kind": "观测现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "夏夜十点，骑车从河边的苗圃回家。过了高架，进入两侧都是楼房的老商业街，迎面吹来的风像刚关火的烤箱。明明太阳已经落下去好几个钟头了。"
+      }
+    },
+    {
+      "id": "b000034",
+      "revision": 3,
+      "file": "entries/b000034.json",
+      "title": "地下水降落漏斗",
+      "originalTitle": "Cone of Depression",
+      "disciplines": [
+        "水文地质学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000034-well-ink.png",
+        "alt": "平坦地面下水位在抽水井处下降，近处浅井井底高于新水位，远处井仍深入水层。",
+        "caption": "均匀潜水层的理想剖面。虚线为原水位，实线为抽水后水位，地表没有塌陷。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "水文现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "村口新井启用后，隔壁菜园的老井先是要把吊桶的绳子加长，到了夏末，桶底偶尔已经碰到井底。顺着田埂往外走一公里，另一口差不多深的井却还能打上水。"
+      }
+    },
+    {
+      "id": "b000035",
+      "revision": 3,
+      "file": "entries/b000035.json",
+      "title": "一点透视",
+      "originalTitle": "One-Point Perspective",
+      "disciplines": [
+        "绘画",
+        "建筑表现"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000035-perspective-ink.png",
+        "alt": "走廊的四条纵深边延伸后交于视平线上的一点，地砖横缝越远间距越小。",
+        "caption": "看走廊两侧和地砖的纵深方向。金色辅助线指向同一个灭点，横向砖缝越远，间隔越小。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "表现技法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "租房照片里的走廊长得像通道尽头还有另一栋楼。你拿尺子贴着屏幕，把地砖两侧的缝往远处延长，又沿天花板两边的线条描了一遍。四支笔迹都挤到了尽头那盏壁灯旁边。"
+      }
+    },
+    {
+      "id": "b000036",
+      "revision": 3,
+      "file": "entries/b000036.json",
+      "title": "空气透视",
+      "originalTitle": "Atmospheric Perspective",
+      "disciplines": [
+        "绘画",
+        "视觉艺术"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000036-haze-ink.png",
+        "alt": "上图三重山的线条都很明亮。下图近处仍亮，越远的山线越接近暗色天空，远山显得更远。",
+        "caption": "上下画的是同一组山。比较两幅图里最远的山脊，看看它与天空的明暗反差怎样影响距离感。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "表现技法",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "从山顶看出去，一重山压着一重山。最近的山脊上能分清松树和石缝，再远一层只剩成片的树影，最远那道山已经淡得像一道没擦干净的铅笔印。"
+      }
+    },
+    {
+      "id": "b000037",
+      "revision": 3,
+      "file": "entries/b000037.json",
+      "title": "图形与背景",
+      "originalTitle": "Figure–Ground Organization",
+      "disciplines": [
+        "知觉心理学",
+        "平面设计"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000037-vase-ink.png",
+        "alt": "中间米白色轮廓像花瓶，两边深色区域同时形成一对相对的额头、鼻尖、嘴唇和下巴。",
+        "caption": "先看中间，再看两侧。独立绘制的两可图，并非原论文刺激图。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "埃德加·鲁宾",
+          "role": "经典花瓶图的提出者"
+        }
+      ],
+      "kind": "知觉现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "一张黑白海报中间摆着一只白色花瓶。朋友问你，“这两个人怎么鼻尖都快碰上了？”你再看一眼，花瓶往后退，两张黑色侧脸突然从纸边凑了过来。"
+      }
+    },
+    {
+      "id": "b000038",
+      "revision": 3,
+      "file": "entries/b000038.json",
+      "title": "现成品艺术",
+      "originalTitle": "Readymade",
+      "disciplines": [
+        "艺术史",
+        "美学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000038-wheel-ink.png",
+        "alt": "车轮支架与凳面相接，轮心固定，环形箭头表示轮子原地转动。此图不复原馆藏版本。",
+        "caption": "轮与凳的功能关系示意。仅说明旋转和支撑，作品实物请见文末馆藏资料。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "马塞尔·杜尚",
+          "role": "提出并实践这一观念的艺术家"
+        }
+      ],
+      "kind": "艺术观念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "修车铺里，一只前轮倒立在凳子上，来人会问师傅什么时候能装好。把这件东西端到空白展厅里，给它挂上作者、年份和作品名，大家开始沿着凳子慢慢绕圈。"
+      }
+    },
+    {
+      "id": "b000039",
+      "revision": 3,
+      "file": "entries/b000039.json",
+      "title": "库拉交换圈",
+      "originalTitle": "Kula Ring",
+      "disciplines": [
+        "文化人类学",
+        "经济人类学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000039-kula-ink.png",
+        "alt": "红色项链沿外圈顺时针传递，白色臂环沿内圈逆时针传递。两个圈经过相同的交换节点。",
+        "caption": "金色外圈代表红贝项链，白色内圈代表白贝臂环。两种贝饰经过相同的交换地点，方向相反。地点和数量仅作示意。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s2"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "布罗尼斯瓦夫·马林诺夫斯基",
+          "role": "经典民族志作者"
+        }
+      ],
+      "kind": "民族志概念",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "想象乘独木舟到另一座岛赴约。伙伴郑重拿出一串红色贝壳项链，你带着它渡海回家。邻居们关心它上一次从谁手里传来，也好奇下一次你会把它交给谁。"
+      }
+    },
+    {
+      "id": "b000040",
+      "revision": 3,
+      "file": "entries/b000040.json",
+      "title": "地层叠覆律",
+      "originalTitle": "Principle of Superposition",
+      "disciplines": [
+        "地质学",
+        "地球科学史"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000040-strata-ink.png",
+        "alt": "左图三层水平，右图整体向右上倾斜，薄灰层始终夹在较老的底层与较新的上层之间。",
+        "caption": "同一套地层倾斜前后。金色薄层是文中假设的火山灰，没有发生倒转。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "尼古拉斯·斯坦诺",
+          "role": "早期系统表述者"
+        }
+      ],
+      "kind": "地质原理",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "修公路切开一道山坡，露出几层颜色不同的岩石。下面是灰白色，中间夹着一条很薄的黑线，上面是厚厚的黄褐色。即使还没有取走一块样品，地质学家也有机会先把几件事排出顺序。"
+      }
+    },
+    {
+      "id": "b000041",
+      "revision": 1,
+      "file": "entries/b000041.json",
+      "title": "忒修斯之船",
+      "originalTitle": "Ship of Theseus",
+      "disciplines": [
+        "哲学",
+        "形而上学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "普鲁塔克",
+          "role": "古代故事记录者"
+        },
+        {
+          "name": "托马斯·霍布斯",
+          "role": "提出旧料重组版本"
+        }
+      ],
+      "kind": "思想实验",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "家里有把用了三十年的木椅，椅背裂了换椅背，腿断了换腿。到今天，连最后一颗旧螺钉也换掉了。外公来做客，一进门还是把外套搭在他当年的那把椅子上。"
+      }
+    },
+    {
+      "id": "b000042",
+      "revision": 3,
+      "file": "entries/b000042.json",
+      "title": "堆垛悖论",
+      "originalTitle": "Sorites Paradox",
+      "disciplines": [
+        "逻辑学",
+        "语言哲学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000042-gradient-ink.png",
+        "alt": "一条从黄到红的色带。下方左边是黄、红两端，右边的相邻两格都是近似的橙色。",
+        "caption": "先比较右侧相邻的两格橙色，再看左侧首尾两格。上方色带示意从黄到红的连续变化，没有指定分界。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [
+        {
+          "name": "欧布利德斯",
+          "role": "传统上归于他的早期表述"
+        }
+      ],
+      "kind": "哲学悖论",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "你往桌面中央放了一粒米。没人愿意把它叫作一堆。再添一粒，还是没人点头。等一整袋米倒完，大家都说这是一堆，却谁也想不起是哪一粒让称呼变了。"
+      }
+    },
+    {
+      "id": "b000043",
+      "revision": 1,
+      "file": "entries/b000043.json",
+      "title": "盖梯尔问题",
+      "originalTitle": "Gettier Problem",
+      "disciplines": [
+        "认识论"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "埃德蒙·盖梯尔",
+          "role": "提出经典反例"
+        }
+      ],
+      "kind": "哲学问题",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "演出开始前，导演发来一条消息，“小周已经在后台了。”你放心地对售票员说，两位替补演员里至少有一个到了。这句话千真万确，出问题的地方在于，赶到的是另一个人。"
+      }
+    },
+    {
+      "id": "b000044",
+      "revision": 1,
+      "file": "entries/b000044.json",
+      "title": "体验机器",
+      "originalTitle": "Experience Machine",
+      "disciplines": [
+        "伦理学",
+        "价值论"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "罗伯特·诺齐克",
+          "role": "思想实验提出者"
+        }
+      ],
+      "kind": "思想实验",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "有台机器能让你度过写完第一部长篇小说的十年。你会记得每一次退稿、深夜改掉的结尾，还有第一位读者把书递过来请你签名时，手心突然冒出来的汗。现实中，那十年没有一个字被写下。"
+      }
+    },
+    {
+      "id": "b000045",
+      "revision": 1,
+      "file": "entries/b000045.json",
+      "title": "莫利纽克斯问题",
+      "originalTitle": "Molyneux’s Problem",
+      "disciplines": [
+        "知觉哲学",
+        "认知科学"
+      ],
+      "minutes": 2,
+      "people": [
+        {
+          "name": "威廉·莫利纽克斯",
+          "role": "提问者"
+        },
+        {
+          "name": "约翰·洛克",
+          "role": "刊载并讨论问题"
+        },
+        {
+          "name": "理查德·赫尔德",
+          "role": "后续实验研究者"
+        }
+      ],
+      "kind": "思想实验",
+      "evidenceStatus": "contextual",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "布袋里放着同样材质做的球和立方体。手指一碰，你就能说出哪个有棱角。现在设想一个从出生起就只能靠触摸认识这两件东西的人，第一次能看见它们，双手却必须留在桌下。"
+      }
+    },
+    {
+      "id": "b000046",
+      "revision": 3,
+      "file": "entries/b000046.json",
+      "title": "恒星周年视差",
+      "originalTitle": "Annual Stellar Parallax",
+      "disciplines": [
+        "天文学",
+        "天体测量"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000046-parallax-ink.png",
+        "alt": "左右两处地球位置发出的视线在一颗近星相交，延长后落在背景的右侧和左侧。",
+        "caption": "俯视示意，视差夸大。沿两条视线越过近星，看它落在遥远背景的什么位置。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "测量原理",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "伸直手臂，竖起拇指，让指尖刚好挡住远处楼顶的一根天线。头别动，先闭左眼，再闭右眼。拇指一下跳到天线另一边。把手收回到鼻尖前，它跳得更远了。"
+      }
+    },
+    {
+      "id": "b000047",
+      "revision": 3,
+      "file": "entries/b000047.json",
+      "title": "引力透镜",
+      "originalTitle": "Gravitational Lensing",
+      "disciplines": [
+        "天体物理学",
+        "广义相对论"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000047-abell2813-ink.png",
+        "alt": "几团椭圆形光斑左侧有一道金色的细长光弧。标注分别指出两种形状。",
+        "caption": "先比较细长光弧和椭圆星系的轮廓，再到下方的哈勃照片里找。示意图只作形状对照，位置和数量都经过简化。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 2,
+      "people": [
+        {
+          "name": "阿尔伯特·爱因斯坦",
+          "role": "相关理论奠基者"
+        }
+      ],
+      "kind": "物理现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "在哈勃望远镜的一张照片里，大大小小的椭圆星系之间散着几段细长的弧，像有人趁照片没干，围着中心把墨迹轻轻抹了一圈。最奇怪的是，有些亮点还在别处出现了好几遍。"
+      }
+    },
+    {
+      "id": "b000048",
+      "revision": 3,
+      "file": "entries/b000048.json",
+      "title": "凌日法",
+      "originalTitle": "Transit Method",
+      "disciplines": [
+        "天文学",
+        "系外行星科学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000048-transit-ink.png",
+        "alt": "行星进入恒星圆面时亮度从100%降到99%，完全落入圆面后持平，离开时恢复。",
+        "caption": "假定恒星圆面亮度均匀，行星半径是恒星的十分之一，完全进入后会挡住 1% 的光。图中只画一次凌日，纵向变化已放大。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "观测方法",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "屏幕上只有一串缓慢延伸的亮度读数。每隔十二天，曲线就向下凹一小格，几个小时后又恢复。天文学家想从这几道几乎看不出来的缺口里，量出一颗望远镜无法单独分辨的行星有多大。"
+      }
+    },
+    {
+      "id": "b000049",
+      "revision": 3,
+      "file": "entries/b000049.json",
+      "title": "潮汐锁定",
+      "originalTitle": "Tidal Locking",
+      "disciplines": [
+        "天文学",
+        "天体力学"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000049-lock-ink.png",
+        "alt": "月球在上、左、下、右四处时，金点分别朝下、右、上、左，始终面向地球。",
+        "caption": "从轨道上方看同一颗月球的四个位置，金点标出同一地标，不表示光照。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "物理机制",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "把月亮一个月里的照片摊开，有时它细得像指甲，有时圆得发亮。仔细找那几块熟悉的深色斑纹，它们总在差不多的位置。很容易由此猜想，月球大概根本没有转身。"
+      }
+    },
+    {
+      "id": "b000050",
+      "revision": 3,
+      "file": "entries/b000050.json",
+      "title": "行星视逆行",
+      "originalTitle": "Apparent Retrograde Motion",
+      "disciplines": [
+        "观测天文学",
+        "天体运动"
+      ],
+      "minutes": 2,
+      "preview": {
+        "src": "images/b000050-retro-ink.png",
+        "alt": "横轴时间推进，纵轴是向东为正的相对视方向。曲线先上升，随后下降，再上升。",
+        "caption": "简化圆轨道模型。中段火星相对背景向西退，首尾仍向东移。曲线不代表实测日期。",
+        "credit": "Bility · AI 生成示意图",
+        "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+        "sourceId": "s1"
+      },
+      "imageCount": 1,
+      "people": [],
+      "kind": "天文现象",
+      "evidenceStatus": "supported",
+      "caution": false,
+      "intro": {
+        "type": "example",
+        "text": "每隔几晚拍一张火星，把周围的恒星对齐，再按日期连起那颗橙红色亮点。它原本一路向东，走着走着慢下来，掉头向西挪了一段，随后又恢复了原来的方向。"
+      }
+    }
+  ],
+  "images": {
+    "images/b000001-door-ink-b.png": {
+      "small": "images/b000001-door-ink-b-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000003-ties-ink-b.png": {
+      "small": "images/b000003-ties-ink-b-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000004-rates-ink-b.png": {
+      "small": "images/b000004-rates-ink-b-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000007-beats-ink.png": {
+      "small": "images/b000007-beats-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000012-recall-ink.png": {
+      "small": "images/b000012-recall-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000015-blink-ink.png": {
+      "small": "images/b000015-blink-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000016-hand-ink.png": {
+      "small": "images/b000016-hand-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000018-frame-ink.png": {
+      "small": "images/b000018-frame-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000020-decoy-ink.png": {
+      "small": "images/b000020-decoy-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000022-cycle-ink.png": {
+      "small": "images/b000022-cycle-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000023-doors-ink-b.png": {
+      "small": "images/b000023-doors-ink-b-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000024-bridges-ink.png": {
+      "small": "images/b000024-bridges-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000025-mobius-ink.png": {
+      "small": "images/b000025-mobius-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000026-voronoi-ink.png": {
+      "small": "images/b000026-voronoi-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000027-map-ink.png": {
+      "small": "images/b000027-map-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000028-doppler-ink.png": {
+      "small": "images/b000028-doppler-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000029-rain-ink.png": {
+      "small": "images/b000029-rain-ink-r7-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000030-rotation-ink.png": {
+      "small": "images/b000030-rotation-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000031-upwell-ink.png": {
+      "small": "images/b000031-upwell-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000034-well-ink.png": {
+      "small": "images/b000034-well-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000035-perspective-ink.png": {
+      "small": "images/b000035-perspective-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000036-haze-ink.png": {
+      "small": "images/b000036-haze-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000037-vase-ink.png": {
+      "small": "images/b000037-vase-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000038-wheel-ink.png": {
+      "small": "images/b000038-wheel-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000039-kula-ink.png": {
+      "small": "images/b000039-kula-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000040-strata-ink.png": {
+      "small": "images/b000040-strata-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000046-parallax-ink.png": {
+      "small": "images/b000046-parallax-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000047-abell2813-ink.png": {
+      "small": "images/b000047-abell2813-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000048-transit-ink.png": {
+      "small": "images/b000048-transit-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000049-lock-ink.png": {
+      "small": "images/b000049-lock-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    "images/b000050-retro-ink.png": {
+      "small": "images/b000050-retro-ink-r3-800.webp",
+      "width": 1536,
+      "height": 1024
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "b000049",
+  "revision": 3,
+  "title": "潮汐锁定",
+  "originalTitle": "Tidal Locking",
+  "aliases": [
+    "潮汐锁相",
+    "同步自转",
+    "Synchronous Rotation"
+  ],
+  "disciplines": [
+    "天文学",
+    "天体力学"
+  ],
+  "tags": [
+    "月球",
+    "自转",
+    "潮汐耗散"
+  ],
+  "people": [],
+  "kind": "物理机制",
+  "evidence": {
+    "status": "supported",
+    "note": "以月球自转和公转周期相等的一比一同步状态为例。始终大致朝向地球的一面与被太阳照亮的一面是两种划分。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "把月亮一个月里的照片摊开，有时它细得像指甲，有时圆得发亮。仔细找那几块熟悉的深色斑纹，它们总在差不多的位置。很容易由此猜想，月球大概根本没有转身。"
+  },
+  "sections": [
+    {
+      "heading": "面向椅背走一圈",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "在屋子正中放一把椅子，站在它前面，胸口一直朝着椅子，慢慢绕行一周。走到另一侧时，你已经从面向窗户变成了背对窗户。等你回到出发点，身体也完整地转了一圈。再试着让自己始终朝窗户走一圈，椅子就会依次看见你的侧脸、后背和另一边侧脸。从屋外看你确实转了一整圈，从椅子上看你却始终没有把背露出来。这两个观察可以同时成立。"
+        },
+        {
+          "type": "view",
+          "text": "月球的情况像第一种走法。它绕自己的轴转一圈所用的时间，和绕地球公转一圈所用的时间相等。这样的一比一同步自转，让它始终以大致相同的一面朝向地球。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000049-lock-ink.png",
+          "alt": "月球在上、左、下、右四处时，金点分别朝下、右、上、左，始终面向地球。",
+          "caption": "从轨道上方看同一颗月球的四个位置，金点标出同一地标，不表示光照。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "岩石也会有潮汐",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "地球对月球近侧和远侧的引力有差别，月球本身也会被拉得略微变形。早期月球转得较快，隆起部分的位置需要随之调整。如此大的一团物质改变形状要花时间，隆起的方向便和地球所在的方向有一点错开。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "地球的引力拉着偏开的隆起，反复形变又把一部分机械能转化为热。在这个过程中，月球自转逐渐慢下来，直到一次自转恰好配上一次公转，隆起也无需像原来那样不断追赶。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "背面同样有白天",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "地球在椅子的位置，太阳却像窗外的光，从另外一个方向照来。当地球上的人只看见一弯细月时，月球朝向我们的这一面大半在夜里，背向我们的那一面反倒大半沐浴在阳光下。",
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "“背面”要问背对着谁，“暗面”则要看太阳在哪里。把两支箭头分别画出来，就能看清为什么月球可以一直朝我们露出同一张脸，又一再从弯月变成满月。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Tidal Locking - NASA Science",
+      "url": "https://science.nasa.gov/moon/tidal-locking/",
+      "locator": "NASA 对月球同步自转、形变延迟与能量耗散的解释。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "reference",
+      "citation": "Top Moon Questions - NASA Science",
+      "url": "https://science.nasa.gov/moon/top-moon-questions/",
+      "locator": "月相、太阳照射与月球背面的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

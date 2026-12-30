@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "b000026",
+  "revision": 3,
+  "title": "沃罗诺伊图",
+  "originalTitle": "Voronoi Diagram",
+  "aliases": [
+    "泰森多边形",
+    "维诺图",
+    "狄利克雷剖分"
+  ],
+  "disciplines": [
+    "计算几何",
+    "城市地理"
+  ],
+  "tags": [
+    "空间划分",
+    "最近邻",
+    "距离"
+  ],
+  "people": [
+    {
+      "name": "格奥尔基·沃罗诺伊",
+      "role": "图的冠名学者",
+      "aliases": [
+        "Georgy Voronoy"
+      ]
+    }
+  ],
+  "kind": "数学模型",
+  "evidence": {
+    "status": "contextual",
+    "note": "平面直线距离模型按最近站点分区。道路距离、时间与容量属于另外的假设。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "夜市里摆了三台饮水机。摊主们在平面图上给自己的摊位连线，约好以后谁离哪台最近就去哪台接水。没过多久，三片看起来像碎玻璃的区域出现在了纸上。"
+  },
+  "sections": [
+    {
+      "heading": "从两台机器开始画",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "平面上给定一组位置固定的点，把离同一个点最近的地方分到一块，就得到沃罗诺伊图。饮水机是生成这些分区的站点。每一块内部都有一个明确的最近站点，到了边界上，两个或更多站点可能并列第一。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "先把第三台遮住。连接剩下的两台，在连线正中间画一条与它垂直的直线。这条线上随便站一个人，到两台机器都一样远。往其中一边挪半步，距离的平衡就打破了。"
+        }
+      ]
+    },
+    {
+      "heading": "每添一个邻居就裁一刀",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "掀开第三台。第一台要想保住某处摊位，既得比第二台近，也得比第三台近。分别画出这两场比较的分界线，留下两次都赢的那片地方。往夜市里继续添机器，第一台的地盘只会维持原样或缩小。"
+        },
+        {
+          "type": "example",
+          "text": "如果三台机器恰好摆在一个等边三角形的三个角，三条分界线会在中心相遇。站在那个小点上，到哪一台都一样远。把其中一台沿过道推开两米，附近摊位的归属就可能跟着变化。若只关心中央这个摊位，可以把三处水源到它的距离逐个写下来。若要替几百个摊位安排接水地点，先画好分界，每个摊位落在哪一块便一目了然。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000026-voronoi-ink.png",
+          "alt": "三角形的三个顶点各有一个站点，三条垂直平分线中最近距离相等的部分汇聚在中心。",
+          "caption": "A、B、C 代表三台饮水机。金线划分最近站点，交点到三台饮水机的直线距离相等。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "墙另一边的近邻",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "摊位背后两米就是饮水机，可中间横着一整排封闭的冷柜。你得绕到过道尽头才能过去。另一台在面前十米处，反倒走得更快。"
+        },
+        {
+          "type": "view",
+          "text": "同样叫最近，可以先量图上的直线，也可以沿着真正能走的通道计算最短路。后一种分区不必保留原来的笔直边界。要是还得排队，连通道地图也缺了一项关键资料，此刻哪一台前面已经站满了人。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Wolfram MathWorld. Voronoi Diagram",
+      "url": "https://mathworld.wolfram.com/VoronoiDiagram.html",
+      "locator": "首段平面定义及后文沿街道网络计算最近水泵的区别。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

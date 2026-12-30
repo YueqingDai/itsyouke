@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "b000012",
+  "revision": 3,
+  "title": "测试效应",
+  "originalTitle": "Testing Effect",
+  "aliases": [
+    "提取练习",
+    "检索练习效应",
+    "测试增强学习"
+  ],
+  "disciplines": [
+    "教育心理学",
+    "认知心理学"
+  ],
+  "tags": [
+    "自由回忆",
+    "重读",
+    "记忆"
+  ],
+  "people": [
+    {
+      "name": "亨利·罗迪格",
+      "role": "研究者",
+      "aliases": [
+        "Henry L. Roediger"
+      ]
+    },
+    {
+      "name": "杰弗里·卡皮克",
+      "role": "研究者",
+      "aliases": [
+        "Jeffrey D. Karpicke"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "短文自由回忆实验中，延迟测验更有利于先前练习过回忆的学生。五分钟后的比较方向相反。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "你把相机说明书里关于多重曝光的那页看了四遍。看最后一遍时，连下一句在哪儿换行都很熟悉。周末站到桥上，朋友把相机递过来，你却不知道该从哪个菜单开始讲。"
+  },
+  "sections": [
+    {
+      "heading": "关上书以后发生的事",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "平时我们拿一张白纸默写，往往是想检查前一天到底学会了多少。测试效应说的是，光是尝试从记忆里把内容找出来，就可能改变下一次还能找出多少。第一次默写本身，也成了一次学习。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "罗迪格和卡皮克让学生学习说明性短文。有的学生接着自由回忆，把能记起的内容尽量写下来。一些条件下要做一次，另一些要做三次，研究者不给答案反馈。对照条件下，学生用相同次数重新读文章。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把最后一次考试挪到下周",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "五分钟后就考，反复阅读的学生表现更好。等上两天或一个星期再考，早先练过回忆的学生保留了更多内容。还有一个有意思的落差，反复阅读增强了学生对自己将来能记住的信心。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "熟悉一段话时，段落开头、插图和上一句都可能把你引到下一句。独自站在桥上，这些提示一个也不在。从一句“我先要做什么”出发找出操作顺序，跟顺着印好的字走一遍，练到的部分并不完全相同。你可以试试把说明书里的示范照片也拿走。还记得那个效果，却讲不出拍摄顺序，正好能让你看见熟悉和回忆之间的缝隙。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000012-recall-ink.png",
+          "alt": "五分钟后重读组较好，两天和一周后的测验则是回忆练习组较好。",
+          "caption": "短文实验中各时间点表现相对较好的一组。只标方向，不代表分差。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "白纸不会替你改错",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "现在设想你每次都能凭记忆写出三步，却一直把第四步的选项记反。把答案盖上再写一轮，也没有从外面带来任何能纠正这处错误的新信息。"
+        },
+        {
+          "type": "editorial",
+          "text": "原实验没有给反馈，说明在那组材料里，练习回忆的好处可以在没有重新展示答案的情况下出现。它没有比较各种纠错方式，更没有检验一个人能不能把背出的步骤落实到真实相机上。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "H. L. Roediger III & J. D. Karpicke (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17, 249–255.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+      "locator": "摘要，两项实验的练习条件、时间点、信心与成绩。",
+      "access": "abstract"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000011",
+      "relation": "contrast",
+      "reason": "同样都先合上书回忆，还可以改变两次练习之间的时间距离。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

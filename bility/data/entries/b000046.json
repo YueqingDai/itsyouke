@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "b000046",
+  "revision": 3,
+  "title": "恒星周年视差",
+  "originalTitle": "Annual Stellar Parallax",
+  "aliases": [
+    "三角视差",
+    "恒星视差",
+    "年周视差"
+  ],
+  "disciplines": [
+    "天文学",
+    "天体测量"
+  ],
+  "tags": [
+    "测距",
+    "基线",
+    "观测位置"
+  ],
+  "people": [],
+  "kind": "测量原理",
+  "evidence": {
+    "status": "supported",
+    "note": "利用公转造成的观测位置变化，以几何关系估计距离。越远的星产生的角位移越小。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "伸直手臂，竖起拇指，让指尖刚好挡住远处楼顶的一根天线。头别动，先闭左眼，再闭右眼。拇指一下跳到天线另一边。把手收回到鼻尖前，它跳得更远了。"
+  },
+  "sections": [
+    {
+      "heading": "位置没变，方向变了",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "同一个物体从不同位置看，相对于远处背景的方向发生变化，这种差别叫视差。左右眼相隔一小段距离，分别从两个起点望向拇指。指尖越靠近，要让两条视线在它那里碰头，夹角就得张得越大。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "现在想象你要判断的目标是一颗恒星。两只眼睛之间那点距离，对着如此遥远的目标，几乎给不出可以量出的角度差。天文学家借来了一把大得多的尺子，地球绕太阳走过的轨道。"
+        }
+      ]
+    },
+    {
+      "heading": "用半年时间换一双眼睛",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "今天朝目标星看一次，记录它在更遥远的背景星之间的位置。半年后，地球大致走到了轨道另一侧，再看一次。这两处观测位置的间距接近地球轨道的直径。用已知的观测间距和测得的方向差，就能借助三角形的关系倒推出距离。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "想象在河边两个相隔百米的点分别瞄准对岸同一棵树，再把两个方向按比例画在纸上。两根线在哪里相交，就能标出树离岸有多远。若把目标换成山顶的一座塔，两条线就会变得几乎平行。如果容许把河岸上的两个观察点再分开一些，交角也会跟着变大。观测地点之间那段已知的距离叫基线。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000046-parallax-ink.png",
+          "alt": "左右两处地球位置发出的视线在一颗近星相交，延长后落在背景的右侧和左侧。",
+          "caption": "俯视示意，视差夸大。沿两条视线越过近星，看它落在遥远背景的什么位置。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "最难读的是快要重合的两条线",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "对准远塔时，量角器上同样细的一点刻度偏差，足以让纸上的交点移动很远。恒星越遥远，这个麻烦就越突出。看不出它相对背景的移动，可能只是仪器分不清那么小的角度。"
+        },
+        {
+          "type": "editorial",
+          "text": "这把尺子还有个有趣的特点。只看一颗星很亮，可能是它本身发光很强，也可能是离得近。视差采取的是另一条路，先量它在天空里的方向怎样随观测地点改变。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "European Space Agency. Parallax",
+      "url": "https://www.esa.int/ga/articles/about-us/directorates/science/gaia/parallax",
+      "locator": "欧洲航天局 Gaia 资料中手指实验、半年间隔与距离三角测量的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000050",
+      "relation": "contrast",
+      "reason": "地球在移动也让火星相对背景星发生位移。火星自身的公转还会把轨迹变得更复杂。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

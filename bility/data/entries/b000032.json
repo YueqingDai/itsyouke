@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "b000032",
+  "revision": 1,
+  "title": "冰雪反照率反馈",
+  "originalTitle": "Ice–Albedo Feedback",
+  "aliases": [
+    "冰反照率反馈",
+    "冰雪反射率反馈"
+  ],
+  "disciplines": [
+    "气候学",
+    "冰冻圈科学"
+  ],
+  "tags": [
+    "海冰",
+    "正反馈",
+    "太阳辐射"
+  ],
+  "people": [],
+  "kind": "物理机制",
+  "evidence": {
+    "status": "supported",
+    "note": "有日照时，海冰退缩可使深色海面吸收更多太阳能，放大初始变暖。例中数值是典型反照率。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "极地的海冰裂开了一道深色的缝。正午，一束阳光落在裂缝左边的冰上，另一束落在水里。两束光走了差不多远的路，到达海面以后，留下来的能量却很不一样。"
+  },
+  "sections": [
+    {
+      "heading": "给每束光分一笔账",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "照到一个表面的太阳能里，有多大比例被反射回去，这个比例叫反照率。亮的海冰反照率较高，深色的开阔海水反照率低。美国国家冰雪数据中心给出的典型数值里，裸露的海冰能反射约百分之五十到七十的太阳能，海水大约只反射百分之六。",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "假设一平方米海冰原先反射六成阳光。照来一百份能量，有四十份没有被反射走。换成开阔海面，没被反射走的就有九十四份。太阳照过来的量没变，海面这一带能吸收的能量却多了五十四份。"
+        }
+      ]
+    },
+    {
+      "heading": "缺口会影响下一轮融化",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "先有一段偏暖的天气，让一部分海冰消融，露出的海水面积增加。海洋吸收更多太阳能，水温上升，又有利于周围的冰继续融化。前面那次变化造成的结果，绕了一圈，反过来加强了最初的变化。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这就是反馈一词里的“回头作用”。把这个过程叫正反馈，其中的正指变化被加强。假如起先是降温，海冰扩展，亮的表面变多，吸收的太阳能减少，同一条关系也可以加强冷却。至于第一阵偏暖的天气从何而来，单靠这条循环并不能说明。"
+        }
+      ]
+    },
+    {
+      "heading": "极夜给这条链按下暂停",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "极夜里没有阳光照到海面，冰和水的颜色再不相同，也没法从眼前的日照里多分走热量。这时海冰仍会影响海洋和空气之间的热量交换，那是另一条过程。"
+        },
+        {
+          "type": "editorial",
+          "text": "因此，知道某块海冰一年里少了多少，还不足以算出这次反馈有多强。同样大小的一片缺口，在阳光最充足的时候敞开，和到秋末才露出水面，收到的能量会相差很远。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Why Sea Ice Matters | National Snow and Ice Data Center",
+      "url": "https://nsidc.org/learn/parts-cryosphere/sea-ice/why-sea-ice-matters",
+      "locator": "美国国家冰雪数据中心关于海冰反射与海水吸收太阳能的段落。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "reference",
+      "citation": "NSIDC. Science of Sea Ice.",
+      "url": "https://nsidc.org/learn/parts-cryosphere/sea-ice/science-sea-ice",
+      "locator": "海洋与裸冰的反照率比较图和图注。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

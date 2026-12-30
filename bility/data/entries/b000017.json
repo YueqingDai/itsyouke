@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "b000017",
+  "revision": 1,
+  "title": "禀赋效应",
+  "originalTitle": "Endowment Effect",
+  "aliases": [
+    "赋予效应",
+    "拥有者效应"
+  ],
+  "disciplines": [
+    "行为经济学",
+    "决策心理学"
+  ],
+  "tags": [
+    "支付意愿",
+    "接受意愿",
+    "杯子实验"
+  ],
+  "people": [
+    {
+      "name": "丹尼尔·卡尼曼",
+      "role": "研究者",
+      "aliases": [
+        "Daniel Kahneman"
+      ]
+    },
+    {
+      "name": "杰克·克内奇",
+      "role": "研究者",
+      "aliases": [
+        "Jack L. Knetsch"
+      ]
+    },
+    {
+      "name": "理查德·塞勒",
+      "role": "研究者",
+      "aliases": [
+        "Richard H. Thaler"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "随机分发消费品的实验中出现估值与交易差异。现实中的买卖差价还可能来自信息、成本或个人用途。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "展览出口有一只白瓷杯，标价四十元。你掂了掂，觉得二十五元最多了。抽奖抽到同款以后，有人当场递来三十元想买走，你把杯子往袋子里又塞深了一点。"
+  },
+  "sections": [
+    {
+      "heading": "一只杯子里的两个价格",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "还没拿到杯子时，可以问一个人最多愿意出多少钱买它。杯子归他以后，可以问至少得给多少钱，他才愿意放手。仅仅改变物品最初分给谁，后一个价格就可能明显高于前一个。研究者把这种与初始拥有状态有关的估值变化称为禀赋效应。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "平常在二手平台上很难看清这件事。愿意早起排队买限量杯的人，本来就可能特别喜欢它。他现在开价高，究竟是因为已经有了杯子，还是因为当初就比别人更想要它？"
+        }
+      ]
+    },
+    {
+      "heading": "把杯子随机发下去",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "卡尼曼、克内奇和塞勒把杯子等消费品随机分给约一半参加者，再让大家交易。按照论文采用的基准预测，大约一半的杯子应该转手。实验里真正卖出去的杯子明显少于这个数量。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "想象十个人里有五个爱喝茶，另外五个家里根本没地方放杯子。如果喜爱程度不受分配影响，抽签后有些杯子会落到不太想要它们的人手上。只要有人愿出的价高于持有人肯接受的价，一次交换就有了空间。两种估值向相反方向拉开，能谈成的交易便会减少。"
+        }
+      ]
+    },
+    {
+      "heading": "给代币规定一个价值",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "研究者也让人们交易由实验设定价值的代币。这时交易量达到了预测水平。参加者有能力按规则达成交易，单用嫌麻烦来解释杯子成交得少就不够了。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "这仍然不能证明每个留下杯子的人都舍不得放手。有人缺一只杯子，有人喜欢那天的展览。随机分配让人看见整体趋势，单独一次拒绝出售却很难告诉我们持有人的理由。如果换成他的祖传茶杯，个人经历还会给估值带来更多差异。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "D. Kahneman, J. L. Knetsch & R. H. Thaler (1990). Experimental Tests of the Endowment Effect and the Coase Theorem. Journal of Political Economy, 98(6).",
+      "url": "https://doi.org/10.1086/261737",
+      "locator": "摘要，随机分杯、预期与实际成交量、代币对照。",
+      "access": "abstract"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000002",
+      "relation": "contrast",
+      "reason": "旧货买卖中，还要区分拥有状态造成的估值变化和卖家掌握更多质量信息造成的差价。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

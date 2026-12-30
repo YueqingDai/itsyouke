@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "b000036",
+  "revision": 3,
+  "title": "空气透视",
+  "originalTitle": "Atmospheric Perspective",
+  "aliases": [
+    "大气透视",
+    "色彩透视",
+    "Aerial Perspective"
+  ],
+  "disciplines": [
+    "绘画",
+    "视觉艺术"
+  ],
+  "tags": [
+    "远景",
+    "色调",
+    "明暗对比"
+  ],
+  "people": [],
+  "kind": "表现技法",
+  "evidence": {
+    "status": "contextual",
+    "note": "利用远景对比度、清晰度和色彩的相对变化表现距离，具体色调受现场光线与空气状况影响。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "从山顶看出去，一重山压着一重山。最近的山脊上能分清松树和石缝，再远一层只剩成片的树影，最远那道山已经淡得像一道没擦干净的铅笔印。"
+  },
+  "sections": [
+    {
+      "heading": "没有道路也能画出深度",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "空气透视是绘画里处理远近的一种办法。观察远处的景物，会发现轮廓和细节常常变得难辨，亮部和暗部的反差减小，色调有时也偏向浅蓝。画家把这些相对变化留在画面上，观众就能从几片重叠的色块里读出距离。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "example",
+          "text": "想象剪出三张边缘一样清楚的深绿纸山，前后错开贴在白纸上。遮挡告诉你谁在前面，却很难让人看出它们隔了几十米，还是隔着一整条河谷。"
+        }
+      ]
+    },
+    {
+      "heading": "先把最远处的黑色提起来",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "保留三张纸山的位置。给最近的山添几笔很暗的林影和几块晒亮的岩石。给第二座山留下大片相近的灰绿。最后那一座只用比天空暗一点的颜色，连山脊上的小缺口都省掉。"
+        },
+        {
+          "type": "editorial",
+          "text": "有趣的是，决定层次的往往是同一座山内部最亮和最暗的地方还差多少。只把最远处的树叶涂蓝，树干却依然一根根漆黑分明，那片树林很容易重新跳回眼前。把画面转成灰度看一遍，就能单独检查这种明暗关系。再盖住画面最下方近处的树干，你还可能发现，远山好像没刚才那么远了。那一笔浓墨留在眼前，也在为后面的几层浅灰提供比较的尺度。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000036-haze-ink.png",
+          "alt": "上图三重山的线条都很明亮。下图近处仍亮，越远的山线越接近暗色天空，远山显得更远。",
+          "caption": "上下画的是同一组山。比较两幅图里最远的山脊，看看它与天空的明暗反差怎样影响距离感。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "雾会跑到前景来",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "清早河谷起雾，桥边近处的树先被白雾吞了，远处的山头却探出雾层，在朝阳下十分清楚。这时照搬“越远越模糊”的顺序，反会丢掉最有意思的一层空间。"
+        },
+        {
+          "type": "editorial",
+          "text": "空气透视提供的是一组可以调节的线索。观察时还得看空气和光线实际把哪些细节藏了起来。山脚几乎消失、山顶仍然锐利，也能让人看出雾停在多高的地方。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "National Gallery of Art - Painting in the Dutch Golden Age - A Profile of the Seventeenth Century",
+      "url": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/dutch_painting.pdf#page=127",
+      "locator": "美国国家美术馆《荷兰黄金时代的绘画》中关于 houding 与 atmospheric perspective 的说明。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000035",
+      "relation": "contrast",
+      "reason": "几何透视借投影关系安排远近，空气透视可以在几何位置不变时单独改变纵深感。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

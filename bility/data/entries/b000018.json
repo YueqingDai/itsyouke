@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "b000018",
+  "revision": 3,
+  "title": "框架效应",
+  "originalTitle": "Framing Effect",
+  "aliases": [
+    "表述框架效应",
+    "风险选择框架效应"
+  ],
+  "disciplines": [
+    "行为经济学",
+    "判断与决策"
+  ],
+  "tags": [
+    "收益",
+    "损失",
+    "风险偏好"
+  ],
+  "people": [
+    {
+      "name": "阿莫斯·特沃斯基",
+      "role": "研究者",
+      "aliases": [
+        "Amos Tversky"
+      ]
+    },
+    {
+      "name": "丹尼尔·卡尼曼",
+      "role": "研究者",
+      "aliases": [
+        "Daniel Kahneman"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "在两组人回答的等价情境题中，收益与损失表述对应不同的风险选择分布。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "硬盘里有六百张旧照片。维修师傅说，稳妥的办法能救回两百张。旁边的同事换了一种说法，“那就是要丢掉四百张。”你刚打算点头，手又停在了确认键上。"
+  },
+  "sections": [
+    {
+      "heading": "同一份结果的两张面孔",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "把可能的结果和出现概率都保留下来，只改变人们从哪个角度接触这些结果，选择的倾向就可能改变。在研究风险决策时，特沃斯基和卡尼曼把这种受表述方式影响的现象称为框架效应。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "两位研究者给一组人描述一场假想的疾病暴发，预计有六百人面临死亡。一个方案确定救下两百人。另一个有三分之一的机会救下所有人，三分之二的机会一个也救不了。在一百五十二名回答者里，百分之七十二选择了确定的方案。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "给每个结局补上另一半",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "另一组一百五十五人看到的是死亡人数。一个方案确定会有四百人死亡。另一个有三分之一的机会无人死亡，三分之二的机会六百人全部死亡。现在，选择确定方案的只占百分之二十二。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "把每种结果都写成两栏，一栏列生还人数，一栏列死亡人数，你会发现两道题连最坏的结果都一一对应。只看救下的人数，稳妥方案保证能得到一些东西。只看失去的人数，同一个方案又像是在要求自己亲手接受一笔确定的损失。前一种说法让人盯着能保住的那一栏，后一种则让人盯着要放弃的那一栏。同一场选择，有了不同的起算位置。"
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000018-frame-ink.png",
+          "alt": "第一组152人，表述为救下200人，72%选择确定方案。第二组155人，表述为死亡400人，22%选择确定方案。",
+          "caption": "两个独立样本中选择确定方案的比例。条长表示选择比例，非生还率。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "概率相同才有可比性",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "回到维修台。若师傅说的是“至少能救回两百张”，同事却说“确定丢掉四百张”，前一句还留着多救一些的余地。这时候你改主意，也可能是因为听到了不同的承诺。"
+        },
+        {
+          "type": "editorial",
+          "text": "原研究报告的是两组人的选择比例。它也没有说，随便挑一个人，把两种说法依次念给他听，他就一定会改选。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "A. Tversky & D. Kahneman (1981). The Framing of Decisions and the Psychology of Choice. Science, 211, 453–458.",
+      "url": "https://worthylab.org/wp-content/uploads/2020/12/tverskykahneman_1981_science_framing.pdf",
+      "locator": "第 453 页，问题 1 和 2、样本量与选择比例。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

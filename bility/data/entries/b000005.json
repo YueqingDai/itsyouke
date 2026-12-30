@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "b000005",
+  "revision": 1,
+  "title": "意符",
+  "originalTitle": "Signifiers",
+  "aliases": [
+    "示意符",
+    "指示符",
+    "Signifier"
+  ],
+  "disciplines": [
+    "交互设计",
+    "设计心理学"
+  ],
+  "tags": [
+    "操作线索",
+    "可供性",
+    "社会性意符"
+  ],
+  "people": [
+    {
+      "name": "唐纳德·诺曼",
+      "role": "在交互设计中阐释这一概念",
+      "aliases": [
+        "Don Norman",
+        "Donald A. Norman"
+      ]
+    },
+    {
+      "name": "詹姆斯·吉布森",
+      "role": "提出相关概念“可供性”",
+      "aliases": [
+        "James J. Gibson"
+      ]
+    }
+  ],
+  "kind": "设计概念",
+  "evidence": {
+    "status": "contextual",
+    "note": "用于分析人怎样从环境读出可采取的行动。线索是否能被目标人群正确理解，还要在具体场景里检验。",
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "旅馆的床头柜上有一块齐平的木板。你找了半天插座，最后发现木板右下角的漆比别处亮了一点。顺手往那儿一按，盖板弹起来，露出两个插孔。"
+  },
+  "sections": [
+    {
+      "heading": "一处磨亮的漆面",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在交互设计里，诺曼把能传递有用信息、让人读出某种含义的线索称为意符。设计师可以刻一个小箭头，许多住客反复触摸也能留下一块亮斑。即使最初没人打算用它指路，后来的人仍可能从中读出下一步该怎么做。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "view",
+          "text": "另一个容易跟它混在一起的概念叫可供性。沿用吉布森的思路，它描述环境和行动者之间实际存在的行动可能。一个人有没有能力按开盖板，和他能否看出来这里可以按，是两个可以分别检验的问题。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "把线索和动作拆开试一次",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "给木板重新上漆，盖板照旧能按开。第一次入住的人却少了一个发现开关的机会。再反过来，保留亮斑，把里面的弹簧卡死。手仍然会伸向那一点，期待中的动作却无法完成。你甚至可以请两位从没用过这块板的人各试一种，只记录他们第一次把手放在哪里，以及那一下有没有打开盖板。"
+        },
+        {
+          "type": "example",
+          "text": "屏幕上也有类似的分离。把一行普通文字换成带下划线的蓝字，读者可能会试着点它。把链接地址删掉，保留原来的字色和下划线，读者就可能反复点击一行毫无反应的字。",
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "站台上的人群也在传递信息",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "诺曼举过赶火车的例子。跑上站台，看见一群人还在等，你会松一口气，推测车还没来。到了多趟车共用一个站台的车站，同样一群人可能全在等下一班车。线索还在，能从中推断的事情却少了。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "所以观察一次失败的操作时，值得把手伸出去之前和之后分开看。住客反复按错位置，可能读到了误导性的线索。住客准确按中却打不开，再刻一个箭头，多半帮不上忙。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "original",
+      "citation": "Don Norman (2008). Signifiers, not affordances. JND.org.",
+      "url": "https://jnd.org/signifiers-not-affordances/",
+      "locator": "关于社会性意符、火车站台及无意形成的信号的段落。",
+      "access": "excerpt"
+    },
+    {
+      "id": "s2",
+      "role": "original",
+      "citation": "Don Norman (2008). Affordances and Design. JND.org.",
+      "url": "https://jnd.org/affordances-and-design/",
+      "locator": "Affordance 与 Perceived Affordance 两节。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000001",
+      "relation": "contrast",
+      "reason": "更新界面时，入口即使已有明确的线索，熟悉旧布局的用户也可能漏看位置变化。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "b000041",
+  "revision": 1,
+  "title": "忒修斯之船",
+  "originalTitle": "Ship of Theseus",
+  "aliases": [
+    "特修斯之船",
+    "忒修斯悖论"
+  ],
+  "disciplines": [
+    "哲学",
+    "形而上学"
+  ],
+  "tags": [
+    "同一性",
+    "持续存在",
+    "部分与整体"
+  ],
+  "people": [
+    {
+      "name": "普鲁塔克",
+      "role": "古代故事记录者",
+      "aliases": [
+        "Plutarch"
+      ]
+    },
+    {
+      "name": "托马斯·霍布斯",
+      "role": "提出旧料重组版本",
+      "aliases": [
+        "Thomas Hobbes"
+      ]
+    }
+  ],
+  "kind": "思想实验",
+  "evidence": {
+    "status": "contextual",
+    "note": "问题考察跨时间识别同一对象的标准。故事中的竞争标准不能靠统计原件比例直接裁决。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "家里有把用了三十年的木椅，椅背裂了换椅背，腿断了换腿。到今天，连最后一颗旧螺钉也换掉了。外公来做客，一进门还是把外套搭在他当年的那把椅子上。"
+  },
+  "sections": [
+    {
+      "heading": "每次只换掉一小块",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "普鲁塔克记述的忒修斯之船，给后人留下了一道关于同一性的难题。木船经过反复维护，旧木板一块块被新木板替代。换一块板，看起来完全可以说是同一条船修好了。把这样的修理一直做下去，直到最初的材料全部退场，这个说法还成立吗？",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "把维修记录摊开看，很难在其中挑出特殊的一天。换第三十块时，船还停在老码头，船员照常登船。到了第三十一块，这些连续性丝毫不比前一天少。可从头尾两张材料清单看，已经找不到一块相同的木料。"
+        }
+      ]
+    },
+    {
+      "heading": "仓库里又拖出一条船",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "霍布斯给故事添了一道工序。被换下的部件全都保存起来，有人照原样把它们重新组装。现在码头边同时停着两条船。一条有从未中断的航行和维修历史，另一条有最初那批木板和横梁。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "假如两条都与当年出航的那条船是同一个对象，照通常的同一性关系，它们彼此也得是同一个对象。偏偏这会儿你完全可以登上其中一条，看着另一条开走。两套分别很有吸引力的辨认办法，在这里撞到了一起。说两条船长得一样也化解不了矛盾。外观相同的两艘新船，从一开始就可以各有各的船名。"
+        }
+      ]
+    },
+    {
+      "heading": "认领一件藏品的不同理由",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "博物馆要研究旧时的凿痕，重装船上的木料最有价值。港口要追查一位船长历年驾驶的船只，连续的航行日志又能提供另一条线索。"
+        },
+        {
+          "type": "editorial",
+          "text": "两个机构都能给自己的工作选出合适的对象。至于哪一种延续足以让一件东西历经变化仍然是它自己，正是这道难题留给人的分歧。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Stanford Encyclopedia of Philosophy. Relative Identity",
+      "url": "https://plato.stanford.edu/entries/identity-relative/",
+      "locator": "§2.5 The Ship of Theseus Paradox，逐步翻修与旧件重组的版本。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

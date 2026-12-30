@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "b000045",
+  "revision": 1,
+  "title": "莫利纽克斯问题",
+  "originalTitle": "Molyneux’s Problem",
+  "aliases": [
+    "莫利纽问题",
+    "莫里纽克斯问题",
+    "莫利纽克斯之问"
+  ],
+  "disciplines": [
+    "知觉哲学",
+    "认知科学"
+  ],
+  "tags": [
+    "跨感官匹配",
+    "视觉",
+    "触觉"
+  ],
+  "people": [
+    {
+      "name": "威廉·莫利纽克斯",
+      "role": "提问者",
+      "aliases": [
+        "William Molyneux"
+      ]
+    },
+    {
+      "name": "约翰·洛克",
+      "role": "刊载并讨论问题",
+      "aliases": [
+        "John Locke"
+      ]
+    },
+    {
+      "name": "理查德·赫尔德",
+      "role": "后续实验研究者",
+      "aliases": [
+        "Richard Held"
+      ]
+    }
+  ],
+  "kind": "思想实验",
+  "evidence": {
+    "status": "contextual",
+    "note": "哲学设问强调首次视觉经验。现代小样本研究对初期跨感官匹配提供有限证据，现实条件与思想实验仍有距离。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "布袋里放着同样材质做的球和立方体。手指一碰，你就能说出哪个有棱角。现在设想一个从出生起就只能靠触摸认识这两件东西的人，第一次能看见它们，双手却必须留在桌下。"
+  },
+  "sections": [
+    {
+      "heading": "两套熟悉程度完全不同的线索",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "莫利纽克斯向洛克提出过这个问题。一个从未有过视觉经验、已经能凭触觉辨别球和立方体的人，获得视觉之后，能否在第一眼就靠看说出哪个是球、哪个是立方体？洛克在《人类理解论》中刊载了这个设问。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "触觉里的棱角，可能是手指滑到边缘时突然拐弯的感觉。视野里的棱角，却可能表现为两片明暗不同的区域在一条直线上相接。两种线索恰好来自同一件东西，是否就足以让初次看见它的人立即把两者对上？"
+        }
+      ]
+    },
+    {
+      "heading": "把辨认拆成三次配对",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "斯坦福哲学百科回顾了赫尔德等人的一项研究。五位刚获得视觉的参加者分别做了几种形状配对。摸过样品再用手找，可以成功。先看样品再用眼睛找，也可以成功。可刚开始时，摸过以后改用眼睛寻找，表现仅略高于猜测。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "前两组任务格外重要。要是参加者连两件东西看起来有没有区别都分不清，最后一组的困难就未必出在视觉和触觉之间。分别确认两条路都走得通，才有机会问它们之间的桥通了没有。它还让研究人员有办法区分两种学习，学会用眼睛分辨形状，和学会把这些形状对应到曾经摸过的东西。"
+        }
+      ]
+    },
+    {
+      "heading": "第一眼和几天以后",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "其中三位参加者在积累几天日常经验后，已经能成功完成跨感官匹配。研究者也讨论了一个难处，刚获得的视觉究竟清晰、稳定到什么程度，很难用一句“已经看得见”概括。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "小样本实验给了我们一条线索。两种感官能够很快学会合作，和它们从第一眼就已经相通，是两个值得分开回答的问题。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Stanford Encyclopedia of Philosophy. Molyneux’s Problem",
+      "url": "https://plato.stanford.edu/entries/molyneux-problem/",
+      "locator": "开头的历史问题和正文讨论 Held 等人 2011 年研究及其限制的段落。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000016",
+      "relation": "contrast",
+      "reason": "橡胶手错觉反过来考察，在已经熟悉视觉与触觉的人身上，两种感觉什么时候会被归到同一个物体上。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

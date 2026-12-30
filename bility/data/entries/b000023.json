@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "id": "b000023",
+  "revision": 3,
+  "title": "三门问题",
+  "originalTitle": "Monty Hall Problem",
+  "aliases": [
+    "蒙提霍尔问题",
+    "换门问题",
+    "蒙蒂霍尔问题"
+  ],
+  "disciplines": [
+    "概率论"
+  ],
+  "tags": [
+    "条件概率",
+    "信息",
+    "主持人"
+  ],
+  "people": [
+    {
+      "name": "蒙蒂·霍尔",
+      "role": "名称所指的节目主持人",
+      "aliases": [
+        "Monty Hall"
+      ]
+    }
+  ],
+  "kind": "概率模型",
+  "evidence": {
+    "status": "contextual",
+    "note": "奖品等概率放置，主持人知情且每次都开出一只羊并允许换门时，总是换门的长期胜率为三分之二。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "三扇门后有一辆车和两只羊。你挑了一号门。主持人打开三号门，一只羊探出头来。台上只剩两扇关着的门，观众开始喊，让你把手里的钥匙换成二号。"
+  },
+  "sections": [
+    {
+      "heading": "台上还有一条看不见的规则",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在经典的三门问题里，车等可能地放在三扇门后。主持人事先知道位置，无论你第一步选得怎样，他每次都得在你没选的门里打开一扇有羊的门，再给你一次换门机会。讨论的策略也很简单，每次都换，或者每次都坚持。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "第一回合，挑中车的机会只有三分之一。主持人肯定能开出一只羊，所以看到羊这件事，连你选对时也照样会发生。要想看清换门拿走了什么，先把车可能待的三个位置写下来。"
+        }
+      ]
+    },
+    {
+      "heading": "只要第一下猜错",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "你一直从一号门开始。车在一号时，主持人随便挑一只羊给你看，换过去就输了。车在二号时，他只能开三号，换过去就赢。车在三号时，他只能开二号，换过去还是赢。"
+        },
+        {
+          "type": "editorial",
+          "text": "于是换门策略恰好在第一下猜错时获胜，三种等可能的开局占了两种。即使主持人在可以自由选择时总爱开右边的门，也不改变每局都换这条策略的总胜率。把结果记成两列尤其直观。先记第一次选了车还是羊，再记换门的输赢。主持人打开左边还是右边那扇门，根本不必单独占一列。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "images/b000023-doors-ink-b.png",
+          "alt": "车分别在一、二、三号门后三种情况。坚持仅第一行能赢，换门在后两行能赢。",
+          "caption": "固定先选一号。第一行只演示一种开门法，开另一扇羊门同样会换输。",
+          "credit": "Bility · AI 生成示意图",
+          "rights": "使用内置图片生成工具制作，用户提供的速写仅作画风参考。用于 Bility 知识讲解。",
+          "sourceId": "s1"
+        }
+      ]
+    },
+    {
+      "heading": "碰巧看见一只羊",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "example",
+          "text": "换一场节目，主持人也不知道车在哪儿，抛硬币在剩下两扇门里随便开一扇。如果车露了出来就当场收工。现在专看那些开出羊、能继续玩的局。"
+        },
+        {
+          "type": "editorial",
+          "text": "你最初选对的三分之一全部能留下。最初选错的三分之二只有一半能留下。留下的两类开局一样多，换与不换才各有一半机会。画面依旧是两扇关门和一只羊，走到这个画面的筛选过程已经变了。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "reference",
+      "citation": "Wolfram MathWorld. Monty Hall Problem",
+      "url": "https://mathworld.wolfram.com/MontyHallProblem.html",
+      "locator": "三门版本中主持人的限制条件和换门概率。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

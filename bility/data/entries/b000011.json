@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "b000011",
+  "revision": 1,
+  "title": "间隔效应",
+  "originalTitle": "Spacing Effect",
+  "aliases": [
+    "分散学习效应",
+    "分布练习效应"
+  ],
+  "disciplines": [
+    "认知心理学",
+    "教育学"
+  ],
+  "tags": [
+    "复习",
+    "长时记忆",
+    "保持间隔"
+  ],
+  "people": [
+    {
+      "name": "尼古拉斯·塞佩达",
+      "role": "研究者",
+      "aliases": [
+        "Nicholas J. Cepeda"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "事实记忆实验中，复习间隔的收益取决于复习后还要保持多久。研究中的最佳间隔不宜直接当作个人日程。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "博物馆闭馆前，讲解员把一批陌生的器物名念了两遍。第二天志愿者们还认得大半。离下一次带团还有三个月，如果只能再练一回，大家开始犹豫要不要现在就把卡片拿出来。"
+  },
+  "sections": [
+    {
+      "heading": "日历上的两段空白",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "一份复习计划里其实藏着两只钟。第一只从初学走到复习，第二只从复习走到真正需要用上知识的那天。研究间隔效应的人关心，同样的内容学上几次，把这些机会挤在一起，或者让它们彼此隔开，会怎样影响日后还能记起多少。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "塞佩达和同事让一千三百五十多人学习一批事实，隔了一段时间安排复习，再过一段时间做最后的测验。研究里，前一段最长约三个半月，后一段最长达一年。两段时间分开变化，便能看清一段时间的作用怎样随着另一段而改变。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "山坡上那条会移动的脊线",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "finding",
+          "text": "先固定复习后到测验的时长。随着初学和复习逐渐拉开，成绩先升高，随后又慢慢下降。换到更久以后才测验的组，成绩最高的地方也往更长的学习间隔移动。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "analogy",
+          "text": "把每一种时间组合画在地面上，成绩越高的地方垒得越高。你会看到一道斜着走的山脊。沿不同方向横切过去，每次走到最高点时，脚下的日期都会变。"
+        },
+        {
+          "type": "editorial",
+          "text": "这也解释了两位老师的经验为何可能都对。一位只关心下周的口试，另一位要学生半年后还能脱口而出。即便两人用的是同一本词表，也可能各有一份更合适的复习安排。例如，只在同一天里考一次，得到的最高点就只能代表这道截面。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "最长的间隔也会下坡",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "把这项发现简化成“拖得越久记得越牢”，就漏掉了山脊另一边。实验只追踪了特定材料和安排下的群体表现。讲解员若还要认器形、说年代、回答游客追问，先得弄清下次带团最容易卡在哪一步。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "N. J. Cepeda et al. (2008). Spacing effects in learning: A temporal ridgeline of optimal retention. Psychological Science, 19, 1095–1102.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+      "locator": "摘要，学习间隔与延迟测验的交互结果。",
+      "access": "abstract"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000012",
+      "relation": "contrast",
+      "reason": "间隔效应关心何时再学，测试效应关心这次复习是看答案还是先自己回想。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}

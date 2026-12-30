@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "b000014",
+  "revision": 1,
+  "title": "误导信息效应",
+  "originalTitle": "Misinformation Effect",
+  "aliases": [
+    "错误信息效应",
+    "事后误导效应"
+  ],
+  "disciplines": [
+    "认知心理学",
+    "法心理学"
+  ],
+  "tags": [
+    "目击记忆",
+    "汽车碰撞",
+    "提问措辞"
+  ],
+  "people": [
+    {
+      "name": "伊丽莎白·洛夫特斯",
+      "role": "研究者",
+      "aliases": [
+        "Elizabeth F. Loftus"
+      ]
+    },
+    {
+      "name": "约翰·帕尔默",
+      "role": "研究者",
+      "aliases": [
+        "John C. Palmer"
+      ]
+    }
+  ],
+  "kind": "实验现象",
+  "evidence": {
+    "status": "supported",
+    "note": "碰撞影片实验中，事后问法影响了速度估计和玻璃报告。一次错误报告无法单独证明原记忆已被改写。",
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "intro": {
+    "type": "example",
+    "text": "小区门口两辆车蹭了一下。你看完行车记录仪，群里有人追问，“撞得那么狠，当时车速有多快？”你把进度条往回拖，想找找自己刚才漏看的那一声巨响。"
+  },
+  "sections": [
+    {
+      "heading": "一句话夹带的现场",
+      "covers": [
+        "definition"
+      ],
+      "paragraphs": [
+        {
+          "type": "view",
+          "text": "在事件结束以后，人还有机会听到许多关于现场的描述。如果这些后来接触到的信息带有误导性，并且影响了当事人随后对事件的回忆报告，就可能出现误导信息效应。即便提问者没有明说发生了什么，动词也能暗示碰撞的程度。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "洛夫特斯和帕尔默让参加者观看车辆发生碰撞的影片，随后估计车速。问句里有个动词随组别而变。用英语中表示猛烈撞击的 smashed 来问，得到的速度估计高于用 hit 等词来问的结果。",
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "一周后多出来的玻璃",
+      "covers": [
+        "mechanism"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "第一次比较有个解释起来很棘手的地方。两个人可能记得同一个画面，只因不擅长把画面换算成时速，其中一人便借用了提问中的语气来猜数字。换一道完全不同的问题，能让这种解释接受更严格的考验。"
+        },
+        {
+          "type": "finding",
+          "text": "在另一项实验里，研究者隔了一个星期，问参加者当时有没有见到碎玻璃。影片里根本没有碎玻璃。先前听到猛烈撞击那种问法的一组，却有更多人回答见到了。",
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "type": "editorial",
+          "text": "如果脑中浮现的是一场严重车祸，碎玻璃就成了很容易补进去的细节。第二个问题恰好问到了这种与严重程度相配、此前却没被直接说出来的东西。而“有没有玻璃”这种看似中性的追问，距离第一次带有倾向的问话已经过去了整整一周。"
+        }
+      ]
+    },
+    {
+      "heading": "从答错到记错还有一步",
+      "covers": [
+        "boundary"
+      ],
+      "paragraphs": [
+        {
+          "type": "editorial",
+          "text": "一声“有”能记录的是这个人此刻给出的答案。他可能真的浮现出玻璃，也可能一边拿不准一边选择了更像真的那个选项。最初看到的画面还保留了多少，仅凭这一声回答分不出来。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "role": "study",
+      "citation": "E. F. Loftus & J. C. Palmer (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior, 13, 585–589.",
+      "url": "https://web.stanford.edu/class/psych205/papers/Loftus-Palmer-1974.pdf",
+      "locator": "论文摘要、实验一与实验二对不同动词及一周后报告的比较。",
+      "access": "excerpt"
+    }
+  ],
+  "related": [
+    {
+      "targetId": "b000001",
+      "relation": "contrast",
+      "reason": "现场漏看和事后受到暗示都可能使报告出错，发生的时间却不同。"
+    }
+  ],
+  "review": {
+    "status": "verified",
+    "checkedOn": "2026-12-30"
+  }
+}
