@@ -746,8 +746,7 @@
   });
   addEventListener("hashchange", () => {
     if (!view || stack.length || viewer.open) return;
-    if (location.hash === "#cards" && view !== deckView) go(deckView);
-    else if (!location.hash && view.mode === "deck") go(feed);
+    if ((!location.hash || location.hash === "#cards") && view !== deckView) go(deckView);
   });
   addEventListener("scroll", scrollUpdate, { passive: true });
   addEventListener("resize", () => { sizeBar(); updatePin(); });
@@ -768,7 +767,7 @@
     state = { saved: state.saved, recent: state.recent, first: ids[0] };
     feed = makeView("feed", { ids });
     deckView = makeView("deck", { ids, position: 0 });
-    view = location.hash === "#cards" ? deckView : feed;
+    view = deckView;
     await render();
     save();
   }
